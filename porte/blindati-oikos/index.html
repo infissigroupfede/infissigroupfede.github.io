@@ -1396,19 +1396,39 @@ label.cookie__cat { cursor: pointer; }
     html:not(.a11y-fermo) .pcard:has(.pcard__title a:hover) .media { transform: scale(1.06); transition: transform 1100ms var(--ease-out); }
   }
 }
-/* Comparsa allo scroll (script 12): gli elementi sotto lo schermo entrano una volta sola, con una dissolvenza
-   dal basso; le foto nei riquadri partono appena ingrandite e si assestano. Solo opacità e transform, che il
-   browser anima senza ricalcolare la pagina. Il ritardo della cascata arriva dallo script in --rv-d. */
-.rv { opacity: 0; transform: translate3d(0, 20px, 0); }
-@media (min-width: 1024px) { .rv { transform: translate3d(0, 28px, 0); } }
-.rv.rv--in { opacity: 1; transform: none; transition: opacity 700ms cubic-bezier(0.33, 1, 0.68, 1) var(--rv-d, 0ms), transform 1000ms var(--ease-out) var(--rv-d, 0ms); }
-.rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.model__media > *, .rv:is(.seq, .pgallery > li) a > .media { transform: scale(1.06); }
-.rv.rv--in :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.rv--in.model__media > *, .rv.rv--in:is(.seq, .pgallery > li) a > .media { transform: none; transition: transform 1400ms var(--ease-out) var(--rv-d, 0ms); }
-html.a11y-fermo .rv { opacity: 1; transform: none; }
+/* Movimento della pagina: apertura e comparsa allo scroll (script 12).
+   Regole comuni: solo opacità e transform, che il browser anima senza ricalcolare la pagina; l'opacità arriva
+   prima del movimento, così ogni pezzo è già leggibile mentre si assesta; sul telefono distanze e tempi più corti.
+   Regia: dentro ogni sezione i pezzi entrano in ordine di lettura (riga per riga, da sinistra) con un passo
+   regolare, che lo script mantiene anche quando entrano mentre si scorre (ritardo in --rv-d). Il filetto dei
+   titoli si disegna da sinistra subito dopo il titolo; le foto nei riquadri partono appena ingrandite e si assestano. */
+:root { --rv-y: 16px; --rv-t: 760ms; --rv-o: 520ms; --rv-zoom: 1.05; --rv-zoom-t: 1200ms; }
+@media (min-width: 1024px) { :root { --rv-y: 26px; --rv-t: 980ms; --rv-o: 640ms; --rv-zoom: 1.07; --rv-zoom-t: 1500ms; } }
+.rv { opacity: 0; transform: translate3d(0, var(--rv-y), 0); will-change: opacity, transform; }
+.rv.rv--in { opacity: 1; transform: none; transition: opacity var(--rv-o) cubic-bezier(0.33, 1, 0.68, 1) var(--rv-d, 0ms), transform var(--rv-t) var(--ease-out) var(--rv-d, 0ms); }
+.rv.attach::before { transform: scaleX(0); transform-origin: 0 50%; }
+.rv.rv--in.attach::before { transform: none; transition: transform var(--rv-t) var(--ease-out) calc(var(--rv-d, 0ms) + 140ms); }
+.rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.model__media > *, .rv:is(.seq, .pgallery > li) a > .media { transform: scale(var(--rv-zoom)); }
+.rv.rv--in :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.rv--in.model__media > *, .rv.rv--in:is(.seq, .pgallery > li) a > .media { transform: none; transition: transform var(--rv-zoom-t) var(--ease-out) var(--rv-d, 0ms); }
+html.a11y-fermo .rv, html.a11y-fermo .rv.attach::before { opacity: 1; transform: none; }
 html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, html.a11y-fermo .rv.model__media > *, html.a11y-fermo .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
+/* Apertura: percorso, titolo e sottotitolo della testata (e la scritta sulla foto della home) entrano in sequenza
+   appena la pagina si apre, senza script e quindi senza lampi; la foto della testata si assesta solo con il
+   transform, così resta visibile da subito. */
+@keyframes rv-su { from { opacity: 0; transform: translate3d(0, var(--rv-y), 0); } }
+@keyframes rv-assesta { from { transform: scale(1.04); } }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.a11y-fermo) main > .breadcrumb,
+  html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > * { animation: rv-su var(--rv-t) var(--ease-out) both; }
+  html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > :nth-child(1) { animation-delay: 90ms; }
+  html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > :nth-child(2) { animation-delay: 210ms; }
+  html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > :nth-child(n+3) { animation-delay: 300ms; }
+  html:not(.a11y-fermo) :is(.page-head__media, .article__cover) > * { animation: rv-assesta 1600ms var(--ease-out) both; }
+  html:not(.a11y-fermo) .hero__claim { animation: rv-su 1200ms var(--ease-out) 350ms both; }
+}
 @media print {
   .rv { opacity: 1; transform: none; }
-  .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.model__media > *, .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
+  .rv.attach::before, .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.model__media > *, .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
 }
 /* =====================================================================
    13. PAGINE INTERNE
@@ -3065,8 +3085,12 @@ const FORM_ENDPOINT = "/api/preventivo.php";
   /* -------------------------------------------------------------------
      12. Comparsa allo scroll: quello che all'apertura è sotto lo schermo compare quando entra
          nella vista. Nei blocchi di testo entrano uno dopo l'altro titolo, paragrafi e pulsanti;
-         card e foto entrano intere, in cascata da sinistra a destra, e la foto si assesta nel
-         riquadro. I numeri delle statistiche salgono da zero. Quello che si vede subito non si anima.
+         card e foto entrano intere e la foto si assesta nel riquadro. I numeri delle statistiche
+         salgono da zero. Quello che si vede subito non si anima (la testata ha la sua apertura, nel CSS).
+         Regia: ogni sezione ha il suo ritmo. I pezzi entrano in ordine di lettura (riga per riga, da
+         sinistra) a un passo fisso; se il pezzo successivo arriva mentre si scorre, riprende dal punto
+         della cascata invece di ripartire da zero, così il ritmo resta uguale. Ritardo massimo breve:
+         niente resta in attesa. Sul telefono passo e soglia più corti.
          Niente animazione se il sistema chiede meno movimento o con "Ferma le animazioni";
          senza JavaScript o IntersectionObserver la pagina resta com'è.
      ------------------------------------------------------------------- */
@@ -3079,8 +3103,8 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       ".rows > li", ".bonus__list > li", ".masonry > li", ".gallery > li", ".pgallery > li", ".badges > li", ".partners > li",
       ".reviews", ".reviews-foot", ".cert-strip__inner > h2", ".partners-block > h3", ".projects__more", ".detrazioni__note", ".clubs",
     ].join(", ");
-    // Fuori: testata e hero (si vedono subito), le singole recensioni (scorrono in orizzontale), le finestre di dialogo
-    const OFF = ".hero, .page-head, .reviews > *, dialog";
+    // Fuori: testate e hero (hanno l'apertura nel CSS), le singole recensioni (scorrono in orizzontale), le finestre di dialogo
+    const OFF = ".hero, .page-head, .article__head, .article__cover, .reviews > *, dialog";
     const picked = new Set($$(BLOCKS, main));
     $$(GROUPS, main).forEach((g) => Array.from(g.children).forEach((el) => picked.add(el)));
     picked.forEach((el) => { if (el.closest(OFF)) picked.delete(el); });
@@ -3122,24 +3146,47 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       };
       requestAnimationFrame(tick);
     };
+    // Ritmo della regia: passo tra un pezzo e il successivo, ritardo massimo, durata della comparsa più lunga
+    // (la foto che si assesta: deve coincidere con --rv-zoom-t nel CSS, più un margine)
+    const small = matchMedia("(max-width: 1023.98px)").matches;
+    const STEP = small ? 65 : 90, MAX_WAIT = small ? 325 : 540, LONGEST = small ? 1350 : 1700;
+    const lane = new Map(); // sezione -> istante in cui può partire il suo prossimo pezzo
+    const laneOf = (el) => el.closest("section, article, aside, footer") || main;
     const show = (el, delay = 0) => {
       el.style.setProperty("--rv-d", `${delay}ms`);
       el.classList.add("rv--in");
       // a comparsa finita si tolgono le classi: l'elemento torna alle sue transizioni (hover, ecc.)
-      setTimeout(() => { el.classList.remove("rv", "rv--in"); el.style.removeProperty("--rv-d"); }, 1600 + delay);
+      setTimeout(() => { el.classList.remove("rv", "rv--in"); el.style.removeProperty("--rv-d"); }, LONGEST + delay);
       const num = el.matches(".fact") && $(".fact__num", el);
       if (num) count(num, delay);
     };
+    // Ordine di lettura: stessa riga (cime entro 12 px) da sinistra a destra, poi la riga sotto
+    const reading = (a, b) => {
+      const ra = a.boundingClientRect, rb = b.boundingClientRect;
+      return Math.abs(ra.top - rb.top) < 12 ? ra.left - rb.left : ra.top - rb.top;
+    };
     // Margine enorme in alto: conta come "entrato" anche un elemento superato con un salto (tasto Fine, ancore),
-    // che compare subito senza animazione; la cascata si conta solo tra quelli davvero nella vista
+    // che compare subito senza animazione. In basso la soglia è un po' dentro lo schermo: il pezzo parte quando
+    // si vede davvero, non quando ne spunta il bordo
     const io = new IntersectionObserver((entries) => {
       const seen = entries.filter((e) => e.isIntersecting);
       seen.forEach((e) => io.unobserve(e.target));
       seen.filter((e) => e.boundingClientRect.bottom <= 0).forEach((e) => e.target.classList.remove("rv"));
-      seen.filter((e) => e.boundingClientRect.bottom > 0)
-        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top || a.boundingClientRect.left - b.boundingClientRect.left)
-        .forEach((e, i) => show(e.target, Math.min(i, 5) * 80));
-    }, { rootMargin: "9999px 0px -10% 0px" });
+      // Per sezione: si riparte dal punto della cascata (al massimo a metà dell'attesa massima); se i pezzi
+      // sono tanti il passo si accorcia, così entrano tutti distinti entro l'attesa massima
+      const now = performance.now(), byLane = new Map();
+      seen.filter((e) => e.boundingClientRect.bottom > 0).sort(reading).forEach((e) => {
+        const key = laneOf(e.target);
+        if (!byLane.has(key)) byLane.set(key, []);
+        byLane.get(key).push(e.target);
+      });
+      byLane.forEach((els, key) => {
+        const start = Math.min(Math.max(now, lane.get(key) || 0), now + MAX_WAIT / 2);
+        const step = els.length > 1 ? Math.min(STEP, (now + MAX_WAIT - start) / (els.length - 1)) : STEP;
+        els.forEach((el, i) => show(el, Math.round(start - now + i * step)));
+        lane.set(key, start + (els.length - 1) * step + STEP);
+      });
+    }, { rootMargin: `9999px 0px ${small ? "-7%" : "-12%"} 0px` });
     hidden.forEach((el) => { el.classList.add("rv"); io.observe(el); });
     // Con la tastiera un elemento ancora nascosto compare subito al primo focus
     document.addEventListener("focusin", (e) => {
