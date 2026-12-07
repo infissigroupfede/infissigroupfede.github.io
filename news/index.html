@@ -322,6 +322,20 @@ legend { padding: 0; }
 /* Variante con titolo e testo su righe più lunghe */
 .section-head--wide h2 { max-width: none; }
 .section-head--wide p { max-width: 72ch; }
+/* Testo a destra dei titoli: una sola verticale e la stessa linea di base in tutto il sito.
+   Da 1024px titolo sulle colonne 1-5 e testo dalla colonna 6, come nelle sezioni a due colonne e negli elenchi;
+   la prima riga del testo sta sulla linea di base della prima riga del titolo, non sul filetto sopra.
+   Righe al massimo di 44rem, anche sugli schermi molto larghi. Sotto i 1024px titolo e testo vanno uno sotto l'altro. */
+.section-head:not(.section-head--stack):has(> .attach) { align-items: baseline; }
+.section-head:not(.section-head--stack):has(> .attach) > a { align-self: flex-end; }
+@media (min-width: 1024px) {
+  .section-head:not(.section-head--stack):has(> p) { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); column-gap: var(--gutter); row-gap: var(--space-16); align-items: baseline; }
+  .section-head:not(.section-head--stack):has(> p) > h2 { grid-column: 1 / span 5; max-width: none; padding-right: var(--space-32); }
+  .section-head:not(.section-head--stack):has(> p) > p { grid-column: 6 / -1; max-width: 44rem; }
+  .section-head.section-head:not(.section-head--stack):has(> p) > a { grid-column: 6 / -1; justify-self: start; align-self: start; }
+  .split:has(> .split__a > .attach:first-child):has(> .split__b > :is(p, dl):first-child) { align-items: baseline; }
+  .split__b.prose > p { max-width: 44rem; }
+}
 .lead { font-size: var(--fs-lead); line-height: 1.55; color: var(--color-ardesia); }
 .stack { display: grid; gap: var(--space-24); align-content: start; }
 /* Motivo telaio: attacco dei titoli delle sezioni principali (40x2px) */
@@ -1441,8 +1455,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .page-head__grid { row-gap: var(--space-24); }
 .page-head h1 { font-size: var(--fs-h1); line-height: 1.08; letter-spacing: -0.02em; }
 @media (min-width: 1024px) {
-  .page-head h1 { grid-column: 1 / span 6; }
-  .page-head__lead { grid-column: 8 / -1; align-self: end; }
+  .page-head__grid { align-items: baseline; }
+  .page-head h1 { grid-column: 1 / span 5; padding-right: var(--space-32); }
+  .page-head__lead { grid-column: 6 / -1; max-width: 44rem; }
 }
 .page-head__media { margin-top: clamp(32px, 5vw, 64px); }
 .page-head__media > * { aspect-ratio: 4 / 3; }
