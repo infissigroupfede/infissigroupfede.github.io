@@ -3125,29 +3125,42 @@ const FORM_ENDPOINT = "/api/preventivo.php";
   }
 
   /* -------------------------------------------------------------------
-     5. Carosello dell'hero: cambia foto ogni 6 secondi, in dissolvenza, senza indicatori.
-        Si ferma solo con la scheda del browser nascosta. La foto successiva viene
-        caricata in anticipo, così compare già pronta.
+     5. Carosello dell'hero: ogni foto resta 4,5 secondi e sfuma nella successiva, senza indicatori.
+        Anche la prima parte con l'ingrandimento poco dopo essere comparsa. Con la scheda del browser
+        nascosta si ferma; al ritorno riparte quasi subito con la foto successiva. La foto successiva
+        viene caricata in anticipo, così compare già pronta. Niente movimento con "Ferma le animazioni".
      ------------------------------------------------------------------- */
   const slides = $$(".hero__slide");
-  if (slides.length > 1) {
-    const DELAY = 6000;
-    let cur = 0, timer = 0;
+  if (slides.length) {
+    const DELAY = 4500, FADE = 800, BACK = 600, root = document.documentElement;
+    let cur = 0, timer = 0, started = false;
+    const still = () => root.classList.contains("a11y-fermo");
+    // Due frame di attesa: il browser registra la foto ferma, poi parte l'ingrandimento
+    const zoom = (img) => requestAnimationFrame(() => requestAnimationFrame(() => { if (img.classList.contains("is-active")) img.classList.add("is-zoom"); }));
     const go = (n) => {
+      const prev = slides[cur];
       cur = (n + slides.length) % slides.length;
       slides.forEach((img, i) => {
         img.classList.toggle("is-active", i === cur);
         img.setAttribute("aria-hidden", String(i !== cur));
       });
+      // La foto uscente continua a ingrandirsi mentre sfuma; ferma di nuovo solo quando è invisibile
+      if (prev !== slides[cur]) setTimeout(() => { if (!prev.classList.contains("is-active")) prev.classList.remove("is-zoom"); }, FADE + 100);
+      zoom(slides[cur]);
       slides[(cur + 1) % slides.length].loading = "eager"; // precarica la prossima
     };
-    const schedule = () => {
+    const schedule = (wait = DELAY) => {
       clearTimeout(timer);
-      if (!document.hidden && !document.documentElement.classList.contains("a11y-fermo")) timer = setTimeout(() => { go(cur + 1); schedule(); }, DELAY);
+      if (started && slides.length > 1 && !document.hidden && !still()) timer = setTimeout(() => { go(cur + 1); schedule(); }, wait);
     };
-    document.addEventListener("visibilitychange", schedule);
-    go(0);
-    schedule();
+    document.addEventListener("visibilitychange", () => { if (document.hidden) clearTimeout(timer); else schedule(BACK); });
+    // Riparte o si ferma solo quando cambia "Ferma le animazioni", non per le altre classi della pagina
+    let wasStill = still();
+    new MutationObserver(() => { if (still() !== wasStill) { wasStill = still(); schedule(); } }).observe(root, { attributes: true, attributeFilter: ["class"] });
+    // Partenza: appena la prima foto è pronta, con un attimo di respiro dopo la comparsa della pagina
+    const first = slides[0];
+    const ready = first.complete ? Promise.resolve() : new Promise((ok) => { first.addEventListener("load", ok, { once: true }); first.addEventListener("error", ok, { once: true }); });
+    ready.then(() => setTimeout(() => { started = true; go(0); schedule(); }, 300));
   }
 
   /* -------------------------------------------------------------------
