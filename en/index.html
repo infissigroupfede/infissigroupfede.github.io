@@ -1025,8 +1025,7 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
    Dura più dei 6 secondi del cambio, così la foto si muove ancora mentre sfuma; tornata invisibile si rimette ferma.
    Dove serve cambia solo l'inquadratura di partenza (object-position); l'ingrandimento è sempre dal centro. */
 .hero__slide:nth-child(3) { object-position: 100% 50%; } /* Lualdi: inquadrata dal lato destro, la poltrona resta intera */
-.hero__slide:nth-child(5) { object-position: 50% 35%; } /* Cromatica: la facciata con il cornicione in vista (foto da 800 px: unica disponibile) */
-.hero__slide:nth-child(6) { object-position: 30% 50%; } /* Oikos: la porta a bilico in primo piano */
+.hero__slide:nth-child(5) { object-position: 30% 50%; } /* Oikos: la porta a bilico in primo piano */
 @starting-style { .hero__slide.is-active { transform: scale(1); } }
 html.a11y-fermo .hero__slide { transform: none; }
 html:not(.js) .hero__slide:not(:first-child) { display: none; }
@@ -1035,8 +1034,8 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .hero__slide:nth-child(2) { object-position: 65% 50%; } /* Finstral: le vetrate */
   .hero__slide:nth-child(3) { object-position: 35% 50%; } /* Lualdi: il divano e la boiserie */
   .hero__slide:nth-child(4) { object-position: 62% 50%; } /* Cosmet: la finestra e il divano */
-  .hero__slide:nth-child(5) { object-position: 30% 50%; } /* Cromatica: lo spigolo tra il palazzo storico e la facciata */
-  .hero__slide:nth-child(6) { object-position: 25% 50%; } /* Oikos: la porta a bilico aperta */
+  .hero__slide:nth-child(5) { object-position: 25% 50%; } /* Oikos: la porta a bilico aperta */
+  .hero__slide:nth-child(6) { object-position: 42% 50%; } /* Atelier: il tavolo delle consulenze sotto le luci ad anello */
 }
 /* Titolo sulla foto: Inter 300, interlinea stretta e tracking negativo come nei titoli editoriali di architettura.
    Sfumatura scura dal basso per tenere il bianco sopra 4.5:1 su qualsiasi foto del carosello. */
@@ -2252,14 +2251,14 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
     <div class="hero__frame">
       <!-- Carosello: 5 foto in dissolvenza ogni 6 secondi, non cliccabili. Senza JavaScript resta la prima.
            Si ferma al passaggio del mouse, con scheda nascosta e con movimento ridotto. -->
-      <!-- Carosello: Finstral, Lualdi (lualdi.com) e Cosmet (render Smartwood da cosmetgroup.it) da verificare per i diritti d'uso; Cromatica (facciata, 800 px da landing.marcegaglia.com: chiedere l'originale) da verificare per i diritti d'uso; Oikos (Synua Skydoors da oikos.it) da verificare per i diritti d'uso -->
+      <!-- Carosello: Finstral, Lualdi (lualdi.com) e Cosmet (render Smartwood da cosmetgroup.it) da verificare per i diritti d'uso; Oikos (Synua Skydoors da oikos.it) da verificare per i diritti d'uso; per ultima l'Atelier di Casalecchio (foto nostre), poi si ricomincia dalla prima -->
       <div class="hero__slides" id="hero-slides" role="group" aria-roledescription="carousel" aria-label="Infissi Group projects">
         <img class="media media--up hero__slide is-active" src="/assets/img/home/hero-4-1536.webp" srcset="/assets/img/home/hero-4-768.webp 768w, /assets/img/home/hero-4-1024.webp 1024w, /assets/img/home/hero-4-1536.webp 1536w, /assets/img/home/hero-4-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1365" alt="Lounge area with a pergola and glass walls in the Home Design Gallery in Castenaso" loading="eager" fetchpriority="high" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-finstral-vista-1536.webp" srcset="/assets/img/home/hero-finstral-vista-768.webp 768w, /assets/img/home/hero-finstral-vista-1024.webp 1024w, /assets/img/home/hero-finstral-vista-1536.webp 1536w, /assets/img/home/hero-finstral-vista-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1152" alt="Living room with full-height Finstral FIN-Vista glazing overlooking a mountain valley" loading="lazy" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-lualdi-soggiorno-1536.webp" srcset="/assets/img/home/hero-lualdi-soggiorno-768.webp 768w, /assets/img/home/hero-lualdi-soggiorno-1024.webp 1024w, /assets/img/home/hero-lualdi-soggiorno-1536.webp 1536w" sizes="(min-width: 768px) 100vw, 130vw" width="1536" height="864" alt="Living room with light Lualdi wall panels framed in black profiles, a curved sofa and a metal bookcase" loading="lazy" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-cosmet-smartwood-1536.webp" srcset="/assets/img/home/hero-cosmet-smartwood-768.webp 768w, /assets/img/home/hero-cosmet-smartwood-1024.webp 1024w, /assets/img/home/hero-cosmet-smartwood-1536.webp 1536w, /assets/img/home/hero-cosmet-smartwood-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1153" alt="Bright living room with Cosmet Group Smartwood timber windows, a light fabric sofa and wooden furniture" loading="lazy" decoding="async">
-        <img class="media hero__slide" src="/assets/img/home/hero-cromatica-facciata-800.webp" srcset="/assets/img/home/hero-cromatica-facciata-768.webp 768w, /assets/img/home/hero-cromatica-facciata-800.webp 800w" sizes="(min-width: 768px) 100vw, 130vw" width="800" height="600" alt="Building facade clad in Cromatica Marcegaglia panels with a large black-and-white drop pattern, next to a historic building" loading="lazy" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-oikos-skydoors-1536.webp" srcset="/assets/img/home/hero-oikos-skydoors-768.webp 768w, /assets/img/home/hero-oikos-skydoors-1024.webp 1024w, /assets/img/home/hero-oikos-skydoors-1536.webp 1536w, /assets/img/home/hero-oikos-skydoors-1920.webp 1920w" sizes="(min-width: 768px) 100vw, 130vw" width="1920" height="1080" alt="Facade clad in dark vertical slats with a full-height Oikos Synua pivot security door standing open, and tropical plants" loading="lazy" decoding="async">
+        <img class="media hero__slide" src="/assets/img/home/hero-atelier-casalecchio-1536.webp" srcset="/assets/img/home/hero-atelier-casalecchio-768.webp 768w, /assets/img/home/hero-atelier-casalecchio-1024.webp 1024w, /assets/img/home/hero-atelier-casalecchio-1536.webp 1536w, /assets/img/home/hero-atelier-casalecchio-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1365" alt="Consultation table in the Atelier in Casalecchio, with orange chairs, ring lights and sample displays" loading="lazy" decoding="async">
       </div>
       <div class="hero__over">
         <div class="container grid">
