@@ -872,8 +872,10 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
     position: absolute;
     top: 0; right: 0; left: 0;
     z-index: -1;
-    height: calc(100% + 72px);
-    background: linear-gradient(to bottom, rgba(17, 46, 46, 0.72), rgba(17, 46, 46, 0.66) 55%, rgba(17, 46, 46, 0));
+    height: calc(100% + 200px);
+    /* Piena dietro l'header, poi si dissolve in 200px lungo una curva morbida a entrambe le estremità: niente bordo netto e niente
+       alone chiaro dove la sfumatura finisce (una dissolvenza corta e lineare lo fa percepire sulla foto). */
+    background: linear-gradient(to bottom, rgba(17, 46, 46, 0.72) 0, rgba(17, 46, 46, 0.66) calc(100% - 200px), rgba(17, 46, 46, 0.647) calc(100% - 183.3px), rgba(17, 46, 46, 0.611) calc(100% - 166.7px), rgba(17, 46, 46, 0.557) calc(100% - 150px), rgba(17, 46, 46, 0.489) calc(100% - 133.3px), rgba(17, 46, 46, 0.412) calc(100% - 116.7px), rgba(17, 46, 46, 0.33) calc(100% - 100px), rgba(17, 46, 46, 0.248) calc(100% - 83.3px), rgba(17, 46, 46, 0.171) calc(100% - 66.7px), rgba(17, 46, 46, 0.103) calc(100% - 50px), rgba(17, 46, 46, 0.049) calc(100% - 33.3px), rgba(17, 46, 46, 0.013) calc(100% - 16.7px), rgba(17, 46, 46, 0) 100%);
     opacity: 0;
     pointer-events: none;
     transition: opacity var(--dur-ui) var(--ease);
