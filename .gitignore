@@ -1,2 +1,3 @@
 # Credenziali dell'area riservata: restano solo sul server
 api/area/config.php
+__pycache__/
