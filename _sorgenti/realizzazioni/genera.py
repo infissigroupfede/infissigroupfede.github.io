@@ -157,6 +157,15 @@ def val(p, key, lang, what=None):
     v = tr(p[key], lang) if key != "anno" else (str(p["anno"]) if p["anno"] else None)
     return esc(v) if v else todo(lang, what or key)
 
+def sub(p, lang):
+    """Riga descrittiva sotto il nome del progetto (campo sottotitolo); stringa vuota se manca."""
+    return tr(p["sottotitolo"], lang) if p.get("sottotitolo") else ""
+
+def full_title(p, lang, sep=": "):
+    """Nome e riga descrittiva insieme, per <title> (sep ": ") e descrizione (sep ", "): «Casa Verticale: appartamento anni '70…»."""
+    name, d = tr(p["titolo"], lang), sub(p, lang)
+    return f"{name}{sep}{d[0].lower()}{d[1:]}" if d else name
+
 def products(p, lang, links=True):
     if not p["prodotti_usati"]: return todo(lang, L[lang]["s_prod"].lower())
     if not links: return esc(", ".join(tr(x["nome"], lang) for x in p["prodotti_usati"]))
@@ -174,7 +183,8 @@ def card(p, lang):
     return ('        <li class="pcard">\n'
             f'          <a class="pcard__media" href="{u}" tabindex="-1" aria-hidden="true">{img(c["foto"], tr(c["didascalia"], lang), CARD)}</a>\n'
             f'          <div class="pcard__head"><h3 class="pcard__title"><a href="{u}">{esc(tr(p["titolo"], lang))}</a></h3></div>\n'
-            f'          <details class="pcard__details"><summary>{t["details"]}{icon("chevron-down")}</summary>{specs(rows)}</details>\n'
+            + (f'          <p class="pcard__text">{esc(sub(p, lang))}</p>\n' if sub(p, lang) else "")
+            + f'          <details class="pcard__details"><summary>{t["details"]}{icon("chevron-down")}</summary>{specs(rows)}</details>\n'
             '        </li>\n')
 
 def crumbs(lang, items):
@@ -334,8 +344,12 @@ def project_page(p, lang):
     c = p["copertina"]
 
     # niente etichette di tipo o prodotto (testata, barra delle sezioni, scheda): le sole distinzioni sono InLiving e Outdoor
-    head = ('  <section class="page-head project-head" aria-labelledby="page-title">\n    <div class="container grid project-head__row">\n'
-            f'      <h1 id="page-title">{esc(title)}</h1>\n    </div>\n'
+    row = "page-head__grid project-head__row" if sub(p, lang) else "project-head__row"  # con la riga descrittiva: allineamento delle altre testate
+    head = ('  <section class="page-head project-head" aria-labelledby="page-title">\n'
+            f'    <div class="container grid {row}">\n'
+            f'      <h1 id="page-title">{esc(title)}</h1>\n'
+            + (f'      <div class="page-head__lead"><p class="lead">{esc(sub(p, lang))}</p></div>\n' if sub(p, lang) else "")
+            + '    </div>\n'
             f'    <div class="container page-head__media page-head__media--16x9">\n      {img(c["foto"], tr(c["didascalia"], lang), HERO, eager=True)}\n    </div>\n  </section>\n')
 
     # La sequenza di foto salta quelle già in pagina (copertina, foto della storia, prima e dopo): nessuna foto ripetuta
@@ -478,9 +492,10 @@ def run():
             write(c["path"], s)
         for p in PROJECTS:
             title = tr(p["titolo"], lang)
+            full = full_title(p, lang)
             where = f" a {tr(p['luogo'], lang)}" if (lang == "it" and p["luogo"]) else (f" in {tr(p['luogo'], lang)}" if p["luogo"] else "")
             s = page(shells[lang], lang, path=url(p, lang), it=url(p, "it"), en=url(p, "en"),
-                     title=t["p_title"].format(t=title), desc=t["p_desc"].format(t=title, where=where),
+                     title=t["p_title"].format(t=full) if full == title else full, desc=t["p_desc"].format(t=full_title(p, lang, ", "), where=where),
                      og=src(p["copertina"]["foto"], 1024), kind="WebPage", nav_current=False, noindex=bool(p.get("esempio")),
                      comment=[f"INFISSI GROUP, REALIZZAZIONE: {tr(p['titolo'], 'it').upper()} ({url(p, 'it')})", *TEMPLATE_LINES,
                               *([DEMO_LINE] if p.get("esempio") else []), f"DA VERIFICARE: {p.get('verifica') or '-'}"],

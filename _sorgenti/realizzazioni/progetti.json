@@ -2,6 +2,7 @@
   "_istruzioni": [
     "Dati delle realizzazioni: da qui genera.py crea /realizzazioni/ e /en/projects/ con una pagina per progetto.",
     "Testi in due lingue: {\"it\": \"...\", \"en\": \"...\"}. null = dato mancante: in pagina compare un riquadro 'Da inserire'.",
+    "titolo: nome breve del progetto, come negli studi di architettura (es. Casa Verticale), uguale nelle due lingue. sottotitolo: la riga descrittiva sotto il nome (cosa e dove), facoltativa.",
     "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.jpg). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp).",
     "tipo: casa, commerciale, ristrutturazione, nuova-costruzione (anche più di uno).",
     "prodotto: finestre, porte, outdoor, oscuramento, arredo (anche più di uno).",
@@ -21,6 +22,10 @@
       "evidenza": true,
       "verifica": "Progetto vero, testi e dati dal cliente (2026-11-24). Marchi di infissi, blindato, porte e cabina armadio non indicati: aggiungerli se si vuole. Nelle foto 02 e 04 c'è un festone di Halloween; targa dell'auto sfocata nella foto 11.",
       "titolo": {
+        "it": "Casa Terrazza",
+        "en": "Casa Terrazza"
+      },
+      "sottotitolo": {
         "it": "Appartamento ristrutturato con fornitura completa",
         "en": "Renovated apartment with a complete fit-out"
       },
@@ -253,8 +258,12 @@
         "en": "1970s-apartment-full-height-doors"
       },
       "evidenza": true,
-      "verifica": "Progetto vero, testi e dati dal cliente; progetto della casa dell'arch. Domenico Celadine.",
+      "verifica": "Progetto vero, testi e dati dal cliente; progetto della casa dell'arch. Domenico Celadin.",
       "titolo": {
+        "it": "Casa Verticale",
+        "en": "Casa Verticale"
+      },
+      "sottotitolo": {
         "it": "Appartamento anni '70 con porte a tutta altezza",
         "en": "1970s apartment with full-height doors"
       },
@@ -287,12 +296,12 @@
         }
       ],
       "partner": {
-        "it": "Arch. Domenico Celadine, progetto della casa",
-        "en": "Architect Domenico Celadine, home design"
+        "it": "Arch. Domenico Celadin, progetto della casa",
+        "en": "Architect Domenico Celadin, home design"
       },
       "richiesta": {
-        "it": "Un appartamento degli anni '70 a Bologna, ripensato dall'arch. Domenico Celadine attorno alla luce e alla pulizia delle linee.\n\nLa casa di partenza era il classico appartamento bolognese di quegli anni: un ampio ingresso, un salone, un corridoio di 12 m², cucina, bagno, ripostiglio e due camere. Molto spazio restava inutilizzato e le finestre davano su un solo lato, verso il parco.",
-        "en": "A 1970s apartment in Bologna, redesigned by architect Domenico Celadine around light and clean lines.\n\nThe starting point was the classic Bologna apartment of those years: a large entrance hall, a living room, a 12 m² corridor, kitchen, bathroom, storeroom and two bedrooms. A lot of space went unused, and the windows faced one side only, towards the park."
+        "it": "Un appartamento degli anni '70 a Bologna, ripensato dall'arch. Domenico Celadin attorno alla luce e alla pulizia delle linee.\n\nLa casa di partenza era il classico appartamento bolognese di quegli anni: un ampio ingresso, un salone, un corridoio di 12 m², cucina, bagno, ripostiglio e due camere. Molto spazio restava inutilizzato e le finestre davano su un solo lato, verso il parco.",
+        "en": "A 1970s apartment in Bologna, redesigned by architect Domenico Celadin around light and clean lines.\n\nThe starting point was the classic Bologna apartment of those years: a large entrance hall, a living room, a 12 m² corridor, kitchen, bathroom, storeroom and two bedrooms. A lot of space went unused, and the windows faced one side only, towards the park."
       },
       "foto_prima": null,
       "copertina": {
@@ -425,6 +434,10 @@
       "evidenza": true,
       "verifica": "Progetto vero, testi e dati dal cliente.",
       "titolo": {
+        "it": "Casa Ardesia",
+        "en": "Casa Ardesia"
+      },
+      "sottotitolo": {
         "it": "Soggiorno con scorrevole in alluminio bicolore",
         "en": "Living room with a two-tone aluminium sliding door"
       },
@@ -719,7 +732,10 @@
           "it": "Pensavamo a una semplice copertura, ci siamo ritrovati con il posto più bello della casa. Ci passiamo le serate anche a novembre.",
           "en": "We were thinking of a simple cover and ended up with the best place in the house. We spend our evenings there even in November."
         },
-        "autore": {"it": "Laura e Matteo, Casalecchio di Reno", "en": "Laura and Matteo, Casalecchio di Reno"}
+        "autore": {
+          "it": "Laura e Matteo, Casalecchio di Reno",
+          "en": "Laura and Matteo, Casalecchio di Reno"
+        }
       },
       "esempio": true,
       "linea": "outdoor"
@@ -899,7 +915,10 @@
           "it": "Avevamo paura di perdere l'atmosfera della casa. Invece sembra tutto com'era, solo che d'inverno vicino alle finestre non si sente più freddo.",
           "en": "We were afraid of losing the feel of the house. Instead everything looks as it was, except that in winter it is no longer cold next to the windows."
         },
-        "autore": {"it": "Roberto e Anna, Sasso Marconi", "en": "Roberto and Anna, Sasso Marconi"}
+        "autore": {
+          "it": "Roberto e Anna, Sasso Marconi",
+          "en": "Roberto and Anna, Sasso Marconi"
+        }
       },
       "esempio": true,
       "linea": "inliving"
@@ -1329,7 +1348,10 @@
           "it": "Era una soffitta buia, ora è la stanza dove passiamo più tempo.",
           "en": "It was a dark attic; now it's the room where we spend most of our time."
         },
-        "autore": {"it": "Elena e Stefano, San Lazzaro di Savena", "en": "Elena and Stefano, San Lazzaro di Savena"}
+        "autore": {
+          "it": "Elena e Stefano, San Lazzaro di Savena",
+          "en": "Elena and Stefano, San Lazzaro di Savena"
+        }
       },
       "esempio": true,
       "linea": "inliving"
