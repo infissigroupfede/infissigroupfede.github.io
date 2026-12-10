@@ -1642,6 +1642,32 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 }
 .article__notice { padding: var(--space-16) var(--space-24); border-left: 2px solid var(--color-brand); background: var(--color-calce); }
 .article__foot { display: flex; flex-wrap: wrap; gap: var(--space-16) var(--space-32); padding-bottom: clamp(40px, 6vw, 80px); }
+/* Indice degli articoli lunghi (script 11). Sul telefono e sui tablet è un riquadro richiudibile in cima
+   all'articolo, sotto la copertina; da 1200 px sta nella fascia a destra della colonna di lettura, sempre aperto
+   e fermo sotto l'header mentre si scorre. In entrambi i casi segna la sezione che si sta leggendo. */
+.toc { max-width: 72ch; margin-top: var(--space-32); border-block: 1px solid var(--color-line); }
+.toc + .article__body { padding-top: var(--space-32); }
+.toc__title { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); min-height: 48px; color: var(--color-ink); font-size: var(--fs-small); font-weight: 600; list-style: none; cursor: pointer; }
+.toc__title::-webkit-details-marker { display: none; }
+.toc__title:focus-visible { outline: 2px solid var(--color-brand); outline-offset: -2px; }
+.toc__title .icon { width: 18px; height: 18px; transition: transform var(--dur-ui) var(--ease); }
+.toc__box[open] .toc__title .icon { transform: rotate(180deg); }
+.toc__list { display: grid; margin-bottom: var(--space-16); border-left: 1px solid var(--color-line); }
+.toc__list a { display: flex; align-items: center; min-height: 44px; margin-left: -1px; padding: 6px 0 6px var(--space-16); border-left: 2px solid transparent; color: var(--color-ardesia); font-size: var(--fs-small); line-height: 1.4; text-decoration: none; transition: color var(--dur-ui) var(--ease), border-color var(--dur-ui) var(--ease); }
+.toc__list a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+.toc__list a[aria-current] { border-left-color: var(--color-brand); color: var(--color-ink); }
+@media (hover: hover) { .toc__list a:hover { color: var(--color-ink); } }
+@media screen and (min-width: 1200px) {
+  .has-toc { display: grid; grid-template-columns: minmax(0, 72ch) minmax(220px, 1fr); column-gap: clamp(48px, 6vw, 112px); align-items: start; }
+  .has-toc > :not(.toc) { grid-column: 1; }
+  .has-toc > .toc { position: sticky; top: calc(var(--header-h) + var(--space-32)); grid-column: 2; grid-row: 1 / span 2; justify-self: end; width: 100%; max-width: 280px; max-height: calc(100vh - var(--header-h) - 2 * var(--space-32)); margin-top: clamp(40px, 6vw, 80px); overflow-y: auto; overscroll-behavior: contain; border: 0; }
+  .toc + .article__body { padding-top: clamp(40px, 6vw, 80px); }
+  .toc__title { min-height: 0; margin-bottom: var(--space-12); cursor: default; pointer-events: none; }
+  .toc__title .icon { display: none; }
+  .toc__list { margin-bottom: 0; }
+  .toc__list a { display: block; min-height: 0; }
+}
+@media print { .toc { display: none; } }
 /* Moduli nelle pagine: contatti e candidature */
 .contact-form { max-width: 560px; }
 .field__opt { color: var(--color-ardesia); font-weight: 400; }
@@ -2037,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <p><strong>Glass interior doors</strong> are not just functional: they are a design choice too. They transform the space, let natural light through and make rooms more welcoming. They are perfect if you want a <strong>light-filled interior</strong> with a contemporary feel, without giving up your privacy.</p>
         <p>As <strong>Monika Mucha</strong>, key account and store manager at our Casalecchio showroom, explains: “<em>In modern homes the open-plan idea dominates. But when you do need to divide rooms, as with a kitchen and living room, a glass door lets you separate them without shutting them off.”</em><br>Even when you want to keep cooking smells or noise contained, glass keeps a sense of visual continuity and a balance between openness and privacy.</p>
         <p><strong>See-through doors</strong> are increasingly chosen for the living area, where light takes centre stage, but also as an elegant way to separate off the bedrooms. <em>“Glass doors never make you feel shut in. If anything, they make the space feel bigger and everything more harmonious”</em>, Monika adds.</p>
-        <figure><figure><img class="media" src="/assets/img/news/laccate-a-mano-bertolotto-768.jpg" srcset="/assets/img/news/laccate-a-mano-bertolotto-768.jpg 768w, /assets/img/news/laccate-a-mano-bertolotto-1024.jpg 1024w, /assets/img/news/laccate-a-mano-bertolotto-1536.jpg 1536w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="432" alt="Two white lacquered Bertolotto doors with vertical handles in a living room" loading="lazy" decoding="async"></figure>
+        <figure><img class="media" src="/assets/img/news/laccate-a-mano-bertolotto-768.jpg" srcset="/assets/img/news/laccate-a-mano-bertolotto-768.jpg 768w, /assets/img/news/laccate-a-mano-bertolotto-1024.jpg 1024w, /assets/img/news/laccate-a-mano-bertolotto-1536.jpg 1536w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="432" alt="Two white lacquered Bertolotto doors with vertical handles in a living room" loading="lazy" decoding="async"></figure>
         <h2>Where they make a difference</h2>
         <p>Versatility is one of the great strengths of <strong>glass interior doors</strong>.<br>They work well in many different parts of the home:</p>
         <ul><li><strong>Living room and kitchen:</strong> the ideal solution if you love open-plan living but want to be able to separate the spaces when you need to.<br></li>
@@ -2074,7 +2100,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <p>Choosing a glass door means <strong>combining beauty</strong> and <strong>practicality</strong>.<br>In terms of looks, the visual lightness and transparency of the material make the space feel larger, while natural light brings out the colours and materials around it.<br>In practical terms, toughened glass offers safety, strength and easy maintenance.</p>
         <p>One aspect that is often underestimated is the <strong>perception of space</strong>: even in small rooms, glass creates visual depth and makes the room feel more harmonious.<br><em>“Glass</em> <em>doors</em> <em>are</em> <em>true</em> <em>design</em> <em>features</em> <em>in</em> <em>their</em> <em>own</em> <em>right”</em>, Monika points out. <em>“In some cases they don’t even look like doors: they become an integral part of the design. Think of designer aluminium systems with large glass panels that can be more than three metres high. These are solutions that bring together technology and contemporary style.”</em></p>
         <p>The result is a balance of visual comfort and technical performance, perfect if you love bright homes where every detail has been thought through.</p>
-        <figure><figure><img class="media" src="/assets/img/news/bertolotto-porte-infissi-group-768.jpg" srcset="/assets/img/news/bertolotto-porte-infissi-group-768.jpg 768w, /assets/img/news/bertolotto-porte-infissi-group-1024.jpg 1024w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="432" alt="Bertolotto glass sliding door with a black frame" loading="lazy" decoding="async"></figure>
+        <figure><img class="media" src="/assets/img/news/bertolotto-porte-infissi-group-768.jpg" srcset="/assets/img/news/bertolotto-porte-infissi-group-768.jpg 768w, /assets/img/news/bertolotto-porte-infissi-group-1024.jpg 1024w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="432" alt="Bertolotto glass sliding door with a black frame" loading="lazy" decoding="async"></figure>
         <h2>Costs and price ranges</h2>
         <p>The price of a <strong>glass door</strong> depends on the type of glass, the finish, the opening system and the size.<br><strong>Standard options</strong> with frosted or clear glass are affordable and a very good investment in terms of looks and function.<br><strong>Made-to-measure models</strong>, on the other hand, let you customise every detail, from the aluminium profiles to sandblasted designs, and call for a larger budget, in proportion to how exclusive the result is.</p>
         <p>Sliding doors and doors with aluminium frames, much appreciated for their contemporary look, sit in the mid-to-high price range, but over time they give you better looks and better performance.</p>
@@ -3163,6 +3189,60 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       });
     }, { rootMargin: "-40% 0px -55% 0px" });
     navLinks.forEach((a) => { const s = document.getElementById(a.hash.slice(1)); if (s) spy.observe(s); });
+  }
+
+  /* -------------------------------------------------------------------
+     11. Indice dell'articolo: negli articoli con almeno 4 sezioni (h2) l'indice si crea qui, dai titoli;
+         il CSS lo mette in cima all'articolo (richiudibile) o, da 1200 px, nella fascia a destra. Il link della sezione che si sta leggendo (l'ultima il cui
+         titolo ha superato il terzo alto dello schermo) è segnato con aria-current.
+     ------------------------------------------------------------------- */
+  const artBody = $(".article__body");
+  const artHeads = artBody ? $$(":scope > h2", artBody) : [];
+  if (artHeads.length >= 4) {
+    const en = root.lang === "en";
+    const slug = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/ /g, "-").slice(0, 60) || "sezione";
+    const toc = document.createElement("nav");
+    toc.className = "toc";
+    toc.setAttribute("aria-labelledby", "toc-title");
+    toc.innerHTML = `<details class="toc__box"><summary class="toc__title" id="toc-title">${en ? "On this page" : "In questa pagina"}<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><ol class="toc__list"></ol></details>`;
+    const list = $(".toc__list", toc);
+    const links = artHeads.map((h) => {
+      if (!h.id) {
+        let id = slug(h.textContent), n = 2;
+        while (document.getElementById(id)) id = `${slug(h.textContent)}-${n++}`;
+        h.id = id;
+      }
+      const li = document.createElement("li"), a = document.createElement("a");
+      a.href = `#${h.id}`;
+      a.textContent = h.textContent.trim();
+      li.append(a);
+      list.append(li);
+      return a;
+    });
+    artBody.parentElement.classList.add("has-toc");
+    artBody.before(toc);
+    // Da 1200 px l'indice è sempre aperto (il titolo non si clicca); sotto parte chiuso e si richiude dopo la scelta
+    const wide = matchMedia("(min-width: 1200px)"), box = $(".toc__box", toc), sum = $(".toc__title", toc);
+    const fit = () => { box.open = wide.matches; sum.tabIndex = wide.matches ? -1 : 0; };
+    fit();
+    wide.addEventListener("change", fit);
+    list.addEventListener("click", (e) => { if (e.target.closest("a") && !wide.matches) box.open = false; });
+    let current = -1, queued = false;
+    const mark = () => {
+      queued = false;
+      const line = innerHeight / 3;
+      let i = -1;
+      artHeads.forEach((h, k) => { if (h.getBoundingClientRect().top <= line) i = k; });
+      // in fondo alla pagina l'ultima sezione può non arrivare al terzo alto: si segna lei
+      if (innerHeight + scrollY >= root.scrollHeight - 2 && artHeads[artHeads.length - 1].getBoundingClientRect().top < innerHeight) i = artHeads.length - 1;
+      if (i === current) return;
+      if (current >= 0) links[current].removeAttribute("aria-current");
+      if (i >= 0) links[i].setAttribute("aria-current", "true");
+      current = i;
+    };
+    addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
+    addEventListener("resize", mark);
+    mark();
   }
 
   /* -------------------------------------------------------------------

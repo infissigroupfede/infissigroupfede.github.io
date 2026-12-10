@@ -1642,6 +1642,32 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 }
 .article__notice { padding: var(--space-16) var(--space-24); border-left: 2px solid var(--color-brand); background: var(--color-calce); }
 .article__foot { display: flex; flex-wrap: wrap; gap: var(--space-16) var(--space-32); padding-bottom: clamp(40px, 6vw, 80px); }
+/* Indice degli articoli lunghi (script 11). Sul telefono e sui tablet è un riquadro richiudibile in cima
+   all'articolo, sotto la copertina; da 1200 px sta nella fascia a destra della colonna di lettura, sempre aperto
+   e fermo sotto l'header mentre si scorre. In entrambi i casi segna la sezione che si sta leggendo. */
+.toc { max-width: 72ch; margin-top: var(--space-32); border-block: 1px solid var(--color-line); }
+.toc + .article__body { padding-top: var(--space-32); }
+.toc__title { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); min-height: 48px; color: var(--color-ink); font-size: var(--fs-small); font-weight: 600; list-style: none; cursor: pointer; }
+.toc__title::-webkit-details-marker { display: none; }
+.toc__title:focus-visible { outline: 2px solid var(--color-brand); outline-offset: -2px; }
+.toc__title .icon { width: 18px; height: 18px; transition: transform var(--dur-ui) var(--ease); }
+.toc__box[open] .toc__title .icon { transform: rotate(180deg); }
+.toc__list { display: grid; margin-bottom: var(--space-16); border-left: 1px solid var(--color-line); }
+.toc__list a { display: flex; align-items: center; min-height: 44px; margin-left: -1px; padding: 6px 0 6px var(--space-16); border-left: 2px solid transparent; color: var(--color-ardesia); font-size: var(--fs-small); line-height: 1.4; text-decoration: none; transition: color var(--dur-ui) var(--ease), border-color var(--dur-ui) var(--ease); }
+.toc__list a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+.toc__list a[aria-current] { border-left-color: var(--color-brand); color: var(--color-ink); }
+@media (hover: hover) { .toc__list a:hover { color: var(--color-ink); } }
+@media screen and (min-width: 1200px) {
+  .has-toc { display: grid; grid-template-columns: minmax(0, 72ch) minmax(220px, 1fr); column-gap: clamp(48px, 6vw, 112px); align-items: start; }
+  .has-toc > :not(.toc) { grid-column: 1; }
+  .has-toc > .toc { position: sticky; top: calc(var(--header-h) + var(--space-32)); grid-column: 2; grid-row: 1 / span 2; justify-self: end; width: 100%; max-width: 280px; max-height: calc(100vh - var(--header-h) - 2 * var(--space-32)); margin-top: clamp(40px, 6vw, 80px); overflow-y: auto; overscroll-behavior: contain; border: 0; }
+  .toc + .article__body { padding-top: clamp(40px, 6vw, 80px); }
+  .toc__title { min-height: 0; margin-bottom: var(--space-12); cursor: default; pointer-events: none; }
+  .toc__title .icon { display: none; }
+  .toc__list { margin-bottom: 0; }
+  .toc__list a { display: block; min-height: 0; }
+}
+@media print { .toc { display: none; } }
 /* Moduli nelle pagine: contatti e candidature */
 .contact-form { max-width: 560px; }
 .field__opt { color: var(--color-ardesia); font-weight: 400; }
@@ -2036,7 +2062,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h2>Interior or exterior? A difference that counts (on price too)</h2>
         <p>First of all, it is worth clarifying the difference between interior and exterior doors. <strong>Interior doors</strong> do not need to provide thermal insulation or weather resistance, as a front door does. However, they must stand up to everyday use and fit in visually with the room and, if well designed, they can also help improve the acoustics of a space.</p>
         <p>In short, we are not just talking about “open and shut”. A good interior door can lift an entire interior design scheme, while a hasty choice can become a jarring detail that stands out straight away.</p>
-        <figure><figure><img class="media" src="/assets/img/news/pantonext-oit-1218-768.jpg" srcset="/assets/img/news/pantonext-oit-1218-768.jpg 768w, /assets/img/news/pantonext-oit-1218-1024.jpg 1024w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="768" alt="Grey lacquered Bertolotto door, open, in a living room" loading="lazy" decoding="async"></figure>
+        <figure><img class="media" src="/assets/img/news/pantonext-oit-1218-768.jpg" srcset="/assets/img/news/pantonext-oit-1218-768.jpg 768w, /assets/img/news/pantonext-oit-1218-1024.jpg 1024w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="768" alt="Grey lacquered Bertolotto door, open, in a living room" loading="lazy" decoding="async"></figure>
         <h2>Which material should you choose? Balancing looks, budget and practicality</h2>
         <p><strong>Laminate, lacquer, solid wood, glass, metal…</strong> The list of <strong>materials for interior doors</strong> is long and varied. But which one is really right for you?</p>
         <p><em>“Our best-seller is the lacquered door”,</em> explains <strong>Eleonora Guidotti</strong>, key account manager at Infissi Group, <em>“because it conveys elegance and clean lines, and it is perfect for anyone who wants a home with a modern, polished look.”</em></p>
@@ -2061,7 +2087,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <p>A basic laminate door can be surprisingly affordable: there are models on the market that cost far less than you might imagine. At the other end of the scale, a designer lacquered model or a non-standard size can <strong>go beyond €700-800</strong>, excluding installation.</p>
         <p>But be careful: price isn’t everything. An inexpensive door that is well installed can work better (and last longer) than an expensive one that is badly fitted.</p>
         <p>That is why relying on skilled professionals can make the difference between a good deal and a false economy.</p>
-        <figure><figure><img class="media" src="/assets/img/news/porta-scorrevole-bertolotto-768.jpg" srcset="/assets/img/news/porta-scorrevole-bertolotto-768.jpg 768w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="768" alt="Light-coloured Bertolotto sliding door next to an indoor garden" loading="lazy" decoding="async"></figure>
+        <figure><img class="media" src="/assets/img/news/porta-scorrevole-bertolotto-768.jpg" srcset="/assets/img/news/porta-scorrevole-bertolotto-768.jpg 768w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="768" alt="Light-coloured Bertolotto sliding door next to an indoor garden" loading="lazy" decoding="async"></figure>
         <h2>Save, yes, but wisely</h2>
         <p>Saving on interior doors is possible, but you need to know <strong>where it makes sense and where it doesn’t</strong>. A few pointers:</p>
         <ul><li><strong>Look at current promotions</strong>: many showrooms, Infissi Group included, offer <strong>seasonal deals, outlet items and in-stock models ready for delivery</strong> with significant discounts.<br></li>
@@ -3158,6 +3184,60 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       });
     }, { rootMargin: "-40% 0px -55% 0px" });
     navLinks.forEach((a) => { const s = document.getElementById(a.hash.slice(1)); if (s) spy.observe(s); });
+  }
+
+  /* -------------------------------------------------------------------
+     11. Indice dell'articolo: negli articoli con almeno 4 sezioni (h2) l'indice si crea qui, dai titoli;
+         il CSS lo mette in cima all'articolo (richiudibile) o, da 1200 px, nella fascia a destra. Il link della sezione che si sta leggendo (l'ultima il cui
+         titolo ha superato il terzo alto dello schermo) è segnato con aria-current.
+     ------------------------------------------------------------------- */
+  const artBody = $(".article__body");
+  const artHeads = artBody ? $$(":scope > h2", artBody) : [];
+  if (artHeads.length >= 4) {
+    const en = root.lang === "en";
+    const slug = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/ /g, "-").slice(0, 60) || "sezione";
+    const toc = document.createElement("nav");
+    toc.className = "toc";
+    toc.setAttribute("aria-labelledby", "toc-title");
+    toc.innerHTML = `<details class="toc__box"><summary class="toc__title" id="toc-title">${en ? "On this page" : "In questa pagina"}<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><ol class="toc__list"></ol></details>`;
+    const list = $(".toc__list", toc);
+    const links = artHeads.map((h) => {
+      if (!h.id) {
+        let id = slug(h.textContent), n = 2;
+        while (document.getElementById(id)) id = `${slug(h.textContent)}-${n++}`;
+        h.id = id;
+      }
+      const li = document.createElement("li"), a = document.createElement("a");
+      a.href = `#${h.id}`;
+      a.textContent = h.textContent.trim();
+      li.append(a);
+      list.append(li);
+      return a;
+    });
+    artBody.parentElement.classList.add("has-toc");
+    artBody.before(toc);
+    // Da 1200 px l'indice è sempre aperto (il titolo non si clicca); sotto parte chiuso e si richiude dopo la scelta
+    const wide = matchMedia("(min-width: 1200px)"), box = $(".toc__box", toc), sum = $(".toc__title", toc);
+    const fit = () => { box.open = wide.matches; sum.tabIndex = wide.matches ? -1 : 0; };
+    fit();
+    wide.addEventListener("change", fit);
+    list.addEventListener("click", (e) => { if (e.target.closest("a") && !wide.matches) box.open = false; });
+    let current = -1, queued = false;
+    const mark = () => {
+      queued = false;
+      const line = innerHeight / 3;
+      let i = -1;
+      artHeads.forEach((h, k) => { if (h.getBoundingClientRect().top <= line) i = k; });
+      // in fondo alla pagina l'ultima sezione può non arrivare al terzo alto: si segna lei
+      if (innerHeight + scrollY >= root.scrollHeight - 2 && artHeads[artHeads.length - 1].getBoundingClientRect().top < innerHeight) i = artHeads.length - 1;
+      if (i === current) return;
+      if (current >= 0) links[current].removeAttribute("aria-current");
+      if (i >= 0) links[i].setAttribute("aria-current", "true");
+      current = i;
+    };
+    addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
+    addEventListener("resize", mark);
+    mark();
   }
 
   /* -------------------------------------------------------------------
