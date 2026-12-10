@@ -1430,6 +1430,18 @@ label.cookie__cat { cursor: pointer; }
 .rv.rv--in :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.rv--in.model__media > *, .rv.rv--in:is(.seq, .pgallery > li) a > .media { transform: none; transition: transform var(--rv-zoom-t) var(--ease-out) var(--rv-d, 0ms); }
 html.a11y-fermo .rv, html.a11y-fermo .rv.attach::before { opacity: 1; transform: none; }
 html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, html.a11y-fermo .rv.model__media > *, html.a11y-fermo .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
+/* Partizioni (griglie e liste divise da filetti, come le aree prodotto e le fasi di lavoro): la tessera resta
+   ferma e la griglia emerge, i filetti passano piano da trasparenti al loro colore; il contenuto sale subito dopo,
+   come nel resto della pagina. Solo colori e opacità: nessun filetto si muove. */
+:root { --rv-l: 1000ms; --rv-l-dopo: 120ms; }
+@media (min-width: 1024px) { :root { --rv-l: 1400ms; --rv-l-dopo: 160ms; } }
+@media screen {
+  html:not(.a11y-fermo) .rv.rv--linee { opacity: 1; transform: none; }
+  html:not(.a11y-fermo) .rv.rv--linee:not(.rv--in) { border-color: transparent !important; background-color: transparent !important; }
+  html:not(.a11y-fermo) .rv.rv--linee.rv--in { transition: border-color var(--rv-l) cubic-bezier(0.25, 0.1, 0.25, 1) var(--rv-d, 0ms), background-color var(--rv-l) cubic-bezier(0.25, 0.1, 0.25, 1) var(--rv-d, 0ms); }
+  html:not(.a11y-fermo) .rv.rv--linee > *, html:not(.a11y-fermo) .rv.rv--linee::before { opacity: 0; transform: translate3d(0, var(--rv-y), 0); }
+  html:not(.a11y-fermo) .rv.rv--linee.rv--in > *, html:not(.a11y-fermo) .rv.rv--linee.rv--in::before { opacity: 1; transform: none; transition: opacity var(--rv-o) cubic-bezier(0.33, 1, 0.68, 1) calc(var(--rv-d, 0ms) + var(--rv-l-dopo)), transform var(--rv-t) var(--ease-out) calc(var(--rv-d, 0ms) + var(--rv-l-dopo)); }
+}
 /* Apertura: percorso, titolo e sottotitolo della testata (e la scritta sulla foto della home) entrano in sequenza
    appena la pagina si apre, senza script e quindi senza lampi; la foto della testata si assesta solo con il
    transform, così resta visibile da subito. */
@@ -3177,8 +3189,11 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     const show = (el, delay = 0) => {
       el.style.setProperty("--rv-d", `${delay}ms`);
       el.classList.add("rv--in");
-      // a comparsa finita si tolgono le classi: l'elemento torna alle sue transizioni (hover, ecc.)
-      setTimeout(() => { el.classList.remove("rv", "rv--in"); el.style.removeProperty("--rv-d"); }, LONGEST + delay);
+      // a comparsa finita si tolgono le classi: l'elemento torna alle sue transizioni (hover, ecc.) e ai suoi bordi
+      setTimeout(() => {
+        el.classList.remove("rv", "rv--in", "rv--linee");
+        el.style.removeProperty("--rv-d");
+      }, LONGEST + delay);
       const num = el.matches(".fact") && $(".fact__num", el);
       if (num) count(num, delay);
     };
@@ -3209,7 +3224,24 @@ const FORM_ENDPOINT = "/api/preventivo.php";
         lane.set(key, start + (els.length - 1) * step + STEP);
       });
     }, { rootMargin: `9999px 0px ${small ? "-7%" : "-12%"} 0px` });
-    hidden.forEach((el) => { el.classList.add("rv"); io.observe(el); });
+    // Partizioni: chi ha dei filetti (bordi pieni, angoli vivi) non scivola intero; resta fermo e i filetti
+    // emergono in dissolvenza (CSS). La tessera senza filetti propri (la prima della griglia) segue le sorelle.
+    // Tutte le letture prima delle scritture
+    const lined = hidden.map((el) => {
+      const cs = getComputedStyle(el);
+      if (el.matches("a, button") || parseFloat(cs.borderTopLeftRadius) || parseFloat(cs.borderBottomRightRadius)) return null;
+      const has = ["Top", "Right", "Bottom", "Left"].some((side) => {
+        const c = cs[`border${side}Color`];
+        return parseFloat(cs[`border${side}Width`]) > 0 && cs[`border${side}Style`] === "solid" && c !== "transparent" && !/,\s*0\)$/.test(c);
+      });
+      return { has };
+    });
+    const framed = new Set(hidden.filter((el, i) => lined[i] && lined[i].has).map((el) => el.parentElement));
+    hidden.forEach((el, i) => {
+      if (lined[i] && (lined[i].has || framed.has(el.parentElement))) el.classList.add("rv--linee");
+      el.classList.add("rv");
+      io.observe(el);
+    });
     // Con la tastiera un elemento ancora nascosto compare subito al primo focus
     document.addEventListener("focusin", (e) => {
       const el = e.target.closest && e.target.closest(".rv:not(.rv--in)");
