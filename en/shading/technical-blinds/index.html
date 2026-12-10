@@ -1255,7 +1255,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2007,7 +2007,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <h1 id="page-title">Technical blinds</h1>
       <div class="page-head__lead stack">
         <p class="lead">Made-to-measure blinds with clean lines to filter light, darken rooms and keep out the heat: roller, pleated, Venetian, vertical and skylight blinds. We are an official Mottura dealer in Bologna.</p>
-        <p class="brandline"><span class="brandline__label">Official retailer</span><img src="/assets/img/partner/mottura.svg" width="112" height="23" alt="Mottura" decoding="async"></p>
+        <p class="brandline"><span class="brandline__label">Official dealer</span><img src="/assets/img/partner/mottura.svg" width="112" height="23" alt="Mottura" decoding="async"></p>
       </div>
     </div>
     <div class="container page-head__media">
@@ -2019,7 +2019,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid split">
       <div class="split__a stack">
         <span class="tag model__brand">Mottura</span>
-        <h2 id="rullo-title">Roller and day and night</h2>
+        <h2 id="rullo-title">Roller and day/night</h2>
         <div class="model__media"><img class="media" src="/assets/img/tende/mottura-giorno-notte-768.jpg" srcset="/assets/img/tende/mottura-giorno-notte-768.jpg 768w, /assets/img/tende/mottura-giorno-notte-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="512" alt="Double-height living room with white striped Mottura day and night blinds over the glazing" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
@@ -2215,13 +2215,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2261,7 +2264,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

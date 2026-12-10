@@ -208,7 +208,7 @@
           "foto": "appartamento-fornitura-completa/11",
           "didascalia": {
             "it": "Una finestra bianca all'interno, con il cassonetto coordinato sotto le travi a vista",
-            "en": "A window that is white on the inside, with a matching roller-shutter box below the exposed beams"
+            "en": "A window that is white on the inside, with a matching roller shutter box below the exposed beams"
           }
         }
       ],
@@ -610,7 +610,7 @@
         "foto": "outdoor-19",
         "didascalia": {
           "it": "Veranda vetrata con struttura scura, illuminata di sera",
-          "en": "Dark-framed glazed veranda, lit up in the evening"
+          "en": "Dark-framed glass veranda, lit up in the evening"
         }
       },
       "soluzione": [
@@ -622,7 +622,7 @@
           "foto": "outdoor-17",
           "didascalia": {
             "it": "Veranda vetrata con struttura scura e luci a LED, di sera",
-            "en": "Glazed veranda with a dark frame and LED lights, in the evening"
+            "en": "Glass veranda with a dark frame and LED lights, in the evening"
           }
         },
         {
@@ -719,7 +719,7 @@
           "it": "Pensavamo a una semplice copertura, ci siamo ritrovati con il posto più bello della casa. Ci passiamo le serate anche a novembre.",
           "en": "We were thinking of a simple cover and ended up with the best place in the house. We spend our evenings there even in November."
         },
-        "autore": "Laura e Matteo, Casalecchio di Reno"
+        "autore": {"it": "Laura e Matteo, Casalecchio di Reno", "en": "Laura and Matteo, Casalecchio di Reno"}
       },
       "esempio": true,
       "linea": "outdoor"
@@ -899,7 +899,7 @@
           "it": "Avevamo paura di perdere l'atmosfera della casa. Invece sembra tutto com'era, solo che d'inverno vicino alle finestre non si sente più freddo.",
           "en": "We were afraid of losing the feel of the house. Instead everything looks as it was, except that in winter it is no longer cold next to the windows."
         },
-        "autore": "Roberto e Anna, Sasso Marconi"
+        "autore": {"it": "Roberto e Anna, Sasso Marconi", "en": "Roberto and Anna, Sasso Marconi"}
       },
       "esempio": true,
       "linea": "inliving"
@@ -1089,7 +1089,7 @@
       ],
       "partner": {
         "it": "Nessuno: rilievo e posa seguiti da noi",
-        "en": "None: survey and installation by our team"
+        "en": "None – survey and installation by our own team"
       },
       "richiesta": {
         "it": "Un appartamento al terzo piano con serramenti in alluminio degli anni Ottanta, freddi e rumorosi verso la strada.\n\nIl regolamento di condominio chiedeva di mantenere il colore bianco e i cassonetti esistenti.",
@@ -1329,7 +1329,7 @@
           "it": "Era una soffitta buia, ora è la stanza dove passiamo più tempo.",
           "en": "It was a dark attic; now it's the room where we spend most of our time."
         },
-        "autore": "Elena e Stefano, San Lazzaro di Savena"
+        "autore": {"it": "Elena e Stefano, San Lazzaro di Savena", "en": "Elena and Stefano, San Lazzaro di Savena"}
       },
       "esempio": true,
       "linea": "inliving"

@@ -47,7 +47,7 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="Infissi Group: finestre, porte e outdoor a Bologna">
-<meta property="og:description" content="L'arte dell'abitare. Finestre, porte, outdoor e sicurezza a Bologna, con showroom a Castenaso e Casalecchio di Reno.">
+<meta property="og:description" content="L’arte dell’abitare. Finestre, porte, outdoor e sicurezza a Bologna, con showroom a Castenaso e Casalecchio di Reno.">
 <meta property="og:url" content="https://infissigroup.com/">
 <!-- Open Graph: meglio un ritaglio dedicato 1200x630 della stessa foto -->
 <!-- Anteprima per WhatsApp e social. Indirizzo assoluto sul sito di anteprima (GitHub Pages):
@@ -56,7 +56,7 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1200">
-<meta property="og:image:alt" content="Infissi Group, l'arte dell'abitare: showroom con vetrate scorrevoli e salotto">
+<meta property="og:image:alt" content="Infissi Group, l’arte dell’abitare: showroom con vetrate scorrevoli e salotto">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#FFFFFF">
 <!-- Favicon ricavate dal simbolo del logo: favicon.ico (16 e 32 px), favicon.svg, apple-touch-icon.png (180 px) -->
@@ -1434,7 +1434,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2025,7 +2025,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 /* Loghi di certificazioni e riconoscimenti: al clic si aprono in una finestra, circa cinque volte la miniatura */
 a.zoomable { display: inline-block; cursor: zoom-in; transition: opacity var(--dur-fast) var(--ease); }
 a.zoomable:hover { opacity: 0.85; }
-a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* filetto solo sull'attestato, che ha il fondo bianco */
+a.zoomable img[src*="cribis-prime-company-attestato"] { box-shadow: 0 0 0 1px var(--color-line); } /* filetto solo sulla miniatura dell'attestato, che ha il fondo bianco: il marchio CRIBIS resta senza */
 /* Certificazioni ingrandite: solo il logo (PNG trasparente) su un velo chiaro, senza riquadro, pulsanti né didascalia.
    Si chiude con Esc o con un clic o un tocco in qualsiasi punto. */
 .lightbox.lightbox--doc { width: fit-content; height: fit-content; max-width: calc(100% - 32px); max-height: calc(100% - 32px); margin: auto; overflow: visible; background: transparent; color: var(--color-ink); cursor: zoom-out; }
@@ -2099,7 +2099,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
             <a class="nav__link" href="/chi-siamo/azienda/" data-panel="nav-chi-siamo">Chi siamo</a>
             <div class="nav__panel" id="nav-chi-siamo">
               <ul class="nav__sub">
-                <li><a href="/chi-siamo/azienda/">L'azienda</a></li>
+                <li><a href="/chi-siamo/azienda/">L’azienda</a></li>
                 <li><a href="/chi-siamo/team/">Il nostro team</a></li>
                 <li><a href="/chi-siamo/plus/">I nostri plus</a></li>
               </ul>
@@ -2152,7 +2152,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
                     <li><a href="/arredo-design/cabine-armadio/">Cabine armadio</a></li>
                     <li><a href="/arredo-design/superfici/">Superfici</a></li>
                     <li><a href="/arredo-design/tessuti-tendaggi/">Tessuti e tendaggi</a></li>
-                    <li><a href="/arredo-design/scale/">Scale d'arredo</a></li>
+                    <li><a href="/arredo-design/scale/">Scale d’arredo</a></li>
                   </ul>
                 </div>
               </div>
@@ -2244,7 +2244,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         <img class="media hero__slide" src="assets/img/home/hero-lualdi-soggiorno-1536.webp" srcset="assets/img/home/hero-lualdi-soggiorno-768.webp 768w, assets/img/home/hero-lualdi-soggiorno-1024.webp 1024w, assets/img/home/hero-lualdi-soggiorno-1536.webp 1536w" sizes="(min-width: 768px) 100vw, 130vw" width="1536" height="864" alt="Soggiorno con parete a pannelli chiari Lualdi incorniciati da profili neri, divano curvo e libreria in metallo" loading="lazy" decoding="async">
         <img class="media hero__slide" src="assets/img/home/hero-cosmet-smartwood-1536.webp" srcset="assets/img/home/hero-cosmet-smartwood-768.webp 768w, assets/img/home/hero-cosmet-smartwood-1024.webp 1024w, assets/img/home/hero-cosmet-smartwood-1536.webp 1536w, assets/img/home/hero-cosmet-smartwood-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1153" alt="Soggiorno luminoso con finestre in legno Smartwood di Cosmet Group, divano in tessuto chiaro e mobili in legno" loading="lazy" decoding="async">
         <img class="media hero__slide" src="assets/img/home/hero-oikos-skydoors-1536.webp" srcset="assets/img/home/hero-oikos-skydoors-768.webp 768w, assets/img/home/hero-oikos-skydoors-1024.webp 1024w, assets/img/home/hero-oikos-skydoors-1536.webp 1536w, assets/img/home/hero-oikos-skydoors-1920.webp 1920w" sizes="(min-width: 768px) 100vw, 130vw" width="1920" height="1080" alt="Facciata rivestita in doghe verticali scure con porta blindata Oikos Synua a bilico a tutta altezza, aperta, e piante tropicali" loading="lazy" decoding="async">
-        <img class="media hero__slide" src="assets/img/home/hero-atelier-casalecchio-1536.webp" srcset="assets/img/home/hero-atelier-casalecchio-768.webp 768w, assets/img/home/hero-atelier-casalecchio-1024.webp 1024w, assets/img/home/hero-atelier-casalecchio-1536.webp 1536w, assets/img/home/hero-atelier-casalecchio-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1365" alt="Tavolo per le consulenze nell'Atelier di Casalecchio, con sedute arancioni, luci ad anello e i campionari esposti" loading="lazy" decoding="async">
+        <img class="media hero__slide" src="assets/img/home/hero-atelier-casalecchio-1536.webp" srcset="assets/img/home/hero-atelier-casalecchio-768.webp 768w, assets/img/home/hero-atelier-casalecchio-1024.webp 1024w, assets/img/home/hero-atelier-casalecchio-1536.webp 1536w, assets/img/home/hero-atelier-casalecchio-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1365" alt="Tavolo per le consulenze nell’Atelier di Casalecchio, con sedute arancioni, luci ad anello e i campionari esposti" loading="lazy" decoding="async">
       </div>
       <div class="hero__over">
         <div class="container grid">
@@ -2253,7 +2253,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       </div>
     </div>
     <div class="container grid hero__grid">
-      <h2 class="hero__title"><span>Infissi Group</span> <span>l'arte dell'abitare<span class="hero__dot">.</span></span></h2>
+      <h2 class="hero__title"><span>Infissi Group</span> <span>l’arte dell’abitare<span class="hero__dot">.</span></span></h2>
       <div class="hero__aside">
         <p class="lead">Finestre, porte, sistemi outdoor e di sicurezza per la tua casa a Bologna. Ti aiutiamo a scegliere in showroom, prendiamo le misure a casa tua e installiamo con posa certificata.</p>
         <div class="actions">
@@ -2270,7 +2270,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       <div class="split__a stack">
         <h2 class="attach" id="selezione-title">Più produttori, un solo referente</h2>
         <p class="lead">Non produciamo infissi e sistemi di arredo: li scegliamo. Lavoriamo con brand del made in Italy selezionati e accreditati per qualità costruttiva, design e prestazioni. Sono i nostri prodotti ad adattarsi al progetto, allo stile e al budget del cliente, e non viceversa.</p>
-        <p>Siamo Studio Partner Finstral per gli infissi in PVC e partner Cosmet per gli infissi in legno, in alluminio e per il sistema misto legno-alluminio. Copriamo la gamma delle porte d'arredo con Bertolotto e Lualdi, i portoni di design e sicurezza con Oikos e Dierre. Per i sistemi outdoor, le tende da sole e l'oscuramento lavoriamo con Gaviota, per le tende tecniche e le tende morbide con Mottura. Con molti altri brand copriamo tutte le esigenze del foro muro, per costruzioni residenziali, commerciali e industriali.</p>
+        <p>Siamo Studio Partner Finstral per gli infissi in PVC e alluminio e partner Cosmet per gli infissi in legno, in alluminio e per il sistema misto legno-alluminio. Copriamo la gamma delle porte d’arredo con Bertolotto e Lualdi, i portoni di design e sicurezza con Oikos e Dierre. Per i sistemi outdoor, le tende da sole e l’oscuramento lavoriamo con Gaviota, per le tende tecniche e le tende morbide con Mottura. Con molti altri brand copriamo tutte le esigenze del foro muro, per costruzioni residenziali, commerciali e industriali.</p>
       </div>
       <ul class="split__b pillars">
         <li class="pillar">
@@ -2288,7 +2288,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         </li>
         <li class="pillar">
           <h3>Un unico referente</h3>
-          <p>Un consulente ti segue dalla scelta alla posa. Commerciali, tecnici rilevatori, posatori e collaudatori sono tutti dipendenti dell'azienda: sai chi entra in casa e chi risponde del lavoro.</p>
+          <p>Un consulente ti segue dalla scelta alla posa. Commerciali, tecnici rilevatori, posatori e collaudatori sono tutti dipendenti dell’azienda: sai chi entra in casa e chi risponde del lavoro.</p>
         </li>
       </ul>
     </div>
@@ -2340,8 +2340,8 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
             <!-- Foto Lualdi (lualdi.com): verificare i diritti d'uso -->
             <img class="media" src="assets/img/home/area-porte-v3-425.jpg" srcset="assets/img/home/area-porte-v3-300.jpg 300w, assets/img/home/area-porte-v3-425.jpg 425w" sizes="(min-width: 1024px) 24vw, (min-width: 768px) 46vw, 135px" width="425" height="531" alt="Porte scorrevoli Lualdi Shoin Gallery in vetro con profili neri, in un soggiorno" loading="lazy" decoding="async">
           </div>
-          <h3 class="area__name"><a class="area__link" href="/porte/">Porte interne e blindate</a></h3>
-          <p class="area__desc">Lualdi, Linvisibile, Bertolotto, Oikos e Dierre</p>
+          <h3 class="area__name"><a class="area__link" href="/porte/">Porte interne</a></h3>
+          <p class="area__desc">Lualdi, Linvisibile e Bertolotto</p>
         </li>
         <li class="area">
           <div class="area__media">
@@ -2377,7 +2377,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
             <img class="media" src="assets/img/home/area-sicurezza-v2-600.jpg" srcset="assets/img/home/area-sicurezza-v2-300.jpg 300w, assets/img/home/area-sicurezza-v2-600.jpg 600w" sizes="(min-width: 1024px) 24vw, (min-width: 768px) 46vw, 135px" width="600" height="750" alt="Ingresso con porta blindata Oikos Tekno color tabacco a filo muro, con maniglione in acciaio" loading="lazy" decoding="async">
           </div>
           <h3 class="area__name"><a class="area__link" href="/porte/#blindati">Porte blindate</a></h3>
-          <p class="area__desc">Oikos e Dierre, per l'ingresso di casa</p>
+          <p class="area__desc">Oikos e Dierre, per l’ingresso di casa</p>
         </li>
         <li class="area">
           <div class="area__media">
@@ -2404,7 +2404,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         </li>
         <li class="step">
           <h3>Preventivo dettagliato</h3>
-          <p>Ricevi un'offerta chiara voce per voce: prodotti, accessori, servizi e posa.</p>
+          <p>Ricevi un’offerta chiara voce per voce: prodotti, accessori, servizi e posa.</p>
         </li>
         <li class="step">
           <h3>Rilievo misure a domicilio</h3>
@@ -2412,7 +2412,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         </li>
         <li class="step">
           <h3>Pratiche per le detrazioni</h3>
-          <p>Il nostro staff amministrativo ti dice quali bonus e detrazioni puoi usare e quali requisiti deve rispettare l'intervento, poi prepara la documentazione.</p>
+          <p>Il nostro staff amministrativo ti dice quali bonus e detrazioni puoi usare e quali requisiti deve rispettare l’intervento, poi prepara la documentazione.</p>
         </li>
         <li class="step">
           <h3>Posa certificata</h3>
@@ -2432,7 +2432,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       <h2 id="cert-strip-title"><a href="/chi-siamo/plus/#cert-title">Certificazioni e riconoscimenti</a></h2>
       <ul class="badges">
         <li><a class="zoomable" href="/assets/img/certificazioni/campione-crescita-2027-zoom.png" data-lightbox data-caption="Campione della Crescita 2027, La Repubblica Affari&amp;Finanza e Istituto Tedesco Qualità ITQF"><img style="--k: 1.24" src="/assets/img/certificazioni/campione-crescita-2027-120.png" srcset="/assets/img/certificazioni/campione-crescita-2027-120.png 1x, /assets/img/certificazioni/campione-crescita-2027-240.png 2x" width="79" height="120" alt="Campione della Crescita 2027, La Repubblica Affari&amp;Finanza e Istituto Tedesco Qualità ITQF" loading="lazy" decoding="async"></a></li>
-        <li><a class="zoomable" href="/assets/img/certificazioni/cribis-prime-company-attestato-694.jpg" data-lightbox data-caption="Attestato CRIBIS Prime Company di Infissi Group Bologna, 21 marzo 2024"><img style="--k: 0.83" src="/assets/img/certificazioni/cribis-prime-company-attestato-120.jpg" srcset="/assets/img/certificazioni/cribis-prime-company-attestato-120.jpg 1x, /assets/img/certificazioni/cribis-prime-company-attestato-240.jpg 2x" width="175" height="120" alt="Attestato CRIBIS Prime Company di Infissi Group Bologna, 21 marzo 2024" loading="lazy" decoding="async"></a></li>
+        <li><a class="zoomable" href="/assets/img/certificazioni/cribis-prime-company-attestato-694.jpg" data-lightbox data-caption="Attestato CRIBIS Prime Company di Infissi Group Bologna, 21 marzo 2024"><img style="--k: 0.56" src="/assets/img/certificazioni/cribis-prime-company-40.png" srcset="/assets/img/certificazioni/cribis-prime-company-40.png 1x, /assets/img/certificazioni/cribis-prime-company-80.png 2x" width="110" height="40" alt="Attestato CRIBIS Prime Company di Infissi Group Bologna, 21 marzo 2024" loading="lazy" decoding="async"></a></li>
         <li><a class="zoomable" href="/assets/img/certificazioni/iso-9001-2015-zoom-v2.png" data-lightbox data-caption="Certificazione ISO 9001:2015"><img src="/assets/img/partner/iso-9001-2015-120.png" srcset="/assets/img/partner/iso-9001-2015-120.png 1x, /assets/img/partner/iso-9001-2015-240.png 2x" width="120" height="120" alt="Logo ISO 9001:2015" loading="lazy" decoding="async"></a></li>
         <li><a class="zoomable" href="/assets/img/partner/ift-rosenheim.svg" data-lightbox data-caption="Posa certificata IFT Rosenheim secondo la norma UNI 11673-2:2019"><img style="--k: 1.1" src="/assets/img/partner/ift-rosenheim.svg" width="94" height="114" alt="Logo ift Rosenheim" loading="lazy" decoding="async"></a></li>
         <li><a class="zoomable" href="/assets/img/certificazioni/soa-ic-zoom-v2.png" data-lightbox data-caption="Attestazione SOA"><img style="--k: 1.14" src="/assets/img/certificazioni/soa-ic-120.png" srcset="/assets/img/certificazioni/soa-ic-120.png 1x, /assets/img/certificazioni/soa-ic-240.png 2x" width="93" height="120" alt="Attestazione SOA, logo di SOA IC spa" loading="lazy" decoding="async"></a></li>
@@ -2454,7 +2454,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           </div>
           <div class="work__body">
             <span class="tag">InLiving</span>
-            <h3 class="work__title"><a class="work__link" href="/realizzazioni/appartamento-anni-70-porte-tutta-altezza/">Appartamento anni '70 con porte a tutta altezza</a></h3>
+            <h3 class="work__title"><a class="work__link" href="/realizzazioni/appartamento-anni-70-porte-tutta-altezza/">Appartamento anni ’70 con porte a tutta altezza</a></h3>
             <p class="work__place">Bologna</p>
           </div>
         </article>
@@ -2512,42 +2512,42 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Tende da sole</span></div>
-            <blockquote><p>«Ho contattato la Infissi Group di Villanova compilando un form on line e mi hanno richiamata immediatamente, nel pomeriggio ero già in negozio. [...] Sono assolutamente soddisfatta della mia tenda e anche della gestione della pratica per gli sgravi fiscali previsti nel 2026! Si sono occupati loro di tutto!»</p></blockquote>
+            <blockquote><p>«Ho contattato la Infissi Group di Villanova compilando un form on line e mi hanno richiamata immediatamente, nel pomeriggio ero già in negozio. […] Sono assolutamente soddisfatta della mia tenda e anche della gestione della pratica per gli sgravi fiscali previsti nel 2026! Si sono occupati loro di tutto!»</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Morena D.</span><span class="review__src">5 stelle su Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Porte</span></div>
-            <blockquote><p>«Ottima esperienza. Ho richiesto l'installazione di nuove porte e sono rimasta pienamente soddisfatta. Il team è stato estremamente professionale, puntuale e attento a ogni dettaglio. Il montaggio è stato eseguito a regola d'arte e hanno lasciato tutto pulito e in ordine. Consiglio questa azienda a chiunque cerchi serietà e competenza.»</p></blockquote>
+            <blockquote><p>«Ottima esperienza. Ho richiesto l’installazione di nuove porte e sono rimasta pienamente soddisfatta. Il team è stato estremamente professionale, puntuale e attento a ogni dettaglio. Il montaggio è stato eseguito a regola d’arte e hanno lasciato tutto pulito e in ordine. Consiglio questa azienda a chiunque cerchi serietà e competenza.»</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Giovanna I.</span><span class="review__src">5 stelle su Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Finestre e porte</span></div>
-            <blockquote><p>«Abbiamo recentemente affidato a Infissi Group la sostituzione degli infissi esterni, della porta d’ingresso e delle porte interne del nostro appartamento, e siamo estremamente soddisfatti del risultato. [...] Gli installatori si sono distinti per la cura e l’attenzione ai dettagli, eseguendo il lavoro in maniera impeccabile e rispettando i tempi concordati.»</p></blockquote>
+            <blockquote><p>«Abbiamo recentemente affidato a Infissi Group la sostituzione degli infissi esterni, della porta d’ingresso e delle porte interne del nostro appartamento, e siamo estremamente soddisfatti del risultato. […] Gli installatori si sono distinti per la cura e l’attenzione ai dettagli, eseguendo il lavoro in maniera impeccabile e rispettando i tempi concordati.»</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Tiziana C.</span><span class="review__src">5 stelle su Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Zanzariere</span></div>
-            <blockquote><p>«Con l’addetta alle vendite Chiara Bonzi ci siamo subito trovati molto bene. [...] Il tecnico che è venuto a montarci le zanzariere è stato veloce, gentile e anch’egli professionale nel lasciare tutto pulito e nello spiegarci cosa avesse fatto e come utilizzare le zanzariere.»</p></blockquote>
+            <blockquote><p>«Con l’addetta alle vendite Chiara Bonzi ci siamo subito trovati molto bene. […] Il tecnico che è venuto a montarci le zanzariere è stato veloce, gentile e anch’egli professionale nel lasciare tutto pulito e nello spiegarci cosa avesse fatto e come utilizzare le zanzariere.»</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Genna B.</span><span class="review__src">5 stelle su Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Finestre e porte</span></div>
-            <blockquote><p>«Siamo molto soddisfatti del lavoro svolto da Infissi Group Bologna S.r.l. presso il ns. Studio di Architettura. Ha riguardato 3 finestre, 1 porta finestra e 1 finestra bagno e 3 porte di cui una speciale Ottimo servizio clienti e meticolosità dei posatori, precisi e con attenzione alla pulizia, oltre che gentilezza. Ottima occasione i momenti di presa misure, contatto e montaggio per conoscere la qualità dell'Azienda.»</p></blockquote>
+            <blockquote><p>«Siamo molto soddisfatti del lavoro svolto da Infissi Group Bologna S.r.l. presso il ns. Studio di Architettura. Ha riguardato 3 finestre, 1 porta finestra e 1 finestra bagno e 3 porte di cui una speciale Ottimo servizio clienti e meticolosità dei posatori, precisi e con attenzione alla pulizia, oltre che gentilezza. Ottima occasione i momenti di presa misure, contatto e montaggio per conoscere la qualità dell’Azienda.»</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Francesco D.</span><span class="review__src">5 stelle su Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Finestre e porte</span></div>
-            <blockquote><p>«Dovevamo sostituire porte e finestre e ci siamo rivolti a IG. E’ stata un’ottima scelta, sia per l’ottimo prodotto sia perché abbiamo trovato professionalità e competenza in tutte le varie fasi: [...] ai montatori molto precisi e scrupolosi nei dettagli, all’amministrazione, al servizio post vendita che è stato molto veloce nella risoluzione di un piccolo problema.»</p></blockquote>
+            <blockquote><p>«Dovevamo sostituire porte e finestre e ci siamo rivolti a IG. E’ stata un’ottima scelta, sia per l’ottimo prodotto sia perché abbiamo trovato professionalità e competenza in tutte le varie fasi: […] ai montatori molto precisi e scrupolosi nei dettagli, all’amministrazione, al servizio post vendita che è stato molto veloce nella risoluzione di un piccolo problema.»</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Sara M.</span><span class="review__src">5 stelle su Google</span></figcaption>
           </figure>
         </li>
@@ -2579,7 +2579,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
 
       <article class="sede">
         <div class="sede__media">
-          <img class="media" src="assets/img/home/sede-castenaso-1024.jpg" srcset="assets/img/home/sede-castenaso-768.jpg 768w, assets/img/home/sede-castenaso-1024.jpg 1024w, assets/img/home/sede-castenaso-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" width="1024" height="683" alt="Soggiorno dell'appartamento campione nella Home Design Gallery di Castenaso" loading="lazy" decoding="async">
+          <img class="media" src="assets/img/home/sede-castenaso-1024.jpg" srcset="assets/img/home/sede-castenaso-768.jpg 768w, assets/img/home/sede-castenaso-1024.jpg 1024w, assets/img/home/sede-castenaso-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" width="1024" height="683" alt="Soggiorno dell’appartamento campione nella Home Design Gallery di Castenaso" loading="lazy" decoding="async">
         </div>
         <h3 class="sede__name"><a class="text-link" href="/contatti/castenaso/">Home Design Gallery</a></h3>
         <p class="sede__city">Castenaso</p>
@@ -2597,7 +2597,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
 
       <article class="sede">
         <div class="sede__media">
-          <img class="media" src="assets/img/contatti/casalecchio-lounge-1024.webp" srcset="assets/img/contatti/casalecchio-lounge-768.webp 768w, assets/img/contatti/casalecchio-lounge-1024.webp 1024w, assets/img/contatti/casalecchio-lounge-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" width="1024" height="683" alt="Area di accoglienza dell'Atelier di Casalecchio, con parete in legno e luce soffusa" loading="lazy" decoding="async">
+          <img class="media" src="assets/img/contatti/casalecchio-lounge-1024.webp" srcset="assets/img/contatti/casalecchio-lounge-768.webp 768w, assets/img/contatti/casalecchio-lounge-1024.webp 1024w, assets/img/contatti/casalecchio-lounge-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" width="1024" height="683" alt="Area di accoglienza dell’Atelier di Casalecchio, con parete in legno e luce soffusa" loading="lazy" decoding="async">
         </div>
         <h3 class="sede__name"><a class="text-link" href="/contatti/casalecchio/">Atelier</a></h3>
         <p class="sede__city">Casalecchio di Reno</p>
@@ -2665,7 +2665,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           <!-- Foto Gaviota (gaviotagroup.it, pergola bioclimatica Climatika): verificare i diritti d'uso -->
           <div class="news__media"><img class="media" src="assets/img/home/news-pergola-bioclimatica-768.jpg" srcset="assets/img/home/news-pergola-bioclimatica-768.jpg 768w, assets/img/home/news-pergola-bioclimatica-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="512" alt="Pergola bioclimatica Gaviota Climatika in un giardino, con divani sotto le lamelle" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Blog</span><time datetime="2026-03-16">16 marzo 2026</time></p>
-          <h3 class="news__title"><a class="news__link" href="/news/pergola-bioclimatica-cose-come-funziona-e-perche-e-la-scelta-ideale-per-il-tuo-outdoor/">Pergola bioclimatica: cos'è, come funziona e perché sceglierla per il tuo outdoor</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/news/pergola-bioclimatica-cose-come-funziona-e-perche-e-la-scelta-ideale-per-il-tuo-outdoor/">Pergola bioclimatica: cos’è, come funziona e perché sceglierla per il tuo outdoor</a></h3>
         </article>
       </div>
     </div>
@@ -2799,13 +2799,16 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Finestre</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Porte</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Frangisole e schermature</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende tecniche</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Cabine armadio</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Superfici</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d'arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Tessuti e tendaggi</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d’arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Altro</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2845,7 +2848,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">
@@ -2856,7 +2859,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
             <div class="field">
               <label for="qd-photo">Foto dello spazio (facoltativa)</label>
               <input class="input" id="qd-photo" name="outdoor_foto" type="file" accept="image/*" data-max-mb="20" aria-describedby="qd-photo-hint">
-              <p class="field__hint" id="qd-photo-hint">Un'immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
+              <p class="field__hint" id="qd-photo-hint">Un’immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
             </div>
           </div>
         </fieldset>
@@ -2940,7 +2943,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
             <input class="input" id="qd-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required data-error="Inserisci un numero di telefono valido, con almeno 6 cifre.">
           </div>
           <div class="field" data-only="quote">
-            <label for="qd-city">Comune dell'immobile</label>
+            <label for="qd-city">Comune dell’immobile</label>
             <input class="input" id="qd-city" name="comune" type="text" autocomplete="address-level2" required data-error="Indica il comune in cui si trova l'immobile.">
           </div>
         </div>
@@ -2963,7 +2966,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
-        <p class="field__hint">Controlla i dati prima dell'invio. Puoi modificare ogni sezione.</p>
+        <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
         <div class="qd__summary" id="qd-summary"></div>
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
@@ -2971,7 +2974,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
-        <p>Ti rispondiamo entro un giorno lavorativo, all'indirizzo email o al numero di telefono che hai indicato.</p>
+        <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
         <h4>Cosa succede ora</h4>
         <ol class="qd__next" data-mode-text="quote">
           <li>Un consulente legge la richiesta e ti contatta per chiarire i dettagli.</li>
@@ -2980,7 +2983,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         </ol>
         <ol class="qd__next" data-mode-text="visit" hidden>
           <li>Verifichiamo la disponibilità nel giorno e nella fascia che hai scelto.</li>
-          <li>Ti confermiamo l'appuntamento per email o per telefono.</li>
+          <li>Ti confermiamo l’appuntamento per email o per telefono.</li>
           <li>In showroom trovi un consulente dedicato al tuo progetto.</li>
         </ol>
       </section>
@@ -3009,7 +3012,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
-    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall'icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
+    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall’icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
     <fieldset class="cookie__prefs" id="cookie-prefs" hidden>
       <legend class="sr-only">Categorie di cookie</legend>
       <div class="cookie__cat">

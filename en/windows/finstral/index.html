@@ -1260,7 +1260,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2056,12 +2056,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="split__a stack">
         <span class="tag model__brand">Finstral</span>
         <h2 id="alluminio-title">Aluminium windows: freedom of design</h2>
-        <div class="model__media"><img class="media" src="/assets/img/finestre/finstral-alluminio-facciata-768.jpg" srcset="/assets/img/finestre/finstral-alluminio-facciata-768.jpg 768w, /assets/img/finestre/finstral-alluminio-facciata-1024.jpg 1024w, /assets/img/finestre/finstral-alluminio-facciata-1536.jpg 1536w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="448" alt="Modern building with a white and grey facade and Finstral aluminium windows, surrounded by greenery" loading="lazy" decoding="async"></div>
+        <div class="model__media"><img class="media" src="/assets/img/finestre/finstral-alluminio-facciata-768.jpg" srcset="/assets/img/finestre/finstral-alluminio-facciata-768.jpg 768w, /assets/img/finestre/finstral-alluminio-facciata-1024.jpg 1024w, /assets/img/finestre/finstral-alluminio-facciata-1536.jpg 1536w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="448" alt="Modern building with a white and grey façade and Finstral aluminium windows, surrounded by greenery" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
         <p class="lead">Aluminium-clad windows and French windows with slim lines and a modular structure: choose profiles, colours and details to suit the building.</p>
         <p>The aluminium cladding encloses a high-performance PVC core, combining the look and strength of metal with good thermal and acoustic insulation.</p>
-        <p>Colours, special finishes and wood-effect decors let you match the facade or create a bolder contrast. Aluminium stands up to the weather and keeps its stability and appearance over time.</p>
+        <p>Colours, special finishes and wood-effect decors let you match the façade or create a bolder contrast. Aluminium stands up to the weather and keeps its stability and appearance over time.</p>
         <ul class="feats"><li>Slim profiles and slender lines</li><li>Thermal and acoustic insulation</li><li>Wide choice of colours and finishes</li><li>Versatile design</li><li>Strength and long-term stability</li></ul>
         <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote data-category="finestre">Request a quote</a></div>
       </div>
@@ -2202,13 +2202,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2248,7 +2251,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

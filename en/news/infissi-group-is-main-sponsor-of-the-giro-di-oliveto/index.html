@@ -1263,7 +1263,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2018,7 +2018,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container article__cover"><img class="media" src="/assets/img/news/giro-di-oliveto-1536.jpg" srcset="/assets/img/news/giro-di-oliveto-768.jpg 768w, /assets/img/news/giro-di-oliveto-1024.jpg 1024w, /assets/img/news/giro-di-oliveto-1536.jpg 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="1536" height="1024" alt="Runners racing along a hill road" loading="eager" fetchpriority="high" decoding="async"></div>
     <div class="container">
       <div class="article__body">
-        <p>We are delighted to announce that Infissi Group will be the main sponsor of the Giro di Oliveto in June 2024. We are proud to be working with a leading company in its field, and we are confident that this partnership will bring great results for both sides. We can't wait to share this exciting adventure together.</p>
+        <p>We are delighted to announce that Infissi Group will be the main sponsor of the Giro di Oliveto in June 2024. We are proud to be working with a leading company in its field, and we are confident that this partnership will bring great results for both sides. We can’t wait to share this exciting adventure together.</p>
       </div>
       <p class="article__foot"><a class="link" href="/en/news/">All news</a></p>
     </div>
@@ -2171,13 +2171,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2217,7 +2220,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

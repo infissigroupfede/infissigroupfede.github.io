@@ -1264,7 +1264,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2026,7 +2026,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h2>What are the window tax deductions and the 2026 window bonus?</h2>
         <p>Every year the Italian State offers tax incentives, for people who pay tax in Italy, to improve the energy efficiency of buildings. They include the measures commonly known as the <strong>window bonus</strong>, which in fact consists of two specific tax deductions for replacing windows and doors that let you recover a significant part of the investment. <em>But how exactly do these incentives work?</em></p>
         <p>The <strong>Bonus Ristrutturazioni</strong> (the home renovation deduction, §16-bis of D.P.R. 917/86) gives a <strong>50%</strong> deduction on the cost of replacing windows and doors in main residences, up to a maximum of <strong>€96,000</strong>.</p>
-        <p>If, on the other hand, your aim is to improve your home's thermal insulation and energy efficiency, you can use the <strong>Ecobonus for windows</strong> (Italy's energy-efficiency tax deduction, Law 296/2006). Here too the deduction is <strong>50%</strong> for main residences, with a maximum deduction of <strong>€60,000</strong>. For all other homes, the rate drops to <strong>36%</strong>.</p>
+        <p>If, on the other hand, your aim is to improve your home’s thermal insulation and energy efficiency, you can use the <strong>Ecobonus for windows</strong> (Italy’s energy-efficiency tax deduction, Law 296/2006). Here too the deduction is <strong>50%</strong> for main residences, with a maximum deduction of <strong>€60,000</strong>. For all other homes, the rate drops to <strong>36%</strong>.</p>
         <p>In 2026 these percentages are unchanged from 2025. However, there is still no official word on any extension into 2027. That is why looking at the work this year can prove a strategic choice.<br><strong>At Infissi Group we are always here to advise you and assess your specific situation.</strong></p>
         <h2>Who can claim the deductions?</h2>
         <p>Not everyone can access the most generous deductions.<br>Since 2025 the State has brought in <strong>new rules</strong> on who is entitled to the maximum relief. Broadly speaking, if you are an <strong>owner who lives in the property</strong> as your registered residence, or the <strong>holder of a real right of enjoyment</strong> (usufruct, use, habitation, surface rights), you can claim the <strong>50% deduction</strong>. If instead you are a <strong>tenant</strong>, a <strong>member of a housing cooperative</strong>, a <strong>buyer under a preliminary sale agreement</strong> or an <strong>owner who is not resident there</strong>, your deduction <strong>falls to 36%</strong>.</p>
@@ -2041,7 +2041,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         
         
         <li><strong>Installing solar screens and shading systems</strong>, such as roller shutters and louvred shutters (but not insect screens, which qualify only in particular cases).</li></ul>
-        <p>A good window alone is not enough to guarantee optimum thermal comfort: <strong>installation is just as essential</strong>. Poor installation can undermine a window's performance, causing heat loss and leaks. That is why relying on qualified professionals is essential to get the full benefit of a quality window.</p>
+        <p>A good window alone is not enough to guarantee optimum thermal comfort: <strong>installation is just as essential</strong>. Poor installation can undermine a window’s performance, causing heat loss and leaks. That is why relying on qualified professionals is essential to get the full benefit of a quality window.</p>
         <h2>How does the tax deduction work?</h2>
         <p>Getting the tax deduction is not complicated, but there are a few essential rules to follow.</p>
         <p>The deduction is spread over <strong>10 equal annual instalments</strong>. However, unlike a few years ago, it is now <strong>no longer possible to get the discount upfront on the invoice</strong> (sconto in fattura), and the <strong>transfer of the tax credit was blocked</strong> by the decree of 29 March 2023.</p>
@@ -2056,7 +2056,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         
         
         
-        <li><strong>ENEA notification</strong> (ENEA is Italy's national energy agency), to be sent within <strong>90 days of the end of the work</strong>.</li></ul>
+        <li><strong>ENEA notification</strong> (ENEA is Italy’s national energy agency), to be sent within <strong>90 days of the end of the work</strong>.</li></ul>
         <p>If you rely on qualified suppliers, they will handle much of this paperwork directly, avoiding mistakes and delays.</p>
         <h2>Economic and environmental benefits</h2>
         <p>Replacing windows and doors is not just a question of looks or thermal insulation: it is a genuine long-term investment. Along with <strong><a class="text-link" href="/en/news/windows-and-thermal-transmittance-how-to-save-on-your-energy-bills/">energy savings of up to 30%</a></strong>, an often underestimated aspect is the effect on the <strong>value of the property</strong>: a home with high energy-efficiency windows has a higher energy rating, which makes it more attractive to potential buyers or tenants.</p>
@@ -2083,7 +2083,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         
         
         <p>The <strong>2026 window bonus</strong> is an opportunity not to be missed to improve your home while saving money.</p>
-        <p>Don't wait. <strong><a class="text-link" href="/en/contact/">Contact the Infissi Group consultants</a> and take advantage of the tax incentives.</strong></p>
+        <p>Don’t wait. <strong><a class="text-link" href="/en/contact/">Contact the Infissi Group consultants</a> and take advantage of the tax incentives.</strong></p>
       </div>
       <p class="article__foot"><a class="link" href="/en/news/">All news</a></p>
     </div>
@@ -2099,7 +2099,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <article class="news__item" data-cat="blog bonus">
           <div class="news__media"><img class="media" src="/assets/img/home/news-ecobonus-768.jpg" srcset="/assets/img/home/news-ecobonus-768.jpg 768w, /assets/img/home/news-ecobonus-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="512" alt="Attic with timber windows under an exposed-beam roof, an Infissi Group project" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Blog</span><span class="tag">Incentives</span><time datetime="2026-09-18">18 September 2026</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/a-new-65-ecobonus-for-windows-and-doors-lets-clear-things-up/">A new 65% Ecobonus for windows and doors? Let's clear things up</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/a-new-65-ecobonus-for-windows-and-doors-lets-clear-things-up/">A new 65% Ecobonus for windows and doors? Let’s clear things up</a></h3>
         </article>
         <article class="news__item" data-cat="blog">
           <div class="news__media"><img class="media" src="/assets/img/home/news-pergotenda-768.jpg" srcset="/assets/img/home/news-pergotenda-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="768" alt="Gaviota Pergo Prime pergotenda with a retractable fabric roof over a patio with a dining table" loading="lazy" decoding="async"></div>
@@ -2236,13 +2236,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2282,7 +2285,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

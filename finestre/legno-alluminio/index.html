@@ -1263,7 +1263,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -1876,7 +1876,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <a class="nav__link" href="/chi-siamo/azienda/" data-panel="nav-chi-siamo">Chi siamo</a>
             <div class="nav__panel" id="nav-chi-siamo">
               <ul class="nav__sub">
-                <li><a href="/chi-siamo/azienda/">L'azienda</a></li>
+                <li><a href="/chi-siamo/azienda/">L’azienda</a></li>
                 <li><a href="/chi-siamo/team/">Il nostro team</a></li>
                 <li><a href="/chi-siamo/plus/">I nostri plus</a></li>
               </ul>
@@ -1929,7 +1929,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
                     <li><a href="/arredo-design/cabine-armadio/">Cabine armadio</a></li>
                     <li><a href="/arredo-design/superfici/">Superfici</a></li>
                     <li><a href="/arredo-design/tessuti-tendaggi/">Tessuti e tendaggi</a></li>
-                    <li><a href="/arredo-design/scale/">Scale d'arredo</a></li>
+                    <li><a href="/arredo-design/scale/">Scale d’arredo</a></li>
                   </ul>
                 </div>
               </div>
@@ -2015,7 +2015,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid page-head__grid">
       <h1 id="page-title">Finestre in legno-alluminio</h1>
       <div class="page-head__lead stack">
-        <p class="lead">Il legno all'interno, l'alluminio all'esterno: il calore di un materiale naturale in casa e una protezione che non teme sole e pioggia. Proponiamo le finestre in legno-alluminio Fideal di Cosmet Group.</p>
+        <p class="lead">Il legno all’interno, l’alluminio all’esterno: il calore di un materiale naturale in casa e una protezione che non teme sole e pioggia. Proponiamo le finestre in legno-alluminio Fideal di Cosmet Group.</p>
         <p class="brandline"><span class="brandline__label">Marchio</span><img src="/assets/img/partner/cosmet.svg" width="120" height="22" alt="Cosmet Group" decoding="async"></p>
       </div>
     </div>
@@ -2028,8 +2028,8 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       </div>
       <div class="split__b prose">
         <p class="lead">Due materiali, ognuno dove rende di più. Il legno dentro casa dà calore e carattere agli ambienti; il rivestimento in alluminio fuori protegge il serramento da pioggia, vento e raggi UV.</p>
-        <p>Al riparo dalle intemperie, il legno mantiene aspetto e prestazioni più a lungo e chiede poca manutenzione. Il taglio termico limita i ponti termici e migliora l'isolamento termico e acustico.</p>
-        <p>Essenze del legno (pino, rovere, okoumé, frassino) e finiture dell'alluminio, anche effetto legno, ossidate o RAL, si scelgono separatamente: dentro e fuori possono avere colori diversi. Cosmet usa legno certificato FSC® e vernici all'acqua.</p>
+        <p>Al riparo dalle intemperie, il legno mantiene aspetto e prestazioni più a lungo e chiede poca manutenzione. Il taglio termico limita i ponti termici e migliora l’isolamento termico e acustico.</p>
+        <p>Essenze del legno (pino, rovere, okoumé, frassino) e finiture dell’alluminio, anche effetto legno, ossidate o RAL, si scelgono separatamente: dentro e fuori possono avere colori diversi. Cosmet usa legno certificato FSC® e vernici all’acqua.</p>
       </div>
     </div>
   </section>
@@ -2039,12 +2039,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="split__a stack">
         <span class="tag model__brand">Cosmet Group</span>
         <h2 id="smartwood-title">SmartWood: prestazioni al giusto prezzo</h2>
-        <div class="model__media"><img class="media media--product" src="/assets/img/finestre/cosmet-smartwood-sezione-1024.jpg" srcset="/assets/img/finestre/cosmet-smartwood-sezione-768.jpg 768w, /assets/img/finestre/cosmet-smartwood-sezione-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="768" alt="Sezione del profilo Cosmet SmartWood: rivestimento esterno in alluminio nero e legno all&#x27;interno, con doppio vetro" loading="lazy" decoding="async"></div>
+        <div class="model__media"><img class="media media--product" src="/assets/img/finestre/cosmet-smartwood-sezione-1024.jpg" srcset="/assets/img/finestre/cosmet-smartwood-sezione-768.jpg 768w, /assets/img/finestre/cosmet-smartwood-sezione-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="768" alt="Sezione del profilo Cosmet SmartWood: rivestimento esterno in alluminio nero e legno all’interno, con doppio vetro" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
         <p class="lead">SmartWood è la proposta legno-alluminio più accessibile di Cosmet, senza rinunciare a prestazioni e durata.</p>
-        <p>Doppia guarnizione, esterna e centrale, per l'isolamento termico e acustico, profili robusti uniti meccanicamente e vetrocamera da 32 a 46&nbsp;mm scelta in base alla zona climatica. La trasmittanza Uw è di 1,2&nbsp;W/m²K con legno tenero e di 1,3 con legno duro.</p>
-        <p>Di serie ha ferramenta a nastro antieffrazione con trattamento anticorrosione. C'è anche la versione SmartWood Classic, dalle linee più tradizionali.</p>
+        <p>Doppia guarnizione, esterna e centrale, per l’isolamento termico e acustico, profili robusti uniti meccanicamente e vetrocamera da 32 a 46&nbsp;mm scelta in base alla zona climatica. La trasmittanza Uw è di 1,2&nbsp;W/m²K con legno tenero e di 1,3 con legno duro.</p>
+        <p>Di serie ha ferramenta a nastro antieffrazione con trattamento anticorrosione. C’è anche la versione SmartWood Classic, dalle linee più tradizionali.</p>
         <ul class="feats"><li>Doppia guarnizione</li><li>Vetrocamera da 32 a 46 mm</li><li>Ferramenta antieffrazione</li><li>Aria classe 4, acqua E1500, vento C5</li></ul>
         <div class="actions"><a class="link" href="https://cosmetgroup.it/smartwood/">SmartWood sul sito Cosmet</a></div>
       </div>
@@ -2056,12 +2056,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="split__a stack">
         <span class="tag model__brand">Cosmet Group</span>
         <h2 id="enfasi-title">Enfasi Evo: linee essenziali</h2>
-        <div class="model__media"><img class="media media--product" src="/assets/img/finestre/cosmet-enfasi-evo-sezione-1024.jpg" srcset="/assets/img/finestre/cosmet-enfasi-evo-sezione-768.jpg 768w, /assets/img/finestre/cosmet-enfasi-evo-sezione-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="768" alt="Sezione del profilo Cosmet Enfasi Evo vista dall&#x27;interno, in legno grigio con vetrocamera" loading="lazy" decoding="async"></div>
+        <div class="model__media"><img class="media media--product" src="/assets/img/finestre/cosmet-enfasi-evo-sezione-1024.jpg" srcset="/assets/img/finestre/cosmet-enfasi-evo-sezione-768.jpg 768w, /assets/img/finestre/cosmet-enfasi-evo-sezione-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="768" alt="Sezione del profilo Cosmet Enfasi Evo vista dall’interno, in legno grigio con vetrocamera" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
         <p class="lead">Enfasi Evo ha un fermavetro dalle linee pulite ed essenziali, pensato per gli interni contemporanei e minimali.</p>
         <p>Telaio e anta sono profondi 76&nbsp;mm, con vetrocamera stratificata antinfortunio da 28&nbsp;mm e canalina warm edge, che riduce la dispersione di calore lungo il bordo del vetro.</p>
-        <p>Il fermavetro può essere piatto o, nella versione Evo Classic, sagomato. Per più isolamento c'è la versione a triplo vetro, con sezione da 80&nbsp;mm.</p>
+        <p>Il fermavetro può essere piatto o, nella versione Evo Classic, sagomato. Per più isolamento c’è la versione a triplo vetro, con sezione da 80&nbsp;mm.</p>
         <ul class="feats"><li>Telaio e anta da 76 mm</li><li>Vetro stratificato antinfortunio</li><li>Canalina warm edge</li><li>Versione a triplo vetro</li></ul>
         <div class="actions"><a class="link" href="https://cosmetgroup.it/enfasi-evo/">Enfasi Evo sul sito Cosmet</a></div>
       </div>
@@ -2072,12 +2072,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid split">
       <div class="split__a stack">
         <span class="tag model__brand">Cosmet Group</span>
-        <h2 id="passione-title">Passione: l'anta a scomparsa</h2>
-        <div class="model__media"><img class="media media--product" src="/assets/img/finestre/cosmet-passione-sezione-1024.jpg" srcset="/assets/img/finestre/cosmet-passione-sezione-768.jpg 768w, /assets/img/finestre/cosmet-passione-sezione-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="768" alt="Sezione del profilo Cosmet Passione vista dall&#x27;interno, in rovere naturale con vetrocamera" loading="lazy" decoding="async"></div>
+        <h2 id="passione-title">Passione: l’anta a scomparsa</h2>
+        <div class="model__media"><img class="media media--product" src="/assets/img/finestre/cosmet-passione-sezione-1024.jpg" srcset="/assets/img/finestre/cosmet-passione-sezione-768.jpg 768w, /assets/img/finestre/cosmet-passione-sezione-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="1024" height="768" alt="Sezione del profilo Cosmet Passione vista dall’interno, in rovere naturale con vetrocamera" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
-        <p class="lead">In Passione l'anta è completamente nascosta nel telaio: la superficie vetrata sembra più ampia e la finestra più leggera.</p>
-        <p>Si sceglie con telaio tradizionale, dall'aspetto solido e senza tempo, oppure con telaio a scomparsa, per un risultato minimale e contemporaneo.</p>
+        <p class="lead">In Passione l’anta è completamente nascosta nel telaio: la superficie vetrata sembra più ampia e la finestra più leggera.</p>
+        <p>Si sceglie con telaio tradizionale, dall’aspetto solido e senza tempo, oppure con telaio a scomparsa, per un risultato minimale e contemporaneo.</p>
         <p>Cerniere a scomparsa, ferramenta antieffrazione perimetrale e vetri basso emissivi ad alta efficienza energetica completano il serramento.</p>
         <ul class="feats"><li>Anta nascosta nel telaio</li><li>Telaio tradizionale o a scomparsa</li><li>Cerniere a scomparsa</li><li>Ferramenta antieffrazione perimetrale</li></ul>
         <div class="actions"><a class="btn btn--secondary" href="/preventivo/" data-quote data-category="finestre">Richiedi preventivo</a><a class="link" href="https://cosmetgroup.it/passione/">Passione sul sito Cosmet</a></div>
@@ -2220,13 +2220,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Finestre</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Porte</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Frangisole e schermature</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende tecniche</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Cabine armadio</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Superfici</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d'arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Tessuti e tendaggi</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d’arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Altro</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2266,7 +2269,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">
@@ -2277,7 +2280,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <div class="field">
               <label for="qd-photo">Foto dello spazio (facoltativa)</label>
               <input class="input" id="qd-photo" name="outdoor_foto" type="file" accept="image/*" data-max-mb="20" aria-describedby="qd-photo-hint">
-              <p class="field__hint" id="qd-photo-hint">Un'immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
+              <p class="field__hint" id="qd-photo-hint">Un’immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
             </div>
           </div>
         </fieldset>
@@ -2361,7 +2364,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <input class="input" id="qd-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required data-error="Inserisci un numero di telefono valido, con almeno 6 cifre.">
           </div>
           <div class="field" data-only="quote">
-            <label for="qd-city">Comune dell'immobile</label>
+            <label for="qd-city">Comune dell’immobile</label>
             <input class="input" id="qd-city" name="comune" type="text" autocomplete="address-level2" required data-error="Indica il comune in cui si trova l'immobile.">
           </div>
         </div>
@@ -2384,7 +2387,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
-        <p class="field__hint">Controlla i dati prima dell'invio. Puoi modificare ogni sezione.</p>
+        <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
         <div class="qd__summary" id="qd-summary"></div>
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
@@ -2392,7 +2395,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
-        <p>Ti rispondiamo entro un giorno lavorativo, all'indirizzo email o al numero di telefono che hai indicato.</p>
+        <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
         <h4>Cosa succede ora</h4>
         <ol class="qd__next" data-mode-text="quote">
           <li>Un consulente legge la richiesta e ti contatta per chiarire i dettagli.</li>
@@ -2401,7 +2404,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </ol>
         <ol class="qd__next" data-mode-text="visit" hidden>
           <li>Verifichiamo la disponibilità nel giorno e nella fascia che hai scelto.</li>
-          <li>Ti confermiamo l'appuntamento per email o per telefono.</li>
+          <li>Ti confermiamo l’appuntamento per email o per telefono.</li>
           <li>In showroom trovi un consulente dedicato al tuo progetto.</li>
         </ol>
       </section>
@@ -2430,7 +2433,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
-    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall'icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
+    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall’icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
     <fieldset class="cookie__prefs" id="cookie-prefs" hidden>
       <legend class="sr-only">Categorie di cookie</legend>
       <div class="cookie__cat">

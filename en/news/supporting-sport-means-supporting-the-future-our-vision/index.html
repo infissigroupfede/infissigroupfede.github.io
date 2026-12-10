@@ -1264,7 +1264,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2022,10 +2022,10 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <p>In our day-to-day work we are used to talking about quality, precision, security and innovation. But there is another commitment, less visible and perhaps less obvious, that we feel is truly ours: <strong>our commitment to sport and to the young people of our area</strong>.</p>
         <p>Some might see it mainly as a matter of corporate communications, but for us it means much more. We have often asked ourselves whether a company can really help the community around it to grow. Our experience leads us to believe that it can, and that this is in fact a real responsibility.</p>
         <p>That is why, over the years, we have chosen to <strong><a class="text-link" href="/en/community/sport/">support a number of sports organisations in Bologna</a></strong>, large and small, convinced that sport is one of the best places for shaping the citizens of tomorrow.</p>
-        <h2>Alongside Bologna's leading sports clubs</h2>
+        <h2>Alongside Bologna’s leading sports clubs</h2>
         <p>We are very proud to be a <strong>Premium Partner of Bologna FC</strong>, one of the most deeply rooted and passionately followed sports clubs in the city.<br>In the same spirit, in the 2023/2024 season we supported Bologna basketball as Official Sponsor of Virtus Segafredo Bologna, following the Vu Nere (the “Black Vs”, as the team is nicknamed) on a journey of passion, hard work and determination.</p>
         <p>These partnerships certainly bring a lot of visibility. But for us they have never been mere sponsorships: they are a way to share values and to take part in the life of a community that grows, cheers, suffers and celebrates together.</p>
-        <ul class="masonry article__gallery"><li><img class="media" src="/assets/img/news/1000161534-577.jpg" srcset="/assets/img/news/1000161534-577.jpg 577w" sizes="(min-width: 1024px) 370px, 46vw" width="577" height="1024" alt="The pitch at the Dall'Ara stadium seen from the stands during a match" loading="lazy" decoding="async"></li><li><img class="media" src="/assets/img/news/1000161540-1-578.jpg" srcset="/assets/img/news/1000161540-1-578.jpg 578w" sizes="(min-width: 1024px) 370px, 46vw" width="578" height="1024" alt="Bologna FC goal graphic with a player and the Infissi Group logo" loading="lazy" decoding="async"></li><li><img class="media" src="/assets/img/news/1000161537-574.jpg" srcset="/assets/img/news/1000161537-574.jpg 574w" sizes="(min-width: 1024px) 370px, 46vw" width="574" height="1024" alt="Bologna FC goal graphic with a player celebrating" loading="lazy" decoding="async"></li></ul>
+        <ul class="masonry article__gallery"><li><img class="media" src="/assets/img/news/1000161534-577.jpg" srcset="/assets/img/news/1000161534-577.jpg 577w" sizes="(min-width: 1024px) 370px, 46vw" width="577" height="1024" alt="The pitch at the Dall’Ara stadium seen from the stands during a match" loading="lazy" decoding="async"></li><li><img class="media" src="/assets/img/news/1000161540-1-578.jpg" srcset="/assets/img/news/1000161540-1-578.jpg 578w" sizes="(min-width: 1024px) 370px, 46vw" width="578" height="1024" alt="Bologna FC goal graphic with a player and the Infissi Group logo" loading="lazy" decoding="async"></li><li><img class="media" src="/assets/img/news/1000161537-574.jpg" srcset="/assets/img/news/1000161537-574.jpg 574w" sizes="(min-width: 1024px) 370px, 46vw" width="574" height="1024" alt="Bologna FC goal graphic with a player celebrating" loading="lazy" decoding="async"></li></ul>
         <h2>The heart of our commitment: young people and small local clubs</h2>
         <p>Partnerships with big clubs may make the news, but it is in our everyday work with <strong>local sports clubs</strong> that the real meaning of our involvement comes through.</p>
         <p>From the very beginning, as our CEO <strong>Paolo Colella</strong> recalls, we have firmly believed in the educational role of sport:<em> “Since it was founded, our company has developed a sensitivity towards social causes, sport and young people, fully or partly funding a number of local sports organisations. Sports sponsorship at various levels, especially in youth sport, is an act of solidarity towards the community, with a view to putting down roots and sharing values”</em>.</p>
@@ -2042,7 +2042,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <p>People who come to us are not just buying doors or windows. They are also choosing to <strong>support a vision</strong> rooted in the wish to give something back to the local area.</p>
         <p>We believe that supporting sport means helping to build a more aware and caring future, and it is the path we have chosen because it reflects our history and the values we identify with. At the same time, we know there are many different ways to look after the community around us, from culture to schools, from associations to social initiatives: every area can become an opportunity to give something back.</p>
         <p>That is why we like to think that every company, following its own sensibilities and means, can find a genuine way to make a positive impact around it.</p>
-        <p>We will keep pursuing our commitment to youth sport with conviction, because every young person who finds a place to train, grow and learn is a small but meaningful <strong>step forward for everyone's future</strong>.</p>
+        <p>We will keep pursuing our commitment to youth sport with conviction, because every young person who finds a place to train, grow and learn is a small but meaningful <strong>step forward for everyone’s future</strong>.</p>
       </div>
       <p class="article__foot"><a class="link" href="/en/news/">All news</a></p>
     </div>
@@ -2195,13 +2195,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2241,7 +2244,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

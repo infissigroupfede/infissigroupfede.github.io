@@ -1259,7 +1259,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -1872,7 +1872,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <a class="nav__link" href="/chi-siamo/azienda/" data-panel="nav-chi-siamo">Chi siamo</a>
             <div class="nav__panel" id="nav-chi-siamo">
               <ul class="nav__sub">
-                <li><a href="/chi-siamo/azienda/">L'azienda</a></li>
+                <li><a href="/chi-siamo/azienda/">L’azienda</a></li>
                 <li><a href="/chi-siamo/team/">Il nostro team</a></li>
                 <li><a href="/chi-siamo/plus/">I nostri plus</a></li>
               </ul>
@@ -1925,7 +1925,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
                     <li><a href="/arredo-design/cabine-armadio/">Cabine armadio</a></li>
                     <li><a href="/arredo-design/superfici/">Superfici</a></li>
                     <li><a href="/arredo-design/tessuti-tendaggi/">Tessuti e tendaggi</a></li>
-                    <li><a href="/arredo-design/scale/">Scale d'arredo</a></li>
+                    <li><a href="/arredo-design/scale/">Scale d’arredo</a></li>
                   </ul>
                 </div>
               </div>
@@ -2020,10 +2020,10 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   <section class="section section--flush" aria-labelledby="materiale-title">
     <div class="container grid split">
       <div class="split__a stack">
-        <h2 class="attach" id="materiale-title">Perché l'alluminio</h2>
+        <h2 class="attach" id="materiale-title">Perché l’alluminio</h2>
       </div>
       <div class="split__b prose">
-        <p class="lead">L'alluminio è resistente e versatile: con profili sottili riduce l'ingombro visivo e lascia entrare più luce, anche sulle grandi aperture.</p>
+        <p class="lead">L’alluminio è resistente e versatile: con profili sottili riduce l’ingombro visivo e lascia entrare più luce, anche sulle grandi aperture.</p>
         <p>Le tecnologie costruttive di oggi uniscono questa leggerezza a un buon isolamento termico e acustico, alla tenuta agli agenti atmosferici e alla stabilità nel tempo.</p>
         <p>Colori, finiture e configurazioni si adattano a contesti diversi, dalle nuove costruzioni alle ristrutturazioni. E la manutenzione richiesta è ridotta.</p>
       </div>
@@ -2039,7 +2039,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="split__b prose">
         <p class="lead">Pratico è pensato per chi cerca linee pulite e proporzioni equilibrate. I profili contenuti aumentano la superficie vetrata e la luce negli ambienti.</p>
         <p>Telaio profondo 65&nbsp;mm, anta da 73&nbsp;mm e nodo asimmetrico da 108&nbsp;mm, con diverse configurazioni di telaio. La soglia ribassata in alluminio rende comodo il passaggio.</p>
-        <p>Di serie ha ferramenta a nastro AGB con anta-ribalta, nottolini antieffrazione e asta a leva sull'anta secondaria.</p>
+        <p>Di serie ha ferramenta a nastro AGB con anta-ribalta, nottolini antieffrazione e asta a leva sull’anta secondaria.</p>
         <ul class="feats"><li>Profili sottili e più luce</li><li>Isolamento termico e acustico</li><li>Diverse configurazioni di telaio</li><li>Ferramenta antieffrazione di serie</li></ul>
         <div class="actions"><a class="link" href="https://cosmetgroup.it/wp-content/uploads/2025/05/Pannello-info-dettaglio-24x60-Alwo-Pratico.pdf">Scheda Pratico (PDF, Cosmet)</a></div>
       </div>
@@ -2055,8 +2055,8 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       </div>
       <div class="split__b prose">
         <p class="lead">Tempra è la finestra della linea ALWO dal design minimale: una struttura pulita che valorizza la superficie vetrata.</p>
-        <p>Integra l'ABS, un materiale isolante che contribuisce al comfort e all'efficienza del serramento.</p>
-        <p>Il sistema è progettato per reggere l'esposizione alla luce, al calore e agli sbalzi di temperatura, mantenendo stabilità e aspetto nel tempo.</p>
+        <p>Integra l’ABS, un materiale isolante che contribuisce al comfort e all’efficienza del serramento.</p>
+        <p>Il sistema è progettato per reggere l’esposizione alla luce, al calore e agli sbalzi di temperatura, mantenendo stabilità e aspetto nel tempo.</p>
         <ul class="feats"><li>Linee minimali</li><li>Superficie vetrata più ampia</li><li>Materiali durevoli e isolanti</li><li>Resistenza a luce, calore e sbalzi termici</li></ul>
         <div class="actions"><a class="link" href="https://cosmetgroup.it/wp-content/uploads/2025/05/Pannello-info-dettaglio-24x60-Alwo-Tempra.pdf">Scheda Tempra (PDF, Cosmet)</a></div>
       </div>
@@ -2067,11 +2067,11 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid split">
       <div class="split__a stack">
         <span class="tag model__brand">Cosmet Group</span>
-        <h2 id="energy-title">Energy: l'anta nascosta</h2>
+        <h2 id="energy-title">Energy: l’anta nascosta</h2>
       </div>
       <div class="split__b prose">
-        <p class="lead">Energy, della linea ALWO, ha l'anta nascosta: dall'esterno non si vede. All'interno le forme sono sottili, senza guarnizioni, fughe o listelli fermavetro in vista.</p>
-        <p>L'anta è profonda 75,5&nbsp;mm e larga solo 55&nbsp;mm. Il nodo asimmetrico e le cerniere a scomparsa lasciano più spazio al vetro e alla luce.</p>
+        <p class="lead">Energy, della linea ALWO, ha l’anta nascosta: dall’esterno non si vede. All’interno le forme sono sottili, senza guarnizioni, fughe o listelli fermavetro in vista.</p>
+        <p>L’anta è profonda 75,5&nbsp;mm e larga solo 55&nbsp;mm. Il nodo asimmetrico e le cerniere a scomparsa lasciano più spazio al vetro e alla luce.</p>
         <p>Unisce materiali di qualità e buone prestazioni a un aspetto che si integra negli spazi contemporanei.</p>
         <ul class="feats"><li>Anta nascosta e profili sottili</li><li>Superficie vetrata più ampia</li><li>Solidità e durata nel tempo</li><li>Cerniere a scomparsa</li></ul>
         <div class="actions"><a class="link" href="https://cosmetgroup.it/wp-content/uploads/2025/05/Pannello-info-dettaglio-24x60-Alwo-Energy.pdf">Scheda Energy (PDF, Cosmet)</a></div>
@@ -2087,7 +2087,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       </div>
       <div class="split__b prose">
         <p class="lead">Prime ha un profilo a vista di appena 33&nbsp;mm e un nodo da 58&nbsp;mm: più vetro, più luce e una continuità maggiore tra dentro e fuori.</p>
-        <p>Alle linee minimali affianca isolamento termico e acustico, movimenti fluidi e silenziosi e stabilità nell'uso quotidiano.</p>
+        <p>Alle linee minimali affianca isolamento termico e acustico, movimenti fluidi e silenziosi e stabilità nell’uso quotidiano.</p>
         <p>È progettato e prodotto in Italia, nelle versioni scorrevole in linea e alzante, battente e battente rasomuro.</p>
         <ul class="feats"><li>Profilo a vista da 33 mm</li><li>Più luce e vista più ampia</li><li>Isolamento termico e acustico</li><li>Progettato e prodotto in Italia</li></ul>
         <div class="actions"><a class="btn btn--secondary" href="/preventivo/" data-quote data-category="finestre">Richiedi preventivo</a></div>
@@ -2230,13 +2230,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Finestre</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Porte</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Frangisole e schermature</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende tecniche</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Cabine armadio</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Superfici</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d'arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Tessuti e tendaggi</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d’arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Altro</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2276,7 +2279,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">
@@ -2287,7 +2290,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <div class="field">
               <label for="qd-photo">Foto dello spazio (facoltativa)</label>
               <input class="input" id="qd-photo" name="outdoor_foto" type="file" accept="image/*" data-max-mb="20" aria-describedby="qd-photo-hint">
-              <p class="field__hint" id="qd-photo-hint">Un'immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
+              <p class="field__hint" id="qd-photo-hint">Un’immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
             </div>
           </div>
         </fieldset>
@@ -2371,7 +2374,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <input class="input" id="qd-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required data-error="Inserisci un numero di telefono valido, con almeno 6 cifre.">
           </div>
           <div class="field" data-only="quote">
-            <label for="qd-city">Comune dell'immobile</label>
+            <label for="qd-city">Comune dell’immobile</label>
             <input class="input" id="qd-city" name="comune" type="text" autocomplete="address-level2" required data-error="Indica il comune in cui si trova l'immobile.">
           </div>
         </div>
@@ -2394,7 +2397,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
-        <p class="field__hint">Controlla i dati prima dell'invio. Puoi modificare ogni sezione.</p>
+        <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
         <div class="qd__summary" id="qd-summary"></div>
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
@@ -2402,7 +2405,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
-        <p>Ti rispondiamo entro un giorno lavorativo, all'indirizzo email o al numero di telefono che hai indicato.</p>
+        <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
         <h4>Cosa succede ora</h4>
         <ol class="qd__next" data-mode-text="quote">
           <li>Un consulente legge la richiesta e ti contatta per chiarire i dettagli.</li>
@@ -2411,7 +2414,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </ol>
         <ol class="qd__next" data-mode-text="visit" hidden>
           <li>Verifichiamo la disponibilità nel giorno e nella fascia che hai scelto.</li>
-          <li>Ti confermiamo l'appuntamento per email o per telefono.</li>
+          <li>Ti confermiamo l’appuntamento per email o per telefono.</li>
           <li>In showroom trovi un consulente dedicato al tuo progetto.</li>
         </ol>
       </section>
@@ -2440,7 +2443,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
-    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall'icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
+    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall’icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
     <fieldset class="cookie__prefs" id="cookie-prefs" hidden>
       <legend class="sr-only">Categorie di cookie</legend>
       <div class="cookie__cat">

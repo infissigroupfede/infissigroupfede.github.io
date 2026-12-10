@@ -1456,7 +1456,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2049,7 +2049,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 /* Loghi di certificazioni e riconoscimenti: al clic si aprono in una finestra, circa cinque volte la miniatura */
 a.zoomable { display: inline-block; cursor: zoom-in; transition: opacity var(--dur-fast) var(--ease); }
 a.zoomable:hover { opacity: 0.85; }
-a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* filetto solo sull'attestato, che ha il fondo bianco */
+a.zoomable img[src*="cribis-prime-company-attestato"] { box-shadow: 0 0 0 1px var(--color-line); } /* filetto solo sulla miniatura dell'attestato, che ha il fondo bianco: il marchio CRIBIS resta senza */
 /* Certificazioni ingrandite: solo il logo (PNG trasparente) su un velo chiaro, senza riquadro, pulsanti né didascalia.
    Si chiude con Esc o con un clic o un tocco in qualsiasi punto. */
 .lightbox.lightbox--doc { width: fit-content; height: fit-content; max-width: calc(100% - 32px); max-height: calc(100% - 32px); margin: auto; overflow: visible; background: transparent; color: var(--color-ink); cursor: zoom-out; }
@@ -2264,7 +2264,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         <img class="media hero__slide" src="/assets/img/home/hero-finstral-vista-1536.webp" srcset="/assets/img/home/hero-finstral-vista-768.webp 768w, /assets/img/home/hero-finstral-vista-1024.webp 1024w, /assets/img/home/hero-finstral-vista-1536.webp 1536w, /assets/img/home/hero-finstral-vista-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1152" alt="Living room with full-height Finstral FIN-Vista glazing overlooking a mountain valley" loading="lazy" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-lualdi-soggiorno-1536.webp" srcset="/assets/img/home/hero-lualdi-soggiorno-768.webp 768w, /assets/img/home/hero-lualdi-soggiorno-1024.webp 1024w, /assets/img/home/hero-lualdi-soggiorno-1536.webp 1536w" sizes="(min-width: 768px) 100vw, 130vw" width="1536" height="864" alt="Living room with light Lualdi wall panels framed in black profiles, a curved sofa and a metal bookcase" loading="lazy" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-cosmet-smartwood-1536.webp" srcset="/assets/img/home/hero-cosmet-smartwood-768.webp 768w, /assets/img/home/hero-cosmet-smartwood-1024.webp 1024w, /assets/img/home/hero-cosmet-smartwood-1536.webp 1536w, /assets/img/home/hero-cosmet-smartwood-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1153" alt="Bright living room with Cosmet Group Smartwood timber windows, a light fabric sofa and wooden furniture" loading="lazy" decoding="async">
-        <img class="media hero__slide" src="/assets/img/home/hero-oikos-skydoors-1536.webp" srcset="/assets/img/home/hero-oikos-skydoors-768.webp 768w, /assets/img/home/hero-oikos-skydoors-1024.webp 1024w, /assets/img/home/hero-oikos-skydoors-1536.webp 1536w, /assets/img/home/hero-oikos-skydoors-1920.webp 1920w" sizes="(min-width: 768px) 100vw, 130vw" width="1920" height="1080" alt="Facade clad in dark vertical slats with a full-height Oikos Synua pivot security door standing open, and tropical plants" loading="lazy" decoding="async">
+        <img class="media hero__slide" src="/assets/img/home/hero-oikos-skydoors-1536.webp" srcset="/assets/img/home/hero-oikos-skydoors-768.webp 768w, /assets/img/home/hero-oikos-skydoors-1024.webp 1024w, /assets/img/home/hero-oikos-skydoors-1536.webp 1536w, /assets/img/home/hero-oikos-skydoors-1920.webp 1920w" sizes="(min-width: 768px) 100vw, 130vw" width="1920" height="1080" alt="Façade clad in dark vertical slats with a full-height Oikos Synua pivot security door standing open, and tropical plants" loading="lazy" decoding="async">
         <img class="media hero__slide" src="/assets/img/home/hero-atelier-casalecchio-1536.webp" srcset="/assets/img/home/hero-atelier-casalecchio-768.webp 768w, /assets/img/home/hero-atelier-casalecchio-1024.webp 1024w, /assets/img/home/hero-atelier-casalecchio-1536.webp 1536w, /assets/img/home/hero-atelier-casalecchio-2048.webp 2048w" sizes="(min-width: 768px) 100vw, 130vw" width="2048" height="1365" alt="Consultation table in the Atelier in Casalecchio, with orange chairs, ring lights and sample displays" loading="lazy" decoding="async">
       </div>
       <div class="hero__over">
@@ -2290,8 +2290,8 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
     <div class="container grid split">
       <div class="split__a stack">
         <h2 class="attach" id="selezione-title">Many manufacturers, one point of contact</h2>
-        <p class="lead">We don't make windows, doors or furnishing systems: we choose them. We work with selected, accredited Made in Italy brands chosen for build quality, design and performance. Our products adapt to the project, the style and the client's budget, not the other way round.</p>
-        <p>We are a Finstral Studio Partner for PVC windows and a Cosmet partner for timber, aluminium and timber-aluminium windows. We cover designer interior doors with Bertolotto and Lualdi, and designer and security front doors with Oikos and Dierre. For outdoor systems, awnings and shading we work with Gaviota, for technical blinds and fabric curtains with Mottura. With many other brands we cover every need of the wall opening, for residential, commercial and industrial buildings.</p>
+        <p class="lead">We don’t make windows, doors or furnishing systems: we choose them. We work with selected, accredited Made in Italy brands chosen for build quality, design and performance. Our products adapt to the project, the style and the client’s budget, not the other way round.</p>
+        <p>We are a Finstral Studio Partner for PVC and aluminium windows and a Cosmet partner for timber, aluminium and timber-aluminium windows. We cover designer interior doors with Bertolotto and Lualdi, and designer and security front doors with Oikos and Dierre. For outdoor systems, awnings and shading we work with Gaviota, for technical blinds and fabric curtains with Mottura. With many other brands we cover every need of the wall opening, for residential, commercial and industrial buildings.</p>
       </div>
       <ul class="split__b pillars">
         <li class="pillar">
@@ -2361,8 +2361,8 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
             <!-- Foto Lualdi (lualdi.com): verificare i diritti d'uso -->
             <img class="media" src="/assets/img/home/area-porte-v3-425.jpg" srcset="/assets/img/home/area-porte-v3-300.jpg 300w, /assets/img/home/area-porte-v3-425.jpg 425w" sizes="(min-width: 1024px) 24vw, (min-width: 768px) 46vw, 135px" width="425" height="531" alt="Lualdi Shoin Gallery glass sliding doors with black frames, in a living room" loading="lazy" decoding="async">
           </div>
-          <h3 class="area__name"><a class="area__link" href="/en/doors/">Interior and security doors</a></h3>
-          <p class="area__desc">Lualdi, Linvisibile, Bertolotto, Oikos and Dierre</p>
+          <h3 class="area__name"><a class="area__link" href="/en/doors/">Interior doors</a></h3>
+          <p class="area__desc">Lualdi, Linvisibile and Bertolotto</p>
         </li>
         <li class="area">
           <div class="area__media">
@@ -2388,7 +2388,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         </li>
         <li class="area">
           <div class="area__media">
-            <img class="media" src="/assets/img/home/area-persiane-768.jpg" srcset="/assets/img/home/area-persiane-300.jpg 300w, /assets/img/home/area-persiane-768.jpg 768w, /assets/img/home/area-persiane-1536.jpg 1536w" sizes="(min-width: 1024px) 24vw, (min-width: 768px) 46vw, 135px" width="768" height="512" alt="Brick facade with louvred timber shutters and white French windows" loading="lazy" decoding="async">
+            <img class="media" src="/assets/img/home/area-persiane-768.jpg" srcset="/assets/img/home/area-persiane-300.jpg 300w, /assets/img/home/area-persiane-768.jpg 768w, /assets/img/home/area-persiane-1536.jpg 1536w" sizes="(min-width: 1024px) 24vw, (min-width: 768px) 46vw, 135px" width="768" height="512" alt="Brick façade with louvred timber shutters and white French windows" loading="lazy" decoding="async">
           </div>
           <h3 class="area__name"><a class="area__link" href="/en/shading/">Shading and protection</a></h3>
           <p class="area__desc">Brise soleil, shutters, technical blinds and roller shutters</p>
@@ -2453,7 +2453,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       <h2 id="cert-strip-title"><a href="/en/about/why-us/#cert-title">Certifications and awards</a></h2>
       <ul class="badges">
         <li><a class="zoomable" href="/assets/img/certificazioni/campione-crescita-2027-zoom.png" data-lightbox data-caption="Campione della Crescita 2027 (Growth Champion), La Repubblica Affari&amp;Finanza and ITQF"><img style="--k: 1.24" src="/assets/img/certificazioni/campione-crescita-2027-120.png" srcset="/assets/img/certificazioni/campione-crescita-2027-120.png 1x, /assets/img/certificazioni/campione-crescita-2027-240.png 2x" width="79" height="120" alt="Campione della Crescita 2027 (Growth Champion), La Repubblica Affari&amp;Finanza and the German quality institute ITQF" loading="lazy" decoding="async"></a></li>
-        <li><a class="zoomable" href="/assets/img/certificazioni/cribis-prime-company-attestato-694.jpg" data-lightbox data-caption="CRIBIS Prime Company certificate of Infissi Group Bologna, 21 March 2024"><img style="--k: 0.83" src="/assets/img/certificazioni/cribis-prime-company-attestato-120.jpg" srcset="/assets/img/certificazioni/cribis-prime-company-attestato-120.jpg 1x, /assets/img/certificazioni/cribis-prime-company-attestato-240.jpg 2x" width="175" height="120" alt="CRIBIS Prime Company certificate awarded to Infissi Group Bologna, 21 March 2024" loading="lazy" decoding="async"></a></li>
+        <li><a class="zoomable" href="/assets/img/certificazioni/cribis-prime-company-attestato-694.jpg" data-lightbox data-caption="CRIBIS Prime Company certificate of Infissi Group Bologna, 21 March 2024"><img style="--k: 0.56" src="/assets/img/certificazioni/cribis-prime-company-40.png" srcset="/assets/img/certificazioni/cribis-prime-company-40.png 1x, /assets/img/certificazioni/cribis-prime-company-80.png 2x" width="110" height="40" alt="CRIBIS Prime Company certificate awarded to Infissi Group Bologna, 21 March 2024" loading="lazy" decoding="async"></a></li>
         <li><a class="zoomable" href="/assets/img/certificazioni/iso-9001-2015-zoom-v2.png" data-lightbox data-caption="ISO 9001:2015 certification"><img src="/assets/img/partner/iso-9001-2015-120.png" srcset="/assets/img/partner/iso-9001-2015-120.png 1x, /assets/img/partner/iso-9001-2015-240.png 2x" width="120" height="120" alt="ISO 9001:2015 logo" loading="lazy" decoding="async"></a></li>
         <li><a class="zoomable" href="/assets/img/partner/ift-rosenheim.svg" data-lightbox data-caption="Installation certified by IFT Rosenheim to UNI 11673-2:2019"><img style="--k: 1.1" src="/assets/img/partner/ift-rosenheim.svg" width="94" height="114" alt="ift Rosenheim logo" loading="lazy" decoding="async"></a></li>
         <li><a class="zoomable" href="/assets/img/certificazioni/soa-ic-zoom-v2.png" data-lightbox data-caption="SOA certification"><img style="--k: 1.14" src="/assets/img/certificazioni/soa-ic-120.png" srcset="/assets/img/certificazioni/soa-ic-120.png 1x, /assets/img/certificazioni/soa-ic-240.png 2x" width="93" height="120" alt="SOA certification, SOA IC spa logo" loading="lazy" decoding="async"></a></li>
@@ -2512,7 +2512,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
       <div class="section-head reviews-head">
         <div class="stack">
           <h2 class="attach" id="recensioni-title">What our customers say</h2>
-          <p class="lead">On Google we have an average rating of 4.9 out of 5. Here are some of the reviews, in their authors' own words, translated from Italian.</p>
+          <p class="lead">On Google we have an average rating of 4.9 out of 5. Here are some of the reviews, in their authors’ own words, translated from Italian.</p>
         </div>
         <div class="rating">
           <p class="rating__score"><span class="rating__num">4.9</span><span class="rating__of">out of 5</span></p>
@@ -2533,7 +2533,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Awnings</span></div>
-            <blockquote><p>“I contacted Infissi Group in Villanova by filling in an online form and they called me back straight away; by the afternoon I was already in the showroom. [...] I am absolutely happy with my awning and with how they handled the paperwork for the 2026 tax relief! They took care of everything!”</p></blockquote>
+            <blockquote><p>“I contacted Infissi Group in Villanova by filling in an online form and they called me back straight away; by the afternoon I was already in the showroom. […] I am absolutely happy with my awning and with how they handled the paperwork for the 2026 tax relief! They took care of everything!”</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Morena D.</span><span class="review__src">5 stars on Google</span></figcaption>
           </figure>
         </li>
@@ -2547,28 +2547,28 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Windows and doors</span></div>
-            <blockquote><p>“We recently asked Infissi Group to replace the windows, the front door and the interior doors of our flat, and we are extremely pleased with the result. [...] The installers stood out for their care and attention to detail, doing an impeccable job and keeping to the agreed timescales.”</p></blockquote>
+            <blockquote><p>“We recently asked Infissi Group to replace the windows, the front door and the interior doors of our flat, and we are extremely pleased with the result. […] The installers stood out for their care and attention to detail, doing an impeccable job and keeping to the agreed timescales.”</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Tiziana C.</span><span class="review__src">5 stars on Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Insect screens</span></div>
-            <blockquote><p>“We got on really well with the sales consultant, Chiara Bonzi, right from the start. [...] The technician who came to fit our insect screens was quick and friendly, and just as professional: he left everything clean and explained what he had done and how to use the screens.”</p></blockquote>
+            <blockquote><p>“We got on really well with the sales consultant, Chiara Bonzi, right from the start. […] The technician who came to fit our insect screens was quick and friendly, and just as professional: he left everything clean and explained what he had done and how to use the screens.”</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Genna B.</span><span class="review__src">5 stars on Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Windows and doors</span></div>
-            <blockquote><p>“We are very pleased with the work Infissi Group Bologna S.r.l. carried out at our architecture studio. It involved 3 windows, 1 French window, 1 bathroom window and 3 doors, one of them a special design. Excellent customer service and meticulous installers, precise and careful about cleanliness, as well as courteous. The measuring, the meetings and the installation were a great opportunity to get to know the company's quality.”</p></blockquote>
+            <blockquote><p>“We are very pleased with the work Infissi Group Bologna S.r.l. carried out at our architecture studio. It involved 3 windows, 1 French window, 1 bathroom window and 3 doors, one of them a special design. Excellent customer service and meticulous installers, precise and careful about cleanliness, as well as courteous. The measuring, the meetings and the installation were a great opportunity to get to know the company’s quality.”</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Francesco D.</span><span class="review__src">5 stars on Google</span></figcaption>
           </figure>
         </li>
         <li class="review">
           <figure>
             <div class="review__top"><span class="stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="tag">Windows and doors</span></div>
-            <blockquote><p>“We needed to replace our doors and windows and turned to IG. It was an excellent choice, both for the excellent product and because we found professionalism and expertise at every stage: [...] from the installers, very precise and meticulous about details, to the office staff and the after-sales service, which was very quick to sort out a small problem.”</p></blockquote>
+            <blockquote><p>“We needed to replace our doors and windows and turned to IG. It was an excellent choice, both for the excellent product and because we found professionalism and expertise at every stage: […] from the installers, very precise and meticulous about details, to the office staff and the after-sales service, which was very quick to sort out a small problem.”</p></blockquote>
             <figcaption><svg class="g-logo" aria-hidden="true"><use href="#logo-google"/></svg><span class="review__name">Sara M.</span><span class="review__src">5 stars on Google</span></figcaption>
           </figure>
         </li>
@@ -2674,7 +2674,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           <!-- Foto dalle realizzazioni Infissi Group -->
           <div class="news__media"><img class="media" src="/assets/img/home/news-ecobonus-768.jpg" srcset="/assets/img/home/news-ecobonus-768.jpg 768w, /assets/img/home/news-ecobonus-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="512" alt="Attic with timber windows under an exposed-beam roof, an Infissi Group project" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Incentives</span><time datetime="2026-09-18">18 September 2026</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/a-new-65-ecobonus-for-windows-and-doors-lets-clear-things-up/">A new 65% Ecobonus for windows and doors? Let's clear things up</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/a-new-65-ecobonus-for-windows-and-doors-lets-clear-things-up/">A new 65% Ecobonus for windows and doors? Let’s clear things up</a></h3>
         </article>
         <article class="news__item">
           <!-- Foto Gaviota (gaviotagroup.it, pergotenda Pergo Prime): verificare i diritti d'uso -->
@@ -2819,13 +2819,16 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2865,7 +2868,7 @@ a.zoomable img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line); } /* fi
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

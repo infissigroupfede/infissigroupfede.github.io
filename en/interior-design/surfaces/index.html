@@ -1254,7 +1254,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2005,7 +2005,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid page-head__grid">
       <h1 id="page-title">Surfaces</h1>
       <div class="page-head__lead stack">
-        <p class="lead">Decorative walls that give character to your rooms: Tecnografica aluminium and glass panels, and Marcegaglia's Cromatica printed steel.</p>
+        <p class="lead">Decorative walls that give character to your rooms: Tecnografica aluminium and glass panels, and Marcegaglia’s Cromatica printed steel.</p>
         <p class="brandline"><span class="brandline__label">Brands</span><img src="/assets/img/partner/tecnografica.png" width="104" height="24" alt="Tecnografica" decoding="async"><img src="/assets/img/partner/cromatica-marcegaglia.png" width="101" height="23" alt="Cromatica Marcegaglia" decoding="async"></p>
       </div>
     </div>
@@ -2019,7 +2019,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <div class="model__media"><img class="media" src="/assets/img/superfici/tecnografica-decora-glass-768.jpg" srcset="/assets/img/superfici/tecnografica-decora-glass-768.jpg 768w, /assets/img/superfici/tecnografica-decora-glass-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="576" alt="Bathroom with a backlit Tecnografica Dècora Glass panel with agate veining behind the basin" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
-        <p class="lead">Tecnografica's designer artwork becomes a wall: Ultralight panels in ultra-thin aluminium and Dècora Glass in glass.</p>
+        <p class="lead">Tecnografica’s designer artwork becomes a wall: Ultralight panels in ultra-thin aluminium and Dècora Glass in glass.</p>
         <p>Ultralight is light and thin, for interior walls and even façades. Dècora Glass brings the design onto glass, including a backlit version to bring light to rooms without it.</p>
         <ul class="feats"><li>Ultralight aluminium panels</li><li>Dècora Glass glass panels</li><li>Backlit version</li><li>For façades too</li></ul>
         <div class="actions"><a class="link" href="https://www.tecnografica.net/categoria/12/pannelli-decorativi">Dècora Glass on the Tecnografica website</a></div>
@@ -2035,12 +2035,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <div class="model__media"><img class="media" src="/assets/img/superfici/cromatica-soggiorno-830.jpg" srcset="/assets/img/superfici/cromatica-soggiorno-830.jpg 830w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="830" height="794" alt="Living room with a Cromatica steel wall of large white flowers on a coral background" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
-        <p class="lead">Cromatica is Marcegaglia's technology for digitally printing colours, textures and images onto steel.</p>
+        <p class="lead">Cromatica is Marcegaglia’s technology for digitally printing colours, textures and images onto steel.</p>
         <p>It was developed by the research and development division of the Marcegaglia Group, a world leader in steel processing. Colours, gloss levels and patterns can be chosen from hundreds of catalogue designs or created to measure, right up to printing your own image.</p>
         <p>It clads walls, furniture, lifts and façades, indoors and out, in homes as well as hotels, offices and shops, and even on yachts and cruise ships. The sheet can be bent, profiled and perforated after printing without losing its design, including for slats, sandwich panels and three-dimensional effects.</p>
         <p>Inorganic inks and coil coating paints stand up over time to UV rays, corrosion and salt spray. It is printed on steel from 0.25 to 1.8&nbsp;mm thick and on aluminium up to 3&nbsp;mm, in sheets up to 1,500&nbsp;mm wide and of any length. The steel is 100% recyclable and the supply chain is controlled.</p>
         <ul class="feats"><li>Catalogue designs or your own image</li><li>Indoors and outdoors</li><li>Resists UV, corrosion and salt air</li><li>100% recyclable steel</li></ul>
-        <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote>Request a quote</a><a class="link" href="https://landing.marcegaglia.com/cromatica-marcegaglia/">Cromatica on the Marcegaglia website</a></div>
+        <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote data-category="superfici">Request a quote</a><a class="link" href="https://landing.marcegaglia.com/cromatica-marcegaglia/">Cromatica on the Marcegaglia website</a></div>
       </div>
     </div>
   </section>
@@ -2081,7 +2081,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <h2 id="cta-title">Choose the right surface for your home</h2>
       <div class="cta-band__aside">
         <p>Advice comes with no obligation. We reply within one working day with some first suggestions and, if needed, we book an on-site survey.</p>
-        <a class="btn btn--on-ink" href="/en/quote/" data-quote>Request a quote</a>
+        <a class="btn btn--on-ink" href="/en/quote/" data-quote data-category="superfici">Request a quote</a>
       </div>
     </div>
   </section>
@@ -2197,13 +2197,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2243,7 +2246,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

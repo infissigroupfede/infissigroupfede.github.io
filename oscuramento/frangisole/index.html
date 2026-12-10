@@ -1254,7 +1254,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -1867,7 +1867,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <a class="nav__link" href="/chi-siamo/azienda/" data-panel="nav-chi-siamo">Chi siamo</a>
             <div class="nav__panel" id="nav-chi-siamo">
               <ul class="nav__sub">
-                <li><a href="/chi-siamo/azienda/">L'azienda</a></li>
+                <li><a href="/chi-siamo/azienda/">L’azienda</a></li>
                 <li><a href="/chi-siamo/team/">Il nostro team</a></li>
                 <li><a href="/chi-siamo/plus/">I nostri plus</a></li>
               </ul>
@@ -1920,7 +1920,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
                     <li><a href="/arredo-design/cabine-armadio/">Cabine armadio</a></li>
                     <li><a href="/arredo-design/superfici/">Superfici</a></li>
                     <li><a href="/arredo-design/tessuti-tendaggi/">Tessuti e tendaggi</a></li>
-                    <li><a href="/arredo-design/scale/">Scale d'arredo</a></li>
+                    <li><a href="/arredo-design/scale/">Scale d’arredo</a></li>
                   </ul>
                 </div>
               </div>
@@ -2020,14 +2020,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="split__a stack">
         <span class="tag model__brand">Gradhermetic</span>
         <h2 id="frangisole-title">Frangisole Gradhermetic</h2>
-        <div class="model__media"><img class="media" src="/assets/img/outdoor/gradhermetic-frangisole-villa-768.jpg" srcset="/assets/img/outdoor/gradhermetic-frangisole-villa-768.jpg 768w, /assets/img/outdoor/gradhermetic-frangisole-villa-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="576" alt="Frangisole Gradhermetic in legno su una villa con piscina e camera affacciata sull&#x27;acqua" loading="lazy" decoding="async"></div>
+        <div class="model__media"><img class="media" src="/assets/img/outdoor/gradhermetic-frangisole-villa-768.jpg" srcset="/assets/img/outdoor/gradhermetic-frangisole-villa-768.jpg 768w, /assets/img/outdoor/gradhermetic-frangisole-villa-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="576" alt="Frangisole Gradhermetic in legno su una villa con piscina e camera affacciata sull’acqua" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
         <p class="lead">Siamo rivenditori ufficiali dei frangisole Gradhermetic a Bologna.</p>
-        <p>Le lamelle orientabili filtrano il sole e lasciano passare l'aria: puoi chiuderle per l'ombra o aprirle per la vista, e diventano parte dell'architettura della casa.</p>
+        <p>Le lamelle orientabili filtrano il sole e lasciano passare l’aria: puoi chiuderle per l’ombra o aprirle per la vista, e diventano parte dell’architettura della casa.</p>
         <p>Vieni a vederli negli showroom di Castenaso e Casalecchio di Reno.</p>
         <ul class="feats"><li>Lamelle orientabili</li><li>Controllo di luce e privacy</li><li>Ventilazione naturale</li><li>Effetto architettonico in facciata</li></ul>
-        <div class="actions"><a class="btn btn--secondary" href="/preventivo/" data-quote data-category="outdoor">Richiedi preventivo</a><a class="link" href="https://www.gradhermetic.com/index.php/it">Scopri il catalogo Gradhermetic</a></div>
+        <div class="actions"><a class="btn btn--secondary" href="/preventivo/" data-quote data-category="schermature">Richiedi preventivo</a><a class="link" href="https://www.gradhermetic.com/index.php/it">Scopri il catalogo Gradhermetic</a></div>
       </div>
     </div>
   </section>
@@ -2042,7 +2042,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <li><figure><img class="media" src="/assets/img/outdoor/gradhermetic-frangisole-casa-begur-768.jpg" srcset="/assets/img/outdoor/gradhermetic-frangisole-casa-begur-768.jpg 768w, /assets/img/outdoor/gradhermetic-frangisole-casa-begur-1024.jpg 1024w, /assets/img/outdoor/gradhermetic-frangisole-casa-begur-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="576" alt="Casa sulla collina con frangisole Gradhermetic in legno e piscina a sfioro" loading="lazy" decoding="async"><figcaption>Casa a Begur</figcaption></figure></li>
         <li><figure><img class="media" src="/assets/img/outdoor/gradhermetic-cl35-terrazza-768.jpg" srcset="/assets/img/outdoor/gradhermetic-cl35-terrazza-768.jpg 768w, /assets/img/outdoor/gradhermetic-cl35-terrazza-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Terrazza su un tetto chiusa da frangisole Gradhermetic CL 35 a lamelle chiare" loading="lazy" decoding="async"><figcaption>CL 35</figcaption></figure></li>
         <li><figure><img class="media" src="/assets/img/outdoor/gradhermetic-cl35-terrazza-2-768.jpg" srcset="/assets/img/outdoor/gradhermetic-cl35-terrazza-2-768.jpg 768w, /assets/img/outdoor/gradhermetic-cl35-terrazza-2-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Frangisole Gradhermetic CL 35 a lamelle orizzontali su una terrazza con vista sulla città" loading="lazy" decoding="async"><figcaption>CL 35</figcaption></figure></li>
-        <li><figure><img class="media" src="/assets/img/outdoor/gradhermetic-cl35-interno-768.jpg" srcset="/assets/img/outdoor/gradhermetic-cl35-interno-768.jpg 768w, /assets/img/outdoor/gradhermetic-cl35-interno-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Soggiorno bianco con frangisole Gradhermetic CL 35 visti dall&#x27;interno" loading="lazy" decoding="async"><figcaption>CL 35, vista dall'interno</figcaption></figure></li>
+        <li><figure><img class="media" src="/assets/img/outdoor/gradhermetic-cl35-interno-768.jpg" srcset="/assets/img/outdoor/gradhermetic-cl35-interno-768.jpg 768w, /assets/img/outdoor/gradhermetic-cl35-interno-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Soggiorno bianco con frangisole Gradhermetic CL 35 visti dall’interno" loading="lazy" decoding="async"><figcaption>CL 35, vista dall’interno</figcaption></figure></li>
         <li><figure><img class="media" src="/assets/img/outdoor/gradhermetic-cl35-sera-768.jpg" srcset="/assets/img/outdoor/gradhermetic-cl35-sera-768.jpg 768w, /assets/img/outdoor/gradhermetic-cl35-sera-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Frangisole Gradhermetic CL 35 su una terrazza, al crepuscolo" loading="lazy" decoding="async"><figcaption>CL 35, di sera</figcaption></figure></li>
       </ul>
     </div>
@@ -2066,7 +2066,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <h2 id="cta-title">Progettiamo i frangisole per la tua casa</h2>
       <div class="cta-band__aside">
         <p>La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo con le prime indicazioni e, se serve, fissiamo il rilievo a domicilio.</p>
-        <a class="btn btn--on-ink" href="/preventivo/" data-quote data-category="outdoor">Richiedi preventivo</a>
+        <a class="btn btn--on-ink" href="/preventivo/" data-quote data-category="schermature">Richiedi preventivo</a>
       </div>
     </div>
   </section>
@@ -2183,13 +2183,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Finestre</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Porte</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Frangisole e schermature</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende tecniche</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Cabine armadio</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Superfici</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d'arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Tessuti e tendaggi</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d’arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Altro</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2229,7 +2232,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">
@@ -2240,7 +2243,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <div class="field">
               <label for="qd-photo">Foto dello spazio (facoltativa)</label>
               <input class="input" id="qd-photo" name="outdoor_foto" type="file" accept="image/*" data-max-mb="20" aria-describedby="qd-photo-hint">
-              <p class="field__hint" id="qd-photo-hint">Un'immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
+              <p class="field__hint" id="qd-photo-hint">Un’immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
             </div>
           </div>
         </fieldset>
@@ -2324,7 +2327,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <input class="input" id="qd-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required data-error="Inserisci un numero di telefono valido, con almeno 6 cifre.">
           </div>
           <div class="field" data-only="quote">
-            <label for="qd-city">Comune dell'immobile</label>
+            <label for="qd-city">Comune dell’immobile</label>
             <input class="input" id="qd-city" name="comune" type="text" autocomplete="address-level2" required data-error="Indica il comune in cui si trova l'immobile.">
           </div>
         </div>
@@ -2347,7 +2350,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
-        <p class="field__hint">Controlla i dati prima dell'invio. Puoi modificare ogni sezione.</p>
+        <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
         <div class="qd__summary" id="qd-summary"></div>
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
@@ -2355,7 +2358,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
-        <p>Ti rispondiamo entro un giorno lavorativo, all'indirizzo email o al numero di telefono che hai indicato.</p>
+        <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
         <h4>Cosa succede ora</h4>
         <ol class="qd__next" data-mode-text="quote">
           <li>Un consulente legge la richiesta e ti contatta per chiarire i dettagli.</li>
@@ -2364,7 +2367,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </ol>
         <ol class="qd__next" data-mode-text="visit" hidden>
           <li>Verifichiamo la disponibilità nel giorno e nella fascia che hai scelto.</li>
-          <li>Ti confermiamo l'appuntamento per email o per telefono.</li>
+          <li>Ti confermiamo l’appuntamento per email o per telefono.</li>
           <li>In showroom trovi un consulente dedicato al tuo progetto.</li>
         </ol>
       </section>
@@ -2393,7 +2396,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
-    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall'icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
+    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall’icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
     <fieldset class="cookie__prefs" id="cookie-prefs" hidden>
       <legend class="sr-only">Categorie di cookie</legend>
       <div class="cookie__cat">

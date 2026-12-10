@@ -1255,7 +1255,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2007,7 +2007,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <h1 id="page-title">Fabrics and curtains</h1>
       <div class="page-head__lead stack">
         <p class="lead">Fabrics that dress the window and furnish the room: gathered, Roman and panel curtains, with tracks designed as a feature in their own right. We are an official Mottura dealer in Bologna.</p>
-        <p class="brandline"><span class="brandline__label">Official retailer</span><img src="/assets/img/partner/mottura.svg" width="112" height="23" alt="Mottura" decoding="async"></p>
+        <p class="brandline"><span class="brandline__label">Official dealer</span><img src="/assets/img/partner/mottura.svg" width="112" height="23" alt="Mottura" decoding="async"></p>
       </div>
     </div>
     <div class="container page-head__media">
@@ -2074,11 +2074,11 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <div class="model__media"><img class="media media--product" src="/assets/img/tende/mottura-kuadro-768.jpg" srcset="/assets/img/tende/mottura-kuadro-768.jpg 768w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="576" alt="Close-up of the Mottura Kuadro aluminium curtain track, with a square section and cord control" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
-        <p class="lead">Kuadro is the square-profile track from Mottura's FUTURA range: it gives the window a clean, bold line.</p>
+        <p class="lead">Kuadro is the square-profile track from Mottura’s FUTURA range: it gives the window a clean, bold line.</p>
         <p>It carries gathered curtains, including wave-fold curtains, with hand-pull or cord control.</p>
         <p>It fits on the ceiling or on the wall, can be curved and is available up to 6&nbsp;metres long.</p>
         <ul class="feats"><li>Square profile</li><li>Ceiling or wall</li><li>Can be curved</li><li>Up to 6 m long</li></ul>
-        <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote data-category="tende">Request a quote</a><a class="link" href="https://mottura.com/prodotti/kuadro/?famiglia=indoor&amp;tipo=binari-linea-futura">Kuadro on the Mottura website</a><a class="link" href="https://mottura.com/wp-content/uploads/01_KUADRO482.pdf">Data sheet (PDF, Mottura)</a></div>
+        <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote data-category="tessuti">Request a quote</a><a class="link" href="https://mottura.com/prodotti/kuadro/?famiglia=indoor&amp;tipo=binari-linea-futura">Kuadro on the Mottura website</a><a class="link" href="https://mottura.com/wp-content/uploads/01_KUADRO482.pdf">Data sheet (PDF, Mottura)</a></div>
       </div>
     </div>
   </section>
@@ -2101,7 +2101,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <h2 id="cta-title">Find the right fabric for your home</h2>
       <div class="cta-band__aside">
         <p>Advice comes with no obligation. We reply within one working day with some first suggestions and, if needed, we book an on-site survey.</p>
-        <a class="btn btn--on-ink" href="/en/quote/" data-quote data-category="tende">Request a quote</a>
+        <a class="btn btn--on-ink" href="/en/quote/" data-quote data-category="tessuti">Request a quote</a>
       </div>
     </div>
   </section>
@@ -2217,13 +2217,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2263,7 +2266,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

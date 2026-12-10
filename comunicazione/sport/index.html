@@ -1253,7 +1253,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -1866,7 +1866,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <a class="nav__link" href="/chi-siamo/azienda/" data-panel="nav-chi-siamo">Chi siamo</a>
             <div class="nav__panel" id="nav-chi-siamo">
               <ul class="nav__sub">
-                <li><a href="/chi-siamo/azienda/">L'azienda</a></li>
+                <li><a href="/chi-siamo/azienda/">L’azienda</a></li>
                 <li><a href="/chi-siamo/team/">Il nostro team</a></li>
                 <li><a href="/chi-siamo/plus/">I nostri plus</a></li>
               </ul>
@@ -1919,7 +1919,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
                     <li><a href="/arredo-design/cabine-armadio/">Cabine armadio</a></li>
                     <li><a href="/arredo-design/superfici/">Superfici</a></li>
                     <li><a href="/arredo-design/tessuti-tendaggi/">Tessuti e tendaggi</a></li>
-                    <li><a href="/arredo-design/scale/">Scale d'arredo</a></li>
+                    <li><a href="/arredo-design/scale/">Scale d’arredo</a></li>
                   </ul>
                 </div>
               </div>
@@ -2007,7 +2007,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <p class="lead page-head__lead">Sosteniamo lo sport bolognese: dal Bologna FC alla Virtus, fino alle squadre e agli eventi del territorio.</p>
     </div>
     <div class="container page-head__media">
-      <img class="media" src="/assets/img/comunicazione/bologna-fc-partita-1536.jpg" srcset="/assets/img/comunicazione/bologna-fc-partita-768.jpg 768w, /assets/img/comunicazione/bologna-fc-partita-1024.jpg 1024w, /assets/img/comunicazione/bologna-fc-partita-1536.jpg 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="1536" height="1024" alt="Giocatore del Bologna FC in azione durante una partita allo stadio Dall&#x27;Ara" loading="eager" fetchpriority="high" decoding="async">
+      <img class="media" src="/assets/img/comunicazione/bologna-fc-partita-1536.jpg" srcset="/assets/img/comunicazione/bologna-fc-partita-768.jpg 768w, /assets/img/comunicazione/bologna-fc-partita-1024.jpg 1024w, /assets/img/comunicazione/bologna-fc-partita-1536.jpg 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="1536" height="1024" alt="Giocatore del Bologna FC in azione durante una partita allo stadio Dall’Ara" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </section>
 
@@ -2180,13 +2180,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Finestre</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Porte</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Frangisole e schermature</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende tecniche</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Cabine armadio</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Superfici</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d'arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Tessuti e tendaggi</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d’arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Altro</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2226,7 +2229,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">
@@ -2237,7 +2240,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <div class="field">
               <label for="qd-photo">Foto dello spazio (facoltativa)</label>
               <input class="input" id="qd-photo" name="outdoor_foto" type="file" accept="image/*" data-max-mb="20" aria-describedby="qd-photo-hint">
-              <p class="field__hint" id="qd-photo-hint">Un'immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
+              <p class="field__hint" id="qd-photo-hint">Un’immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
             </div>
           </div>
         </fieldset>
@@ -2321,7 +2324,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <input class="input" id="qd-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required data-error="Inserisci un numero di telefono valido, con almeno 6 cifre.">
           </div>
           <div class="field" data-only="quote">
-            <label for="qd-city">Comune dell'immobile</label>
+            <label for="qd-city">Comune dell’immobile</label>
             <input class="input" id="qd-city" name="comune" type="text" autocomplete="address-level2" required data-error="Indica il comune in cui si trova l'immobile.">
           </div>
         </div>
@@ -2344,7 +2347,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
-        <p class="field__hint">Controlla i dati prima dell'invio. Puoi modificare ogni sezione.</p>
+        <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
         <div class="qd__summary" id="qd-summary"></div>
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
@@ -2352,7 +2355,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
-        <p>Ti rispondiamo entro un giorno lavorativo, all'indirizzo email o al numero di telefono che hai indicato.</p>
+        <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
         <h4>Cosa succede ora</h4>
         <ol class="qd__next" data-mode-text="quote">
           <li>Un consulente legge la richiesta e ti contatta per chiarire i dettagli.</li>
@@ -2361,7 +2364,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </ol>
         <ol class="qd__next" data-mode-text="visit" hidden>
           <li>Verifichiamo la disponibilità nel giorno e nella fascia che hai scelto.</li>
-          <li>Ti confermiamo l'appuntamento per email o per telefono.</li>
+          <li>Ti confermiamo l’appuntamento per email o per telefono.</li>
           <li>In showroom trovi un consulente dedicato al tuo progetto.</li>
         </ol>
       </section>
@@ -2390,7 +2393,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
-    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall'icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
+    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall’icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
     <fieldset class="cookie__prefs" id="cookie-prefs" hidden>
       <legend class="sr-only">Categorie di cookie</legend>
       <div class="cookie__cat">

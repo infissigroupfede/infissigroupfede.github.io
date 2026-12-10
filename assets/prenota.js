@@ -44,7 +44,7 @@
     errSlot: "Choose a day and a time.",
     sending: "Sending",
     submit: "Request the meeting",
-    error: "We couldn't send your request. Please try again or call us on 051 781570.",
+    error: "We couldn't send your request. Please try again or call us on +39 051 781570.",
     time: (t) => t,
   } : {
     week: "Settimana",

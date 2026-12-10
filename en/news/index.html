@@ -1247,7 +1247,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2009,7 +2009,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <article class="news__item" data-cat="blog bonus">
           <div class="news__media"><img class="media" src="/assets/img/home/news-ecobonus-768.jpg" srcset="/assets/img/home/news-ecobonus-768.jpg 768w, /assets/img/home/news-ecobonus-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="512" alt="Attic with timber windows under an exposed-beam roof, an Infissi Group project" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Blog</span><span class="tag">Incentives</span><time datetime="2026-09-18">18 September 2026</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/a-new-65-ecobonus-for-windows-and-doors-lets-clear-things-up/">A new 65% Ecobonus for windows and doors? Let's clear things up</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/a-new-65-ecobonus-for-windows-and-doors-lets-clear-things-up/">A new 65% Ecobonus for windows and doors? Let’s clear things up</a></h3>
         </article>
         <article class="news__item" data-cat="blog">
           <div class="news__media"><img class="media" src="/assets/img/home/news-pergotenda-768.jpg" srcset="/assets/img/home/news-pergotenda-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="768" alt="Gaviota Pergo Prime pergotenda with a retractable fabric roof over a patio with a dining table" loading="lazy" decoding="async"></div>
@@ -2034,7 +2034,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <article class="news__item" data-cat="blog">
           <div class="news__media"><img class="media" src="/assets/img/news/nuovoshowroom-12-768.jpg" srcset="/assets/img/news/nuovoshowroom-12-768.jpg 768w, /assets/img/news/nuovoshowroom-12-1024.jpg 1024w, /assets/img/news/nuovoshowroom-12-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="512" alt="Show apartment at the Home Design Gallery in Castenaso, with a living area and glass walls" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Blog</span><time datetime="2026-01-26">26 January 2026</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/beyond-the-showroom-why-infissi-groups-new-home-design-gallery/">Beyond the showroom: why Infissi Group's new Home Design Gallery is about the future</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/beyond-the-showroom-why-infissi-groups-new-home-design-gallery/">Beyond the showroom: why Infissi Group’s new Home Design Gallery is about the future</a></h3>
         </article>
         <article class="news__item" data-cat="news">
           <div class="news__media"><img class="media" src="/assets/img/news/eterna-bellezza-mostra-infissi-group-768.jpg" srcset="/assets/img/news/eterna-bellezza-mostra-infissi-group-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="409" alt="Poster for the Eterna Bellezza exhibition with the artist Dimitris Bakopanos" loading="lazy" decoding="async"></div>
@@ -2047,9 +2047,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <h3 class="news__title"><a class="news__link" href="/en/news/supporting-sport-means-supporting-the-future-our-vision/">Supporting sport means supporting the future: our vision</a></h3>
         </article>
         <article class="news__item" data-cat="news">
-          <div class="news__media"><img class="media" src="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg" srcset="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="511" alt="Campione della Crescita 2025 award from la Repubblica Affari&amp;Finanza, on display in the showroom" loading="lazy" decoding="async"></div>
+          <div class="news__media"><img class="media" src="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg" srcset="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="511" alt="Campione della Crescita 2025 award from La Repubblica Affari&amp;Finanza, on display in the showroom" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">News</span><time datetime="2025-11-10">10 November 2025</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/infissi-group-among-the-campioni-della-crescita-growth-champions/">Infissi Group among the “Campioni della crescita” (growth champions) for the third year running</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/infissi-group-among-the-campioni-della-crescita-growth-champions/">Infissi Group among the “Campioni della Crescita” (growth champions) for the third year running</a></h3>
         </article>
         <article class="news__item" data-cat="blog">
           <div class="news__media"><img class="media" src="/assets/img/news/laccate-a-mano-bertolotto-768.jpg" srcset="/assets/img/news/laccate-a-mano-bertolotto-768.jpg 768w, /assets/img/news/laccate-a-mano-bertolotto-1024.jpg 1024w, /assets/img/news/laccate-a-mano-bertolotto-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="432" alt="Two white lacquered Bertolotto doors with vertical handles in a living room" loading="lazy" decoding="async"></div>
@@ -2132,9 +2132,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <h3 class="news__title"><a class="news__link" href="/en/news/see-how-we-work/">See how we work</a></h3>
         </article>
         <article class="news__item" data-cat="news">
-          <div class="news__media"><img class="media" src="/assets/img/news/infissi-group-768.jpg" srcset="/assets/img/news/infissi-group-768.jpg 768w, /assets/img/news/infissi-group-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="768" alt="Campione della Crescita 2025 logo from la Repubblica Affari&amp;Finanza" loading="lazy" decoding="async"></div>
+          <div class="news__media"><img class="media" src="/assets/img/news/infissi-group-768.jpg" srcset="/assets/img/news/infissi-group-768.jpg 768w, /assets/img/news/infissi-group-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="768" alt="Campione della Crescita 2025 logo from La Repubblica Affari&amp;Finanza" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">News</span><time datetime="2024-11-19">19 November 2024</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/campioni-della-crescita-for-the-second-year-running/">Campioni della crescita for the second year running</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/campioni-della-crescita-for-the-second-year-running/">Campioni della Crescita for the second year running</a></h3>
         </article>
         <article class="news__item" data-cat="news">
           <div class="news__media"><img class="media" src="/assets/img/news/sito-nuova-apertura-768.jpg" srcset="/assets/img/news/sito-nuova-apertura-768.jpg 768w, /assets/img/news/sito-nuova-apertura-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="768" alt="Poster for the opening of the new Casalecchio showroom, at Via del Lavoro 53/4" loading="lazy" decoding="async"></div>
@@ -2162,9 +2162,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <h3 class="news__title"><a class="news__link" href="/en/news/cribis-prime-company/">CRIBIS Prime Company</a></h3>
         </article>
         <article class="news__item" data-cat="adv">
-          <div class="news__media"><img class="media" src="/assets/img/news/finestrearda-post-1080x1350-768.jpg" srcset="/assets/img/news/finestrearda-post-1080x1350-768.jpg 768w, /assets/img/news/finestrearda-post-1080x1350-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="960" alt="Finestre a regola d'arte poster" loading="lazy" decoding="async"></div>
+          <div class="news__media"><img class="media" src="/assets/img/news/finestrearda-post-1080x1350-768.jpg" srcset="/assets/img/news/finestrearda-post-1080x1350-768.jpg 768w, /assets/img/news/finestrearda-post-1080x1350-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="960" alt="Finestre a regola d’arte poster" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Advertising</span><time datetime="2024-04-04">4 April 2024</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/finestre-a-regola-darte/">Finestre a regola d'arte</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/finestre-a-regola-darte/">Finestre a regola d’arte</a></h3>
         </article>
         <article class="news__item" data-cat="sociale">
           <div class="news__media"><img class="media" src="/assets/img/news/casa-vizzani-interno-367.jpg" srcset="/assets/img/news/casa-vizzani-interno-367.jpg 367w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="367" height="302" alt="Room at Casa Vizzani with a double bed and a single bed" loading="lazy" decoding="async"></div>
@@ -2179,12 +2179,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <article class="news__item" data-cat="sociale">
           <div class="news__media"><img class="media" src="/assets/img/news/musicoterapia-agli-anziani-con-alzheimer-768.jpg" srcset="/assets/img/news/musicoterapia-agli-anziani-con-alzheimer-768.jpg 768w, /assets/img/news/musicoterapia-agli-anziani-con-alzheimer-1024.jpg 1024w, /assets/img/news/musicoterapia-agli-anziani-con-alzheimer-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="432" alt="Music therapy session with a group of elderly people" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Community</span><time datetime="2024-03-28">28 March 2024</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/music-therapy-at-santorsola-for-elderly-people-with-alzheimers/">Music therapy at Sant'Orsola for elderly people with Alzheimer's</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/music-therapy-at-santorsola-for-elderly-people-with-alzheimers/">Music therapy at Sant’Orsola for elderly people with Alzheimer’s</a></h3>
         </article>
         <article class="news__item" data-cat="sociale">
           <div class="news__media"><img class="media" src="/assets/img/news/terapia-e-musica-768.jpg" srcset="/assets/img/news/terapia-e-musica-768.jpg 768w, /assets/img/news/terapia-e-musica-1024.jpg 1024w, /assets/img/news/terapia-e-musica-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="432" alt="Patient playing the ukulele with music therapists on a ward" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">Community</span><time datetime="2024-03-28">28 March 2024</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/with-santorsola-we-bring-music-therapy-to-the-wards/">With Sant'Orsola we bring music therapy to the wards</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/with-santorsola-we-bring-music-therapy-to-the-wards/">With Sant’Orsola we bring music therapy to the wards</a></h3>
         </article>
         <article class="news__item" data-cat="sociale">
           <div class="news__media"><img class="media" src="/assets/img/news/ail-bologna-768.jpg" srcset="/assets/img/news/ail-bologna-768.jpg 768w, /assets/img/news/ail-bologna-1024.jpg 1024w, /assets/img/news/ail-bologna-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="432" alt="AIL Bologna logo" loading="lazy" decoding="async"></div>
@@ -2212,14 +2212,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <h3 class="news__title"><a class="news__link" href="/en/news/official-sponsor-of-virtus-bologna/">Official sponsor of Virtus Bologna</a></h3>
         </article>
         <article class="news__item" data-cat="news adv">
-          <div class="news__media"><img class="media" src="/assets/img/news/musica-per-le-mie-finestre-768.jpg" srcset="/assets/img/news/musica-per-le-mie-finestre-768.jpg 768w, /assets/img/news/musica-per-le-mie-finestre-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="960" alt="Mupi street panel with the Musica per le mie finestre campaign" loading="lazy" decoding="async"></div>
+          <div class="news__media"><img class="media" src="/assets/img/news/musica-per-le-mie-finestre-768.jpg" srcset="/assets/img/news/musica-per-le-mie-finestre-768.jpg 768w, /assets/img/news/musica-per-le-mie-finestre-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="960" alt="MUPI street panel with the Musica per le mie finestre campaign" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">News</span><span class="tag">Advertising</span><time datetime="2024-02-20">20 February 2024</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/music-for-my-windows/">Music for my... windows</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/music-for-my-windows/">Music for my… windows</a></h3>
         </article>
         <article class="news__item" data-cat="news sociale">
-          <div class="news__media"><img class="media" src="/assets/img/news/render-parco-della-luna-768.jpg" srcset="/assets/img/news/render-parco-della-luna-768.jpg 768w, /assets/img/news/render-parco-della-luna-1024.jpg 1024w, /assets/img/news/render-parco-della-luna-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="452" alt="Rendering of the Il Parco della Luna pavilion in front of the Sant'Orsola paediatric unit" loading="lazy" decoding="async"></div>
+          <div class="news__media"><img class="media" src="/assets/img/news/render-parco-della-luna-768.jpg" srcset="/assets/img/news/render-parco-della-luna-768.jpg 768w, /assets/img/news/render-parco-della-luna-1024.jpg 1024w, /assets/img/news/render-parco-della-luna-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="452" alt="Rendering of the Il Parco della Luna pavilion in front of the Sant’Orsola paediatric unit" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">News</span><span class="tag">Community</span><time datetime="2024-02-20">20 February 2024</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/lets-build-il-parco-della-luna-together/">Let's build “Il Parco della Luna” together</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/lets-build-il-parco-della-luna-together/">Let’s build “Il Parco della Luna” together</a></h3>
         </article>
         <article class="news__item" data-cat="bonus">
           <div class="news__media"><img class="media" src="/assets/img/news/detrazioni-50-2024-561.jpg" srcset="/assets/img/news/detrazioni-50-2024-561.jpg 561w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="561" height="555" alt="Infissi Group graphic on 50% tax deductions" loading="lazy" decoding="async"></div>
@@ -2351,13 +2351,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2397,7 +2400,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

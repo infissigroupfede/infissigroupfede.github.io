@@ -1253,7 +1253,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2022,7 +2022,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <p>The Prestige range combines minimal design, energy savings and acoustic comfort, with models such as Sleek, Silence and Synergy. The High-tech range brings the security door into the connected home: hibry5 offers hybrid opening, a touch display, an NFC reader and keys with custom roles.</p>
         <p>Dierre makes its own hardware components, and keys can only be copied through its authorised network.</p>
         <ul class="feats"><li>Prestige, High-tech and Compact ranges</li><li>Electronic and smart locks</li><li>Thermal and acoustic insulation</li><li>In-house hardware</li></ul>
-        <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote data-category="porte">Request a quote</a><a class="link" href="https://www.dierre.com/porte/blindate/">Dierre security doors on the manufacturer's website</a></div>
+        <div class="actions"><a class="btn btn--secondary" href="/en/quote/" data-quote data-category="porte">Request a quote</a><a class="link" href="https://www.dierre.com/porte/blindate/">Dierre security doors on the manufacturer’s website</a></div>
       </div>
     </div>
   </section>
@@ -2049,7 +2049,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <a class="link" href="/en/projects/inliving/">All projects</a>
       </div>
       <ul class="masonry">
-        <li><img class="media" src="/assets/img/realizzazioni/inliving-27-768.jpg" srcset="/assets/img/realizzazioni/inliving-27-768.jpg 768w, /assets/img/realizzazioni/inliving-27-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="768" alt="Dark front door in a brick facade, an Infissi Group project" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/realizzazioni/inliving-27-768.jpg" srcset="/assets/img/realizzazioni/inliving-27-768.jpg 768w, /assets/img/realizzazioni/inliving-27-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="768" alt="Dark front door in a brick façade, an Infissi Group project" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/realizzazioni/inliving-30-768.jpg" srcset="/assets/img/realizzazioni/inliving-30-768.jpg 768w, /assets/img/realizzazioni/inliving-30-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="768" alt="Open front door seen from the hallway, an Infissi Group project" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/realizzazioni/inliving-13-768.jpg" srcset="/assets/img/realizzazioni/inliving-13-768.jpg 768w, /assets/img/realizzazioni/inliving-13-1024.jpg 1024w, /assets/img/realizzazioni/inliving-13-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Entrance with a white door next to the staircase, an Infissi Group project" loading="lazy" decoding="async"></li>
       </ul>
@@ -2190,13 +2190,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2236,7 +2239,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

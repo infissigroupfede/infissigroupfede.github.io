@@ -1249,7 +1249,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2000,7 +2000,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   <section class="page-head" aria-labelledby="page-title">
     <div class="container grid page-head__grid">
       <h1 id="page-title">Our team</h1>
-      <p class="lead page-head__lead">We are a group of professionals with different skills who work together. We are all employees of the company: this keeps every stage simple and cuts down on time and hand-overs.</p>
+      <p class="lead page-head__lead">We are a group of professionals with different skills who work together. We are all employees of the company: this keeps every stage simple and cuts down on time and handovers.</p>
     </div>
     <div class="container page-head__media page-head__media--16x9">
       <img class="media" src="/assets/img/chi-siamo/team-gruppo-1536.webp" srcset="/assets/img/chi-siamo/team-gruppo-768.webp 768w, /assets/img/chi-siamo/team-gruppo-1536.webp 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="1536" height="864" alt="Group photo of the Infissi Group team in front of the company vans" loading="eager" fetchpriority="high" decoding="async">
@@ -2032,17 +2032,17 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <li class="person">
           <img class="media" src="/assets/img/team/chiara-bonzi.webp" width="768" height="960" alt="Portrait of Chiara Bonzi" loading="lazy" decoding="async">
           <h3 class="person__name">Chiara Bonzi</h3>
-          <p class="person__role">Key account</p>
+          <p class="person__role">Key account manager</p>
         </li>
         <li class="person">
           <img class="media" src="/assets/img/team/iolanda-cancellara.webp" width="768" height="960" alt="Portrait of Iolanda Cancellara" loading="lazy" decoding="async">
           <h3 class="person__name">Iolanda Cancellara</h3>
-          <p class="person__role">Key account</p>
+          <p class="person__role">Key account manager</p>
         </li>
         <li class="person">
           <img class="media" src="/assets/img/team/eleonora-guidotti.jpg" width="768" height="960" alt="Portrait of Eleonora Guidotti" loading="lazy" decoding="async">
           <h3 class="person__name">Eleonora Guidotti</h3>
-          <p class="person__role">Key account</p>
+          <p class="person__role">Key account manager</p>
         </li>
       </ul>
     </div>
@@ -2066,8 +2066,8 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <p class="person__role">Administration manager</p>
         </li>
         <li class="person">
-          <img class="media" src="/assets/img/team/ilaria-d-angelis.webp" width="768" height="960" alt="Portrait of Ilaria D'Angelis" loading="lazy" decoding="async">
-          <h3 class="person__name">Ilaria D'Angelis</h3>
+          <img class="media" src="/assets/img/team/ilaria-d-angelis.webp" width="768" height="960" alt="Portrait of Ilaria D’Angelis" loading="lazy" decoding="async">
+          <h3 class="person__name">Ilaria D’Angelis</h3>
           <p class="person__role">Administration manager</p>
         </li>
       </ul>
@@ -2286,13 +2286,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2332,7 +2335,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

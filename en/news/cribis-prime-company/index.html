@@ -1263,7 +1263,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -2019,10 +2019,10 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container">
       <div class="article__body">
         <p>Another success for our company.</p>
-        <p><strong>We are honoured to have received from Cribis its certificate for the highest level of commercial reliability: the Cribis Prime Company award.</strong></p>
+        <p><strong>We are honoured to have received from CRIBIS its certificate for the highest level of commercial reliability: the CRIBIS Prime Company award.</strong></p>
         <p>CRIBIS, a company that provides business information on Italian and foreign businesses, has given Infissi Group Bologna S.r.l. the CRIBIS Prime Company award, rating it at the highest level of economic reliability as a counterparty in a commercial transaction.</p>
-        <p>CRIBIS Prime Company status is a highly valued recognition, as each year it goes to only 6% of Italy's 5 million businesses. CRIBIS awards it on the basis of the CRIBIS D&amp;B Rating, a summary indicator that uses a statistical algorithm to measure how likely a company is to fall seriously behind on commercial payments.</p>
-        <p>The calculation draws on a wide range of variables, including company registration details, financial ratios and accounts data, years in business, payment history and any negative information.<br>CRIBIS Prime Company status is therefore the highest rating of an organisation's commercial reliability, and it is granted only to companies that consistently maintain a high level of economic and commercial reliability and have a sound record of paying their suppliers.<br>This important recognition confirms the economic and commercial solidity of Infissi Group Bologna S.r.l. and is a guarantee for all the companies that have chosen Infissi Group Bologna S.r.l. as a business partner.</p>
+        <p>CRIBIS Prime Company status is a highly valued recognition, as each year it goes to only 6% of Italy’s 5 million businesses. CRIBIS awards it on the basis of the CRIBIS D&amp;B Rating, a summary indicator that uses a statistical algorithm to measure how likely a company is to fall seriously behind on commercial payments.</p>
+        <p>The calculation draws on a wide range of variables, including company registration details, financial ratios and accounts data, years in business, payment history and any negative information.<br>CRIBIS Prime Company status is therefore the highest rating of an organisation’s commercial reliability, and it is granted only to companies that consistently maintain a high level of economic and commercial reliability and have a sound record of paying their suppliers.<br>This important recognition confirms the economic and commercial solidity of Infissi Group Bologna S.r.l. and is a guarantee for all the companies that have chosen Infissi Group Bologna S.r.l. as a business partner.</p>
         <p>CRIBIS, part of the CRIF Spa group, specialises in business information, offering the most extensive body of data on Italian companies and their payment behaviour, as well as on more than 265 million foreign companies through its membership of the D&amp;B Worldwide Network.<br>#CRIBISPrimeCompany #affidabilitaeconomicocommerciale</p>
         <figure><img class="media" src="/assets/img/news/ita-infissi-group-bologna-srl-768.jpg" srcset="/assets/img/news/ita-infissi-group-bologna-srl-768.jpg 768w, /assets/img/news/ita-infissi-group-bologna-srl-1024.jpg 1024w" sizes="(min-width: 1024px) 760px, 92vw" width="768" height="545" alt="CRIBIS Prime Company certificate awarded to Infissi Group Bologna" loading="lazy" decoding="async"></figure>
       </div>
@@ -2043,9 +2043,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <h3 class="news__title"><a class="news__link" href="/en/news/infissi-group-meets-eterna-bellezza-an-art-project/">Infissi Group meets “Eterna Bellezza”: an art project opens the renovated Castenaso showroom</a></h3>
         </article>
         <article class="news__item" data-cat="news">
-          <div class="news__media"><img class="media" src="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg" srcset="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="511" alt="Campione della Crescita 2025 award from la Repubblica Affari&amp;Finanza, on display in the showroom" loading="lazy" decoding="async"></div>
+          <div class="news__media"><img class="media" src="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg" srcset="/assets/img/news/schermata-2025-11-10-alle-10-05-37-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="511" alt="Campione della Crescita 2025 award from La Repubblica Affari&amp;Finanza, on display in the showroom" loading="lazy" decoding="async"></div>
           <p class="news__meta"><span class="tag">News</span><time datetime="2025-11-10">10 November 2025</time></p>
-          <h3 class="news__title"><a class="news__link" href="/en/news/infissi-group-among-the-campioni-della-crescita-growth-champions/">Infissi Group among the “Campioni della crescita” (growth champions) for the third year running</a></h3>
+          <h3 class="news__title"><a class="news__link" href="/en/news/infissi-group-among-the-campioni-della-crescita-growth-champions/">Infissi Group among the “Campioni della Crescita” (growth champions) for the third year running</a></h3>
         </article>
         <article class="news__item" data-cat="news">
           <div class="news__media"><img class="media" src="/assets/img/news/infissi-group-portamazione-bertolotto-768.jpg" srcset="/assets/img/news/infissi-group-portamazione-bertolotto-768.jpg 768w, /assets/img/news/infissi-group-portamazione-bertolotto-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw" width="768" height="768" alt="Portamazione Bertolotto poster: replace your old door" loading="lazy" decoding="async"></div>
@@ -2177,13 +2177,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Windows</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Doors</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Brise soleil and solar screens</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Technical blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Walk-in wardrobes</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Surfaces</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Blinds</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Security roller shutters</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Fabrics and curtains</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Designer staircases</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Other</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2223,7 +2226,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">

@@ -10,9 +10,13 @@ intestazione, dati strutturati e <main>. Stile e script dei componenti li aggiun
 
 Uso, dalla cartella del sito:  python _sorgenti/realizzazioni/genera.py
 """
-import html, json, pathlib, re, struct
+import html
+import sys
+import re, json, pathlib, re, struct
 
 HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+import tipografia  # noqa: E402  (_sorgenti/tipografia.py)
 ROOT = HERE.parents[1]
 SITE = "https://infissigroup.com"
 IMG_DIR = ROOT / "assets/img/realizzazioni"
@@ -53,7 +57,7 @@ L = {
                projects_title="Projects",
                f_tipo="Type", f_prodotto="Product", f_all="All", f_group_tipo="Filter by type", f_group_prodotto="Filter by product",
                one="1 project", many="{n} projects", empty="No projects match these filters.", reset="Show all", more="Load more",
-               lines_h2="Two lines", lines_lead="Our projects split between interiors and exteriors.", line_count="{p} projects", line_one="1 project",
+               lines_h2="Two collections", lines_lead="Our projects split between interiors and exteriors.", line_count="{p} projects", line_one="1 project",
                list_cta="Your home could be our next project",
                cta_p="Advice comes with no obligation. We reply within one working day with some first suggestions and, if needed, we book an on-site survey.",
                quote_txt="Request a quote",
@@ -83,7 +87,11 @@ TEMPLATE_LINES = [
     "da progetti.json. Per cambiare un progetto si cambiano i dati e si rilancia lo script.",
 ]
 
-def esc(t): return html.escape(t, quote=True).replace("&#x27;", "'")
+def esc(t):
+    # apostrofo tipografico tra lettere (l’, all’, it’s) e puntini come carattere unico, come nel resto del sito
+    t = re.sub(r"(?<=[A-Za-zÀ-ÖØ-öø-ÿ])'(?=[A-Za-zÀ-ÖØ-öø-ÿ])", "’", t)
+    t = re.sub(r"(?<=[\s(])'(?=\d\d\b)", "’", t).replace("...", "…")
+    return html.escape(t, quote=True).replace("&#x27;", "'")
 def tr(v, lang): return None if v is None else v[lang] if isinstance(v, dict) else v
 def todo(lang, what, block=False):
     return f'<span class="todo{" todo--block" if block else ""}">{L[lang]["todo"]}: {what}</span>'
@@ -209,10 +217,10 @@ LINES = {
                    cta="Progettiamo insieme il tuo spazio esterno"),
         "en": dict(path="/en/projects/outdoor/", crumb="Outdoor", name="Infissi Group Outdoor", cover="outdoor-14",
                    title="Infissi Group Outdoor: pergolas and verandas",
-                   desc="Infissi Group outdoor projects in and around Bologna: bioclimatic pergolas and glazed verandas, with a sheet for each project.",
-                   lead="Bioclimatic pergolas and glazed verandas: the outdoor spaces we have designed and installed.",
+                   desc="Infissi Group outdoor projects in and around Bologna: bioclimatic pergolas and glass verandas, with a sheet for each project.",
+                   lead="Bioclimatic pergolas and glass verandas: the outdoor spaces we have designed and installed.",
                    lead2="Each project has its own sheet: place, year and products, with photos of the finished work.",
-                   card="Bioclimatic pergolas and glazed verandas.",
+                   card="Bioclimatic pergolas and glass verandas.",
                    cta="Let's design your outdoor space together"),
     },
 }
@@ -383,7 +391,7 @@ def project_page(p, lang):
     else:
         res = f"<p>{todo(lang, t['t_result'], block=True)}</p>"
     q = p.get("testimonianza")
-    quote = (f'<blockquote class="quote result__quote"><p>«{esc(tr(q["testo"], lang))}»</p><footer>{esc(q["autore"])}</footer></blockquote>' if q
+    quote = (f'<blockquote class="quote result__quote"><p>{"«" if lang == "it" else "“"}{esc(tr(q["testo"], lang))}{"»" if lang == "it" else "”"}</p><footer>{esc(tr(q["autore"], lang))}</footer></blockquote>' if q
              else "" if q is False  # false = nessuna testimonianza, il riquadro non compare
              else f'<p class="result__quote">{todo(lang, t["t_quote"], block=True)}</p>')
     result = (f'  <section class="section section--calce" aria-labelledby="risultato-title">\n    <div class="container">\n      <div class="section-head">\n'
@@ -439,6 +447,7 @@ NOINDEX = '<meta name="robots" content="noindex">\n'
 DEMO_LINE = "CONTIENE DATI INVENTATI DI ESEMPIO (pagina in noindex): sostituirli con quelli veri prima della pubblicazione."
 
 def write(path, s):
+    s = tipografia.fix_html(s, tipografia.lang_of(s))  # apostrofi, virgolette e puntini come nel resto del sito
     f = ROOT / path.lstrip("/") / "index.html"
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_bytes(s.encode("utf-8"))

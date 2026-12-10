@@ -1253,7 +1253,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: auto;
+    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -1866,7 +1866,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <a class="nav__link" href="/chi-siamo/azienda/" data-panel="nav-chi-siamo">Chi siamo</a>
             <div class="nav__panel" id="nav-chi-siamo">
               <ul class="nav__sub">
-                <li><a href="/chi-siamo/azienda/">L'azienda</a></li>
+                <li><a href="/chi-siamo/azienda/">L’azienda</a></li>
                 <li><a href="/chi-siamo/team/">Il nostro team</a></li>
                 <li><a href="/chi-siamo/plus/">I nostri plus</a></li>
               </ul>
@@ -1919,7 +1919,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
                     <li><a href="/arredo-design/cabine-armadio/">Cabine armadio</a></li>
                     <li><a href="/arredo-design/superfici/" aria-current="page">Superfici</a></li>
                     <li><a href="/arredo-design/tessuti-tendaggi/">Tessuti e tendaggi</a></li>
-                    <li><a href="/arredo-design/scale/">Scale d'arredo</a></li>
+                    <li><a href="/arredo-design/scale/">Scale d’arredo</a></li>
                   </ul>
                 </div>
               </div>
@@ -2019,7 +2019,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <div class="model__media"><img class="media" src="/assets/img/superfici/tecnografica-decora-glass-768.jpg" srcset="/assets/img/superfici/tecnografica-decora-glass-768.jpg 768w, /assets/img/superfici/tecnografica-decora-glass-1024.jpg 1024w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="576" alt="Bagno con pannello Tecnografica Dècora Glass retroilluminato a venature di agata dietro il lavabo" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
-        <p class="lead">Le grafiche d'autore Tecnografica diventano pareti: pannelli Ultralight in alluminio ultrasottile e Dècora Glass in vetro.</p>
+        <p class="lead">Le grafiche d’autore Tecnografica diventano pareti: pannelli Ultralight in alluminio ultrasottile e Dècora Glass in vetro.</p>
         <p>Ultralight è leggero e sottile, per le pareti interne e anche per le facciate. Dècora Glass porta il decoro sul vetro, anche retroilluminato, per dare luce agli ambienti che non ne hanno.</p>
         <ul class="feats"><li>Pannelli in alluminio Ultralight</li><li>Pannelli in vetro Dècora Glass</li><li>Versione retroilluminata</li><li>Anche per le facciate</li></ul>
         <div class="actions"><a class="link" href="https://www.tecnografica.net/categoria/12/pannelli-decorativi">Dècora Glass sul sito Tecnografica</a></div>
@@ -2035,12 +2035,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <div class="model__media"><img class="media" src="/assets/img/superfici/cromatica-soggiorno-830.jpg" srcset="/assets/img/superfici/cromatica-soggiorno-830.jpg 830w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="830" height="794" alt="Soggiorno con parete in acciaio Cromatica a grandi fiori bianchi su fondo corallo" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
-        <p class="lead">Cromatica è la tecnologia di Marcegaglia che stampa in digitale colori, texture e immagini sull'acciaio.</p>
-        <p>Nasce nella ricerca e sviluppo del Gruppo Marcegaglia, leader mondiale nella trasformazione dell'acciaio. Colori, opacità e trame si scelgono tra centinaia di decori a catalogo o si creano su misura, fino a stampare un'immagine propria.</p>
-        <p>Riveste pareti, arredi, ascensori e facciate, all'interno e all'esterno, nelle case come in hotel, uffici e negozi, e perfino su yacht e navi da crociera. La lamiera si piega, si profila e si fora dopo la stampa senza perdere il decoro, anche per doghe, pannelli sandwich ed effetti tridimensionali.</p>
-        <p>Inchiostri inorganici e vernici per coil coating resistono nel tempo a raggi UV, corrosione e nebbia salina. Si stampa su acciaio da 0,25 a 1,8&nbsp;mm di spessore e su alluminio fino a 3&nbsp;mm, in lastre larghe fino a 1.500&nbsp;mm e senza limiti di lunghezza. L'acciaio è riciclabile al 100% e la filiera è controllata.</p>
-        <ul class="feats"><li>Decori a catalogo o un'immagine su misura</li><li>Interni ed esterni</li><li>Resiste a UV, corrosione e salsedine</li><li>Acciaio riciclabile al 100%</li></ul>
-        <div class="actions"><a class="btn btn--secondary" href="/preventivo/" data-quote>Richiedi preventivo</a><a class="link" href="https://landing.marcegaglia.com/cromatica-marcegaglia/">Cromatica sul sito Marcegaglia</a></div>
+        <p class="lead">Cromatica è la tecnologia di Marcegaglia che stampa in digitale colori, texture e immagini sull’acciaio.</p>
+        <p>Nasce nella ricerca e sviluppo del Gruppo Marcegaglia, leader mondiale nella trasformazione dell’acciaio. Colori, opacità e trame si scelgono tra centinaia di decori a catalogo o si creano su misura, fino a stampare un’immagine propria.</p>
+        <p>Riveste pareti, arredi, ascensori e facciate, all’interno e all’esterno, nelle case come in hotel, uffici e negozi, e perfino su yacht e navi da crociera. La lamiera si piega, si profila e si fora dopo la stampa senza perdere il decoro, anche per doghe, pannelli sandwich ed effetti tridimensionali.</p>
+        <p>Inchiostri inorganici e vernici per coil coating resistono nel tempo a raggi UV, corrosione e nebbia salina. Si stampa su acciaio da 0,25 a 1,8&nbsp;mm di spessore e su alluminio fino a 3&nbsp;mm, in lastre larghe fino a 1.500&nbsp;mm e senza limiti di lunghezza. L’acciaio è riciclabile al 100% e la filiera è controllata.</p>
+        <ul class="feats"><li>Decori a catalogo o un’immagine su misura</li><li>Interni ed esterni</li><li>Resiste a UV, corrosione e salsedine</li><li>Acciaio riciclabile al 100%</li></ul>
+        <div class="actions"><a class="btn btn--secondary" href="/preventivo/" data-quote data-category="superfici">Richiedi preventivo</a><a class="link" href="https://landing.marcegaglia.com/cromatica-marcegaglia/">Cromatica sul sito Marcegaglia</a></div>
       </div>
     </div>
   </section>
@@ -2050,12 +2050,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Foto Cromatica dalla brochure Marcegaglia (marzo 2026): verificare i diritti d'uso. Non esistono foto di Cromatica su alluminio -->
       <div class="section-head">
         <h2 class="attach" id="applicazioni-title">Cromatica negli ambienti</h2>
-        <p class="lead">Cucine, soggiorni, negozi e facciate: centinaia di decori a catalogo oppure un'immagine stampata su misura.</p>
+        <p class="lead">Cucine, soggiorni, negozi e facciate: centinaia di decori a catalogo oppure un’immagine stampata su misura.</p>
       </div>
       <ul class="masonry">
         <li><img class="media" src="/assets/img/superfici/cromatica-cucina-830.jpg" srcset="/assets/img/superfici/cromatica-cucina-830.jpg 830w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="830" height="535" alt="Cucina con isola e pensili rivestiti in acciaio Cromatica a rilievi geometrici color rame" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/superfici/cromatica-living-830.jpg" srcset="/assets/img/superfici/cromatica-living-830.jpg 830w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="830" height="1173" alt="Soggiorno a doppia altezza con parete in acciaio Cromatica a esagoni grigi e scala in ferro" loading="lazy" decoding="async"></li>
-        <li><img class="media" src="/assets/img/superfici/cromatica-decori-768.jpg" srcset="/assets/img/superfici/cromatica-decori-768.jpg 768w, /assets/img/superfici/cromatica-decori-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="544" alt="Campionario di decori Cromatica: legni, marmi, geometrie, fiori e texture stampati sull'acciaio" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/superfici/cromatica-decori-768.jpg" srcset="/assets/img/superfici/cromatica-decori-768.jpg 768w, /assets/img/superfici/cromatica-decori-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="544" alt="Campionario di decori Cromatica: legni, marmi, geometrie, fiori e texture stampati sull’acciaio" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/superfici/cromatica-cucina-isola-830.jpg" srcset="/assets/img/superfici/cromatica-cucina-isola-830.jpg 830w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="830" height="664" alt="Cucina con parete in acciaio Cromatica a rombi dorati dietro il piano di lavoro" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/superfici/cromatica-boutique-831.jpg" srcset="/assets/img/superfici/cromatica-boutique-831.jpg 831w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="831" height="535" alt="Negozio con pareti in acciaio Cromatica effetto tessuto blu e bancone bianco" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/superfici/cromatica-facciata-768.jpg" srcset="/assets/img/superfici/cromatica-facciata-300.jpg 300w, /assets/img/superfici/cromatica-facciata-768.jpg 768w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="576" alt="Facciata di un edificio rivestita con pannelli in acciaio stampato Cromatica a motivo tridimensionale" loading="lazy" decoding="async"></li>
@@ -2081,7 +2081,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <h2 id="cta-title">Scegli la superficie giusta per la tua casa</h2>
       <div class="cta-band__aside">
         <p>La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo con le prime indicazioni e, se serve, fissiamo il rilievo a domicilio.</p>
-        <a class="btn btn--on-ink" href="/preventivo/" data-quote>Richiedi preventivo</a>
+        <a class="btn btn--on-ink" href="/preventivo/" data-quote data-category="superfici">Richiedi preventivo</a>
       </div>
     </div>
   </section>
@@ -2198,13 +2198,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           <div class="tiles tiles--3">
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="finestre"><span class="tile__body"><span class="tile__title">Finestre</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="porte"><span class="tile__body"><span class="tile__title">Porte</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="schermature"><span class="tile__body"><span class="tile__title">Frangisole e schermature</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende tecniche</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="cabine-armadio"><span class="tile__body"><span class="tile__title">Cabine armadio</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
             <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="superfici"><span class="tile__body"><span class="tile__title">Superfici</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="outdoor"><span class="tile__body"><span class="tile__title">Outdoor</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tende"><span class="tile__body"><span class="tile__title">Tende</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="persiane"><span class="tile__body"><span class="tile__title">Persiane e scuri</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="avvolgibili"><span class="tile__body"><span class="tile__title">Avvolgibili di sicurezza</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
-            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d'arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="tessuti"><span class="tile__body"><span class="tile__title">Tessuti e tendaggi</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="scale"><span class="tile__body"><span class="tile__title">Scale d’arredo</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
+            <label class="tile"><input class="tile__input" type="checkbox" name="categorie[]" value="altro"><span class="tile__body"><span class="tile__title">Altro</span></span><svg class="icon tile__check" aria-hidden="true"><use href="#i-check"/></svg></label>
           </div>
         </fieldset>
       </section>
@@ -2244,7 +2247,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </div>
         </fieldset>
 
-        <fieldset class="qd__set" data-if-cat="outdoor" hidden>
+        <fieldset class="qd__set" data-if-cat="outdoor schermature" hidden>
           <legend class="form-legend">Outdoor</legend>
           <div class="fields">
             <div class="field">
@@ -2255,7 +2258,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <div class="field">
               <label for="qd-photo">Foto dello spazio (facoltativa)</label>
               <input class="input" id="qd-photo" name="outdoor_foto" type="file" accept="image/*" data-max-mb="20" aria-describedby="qd-photo-hint">
-              <p class="field__hint" id="qd-photo-hint">Un'immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
+              <p class="field__hint" id="qd-photo-hint">Un’immagine fino a 20&nbsp;MB. Se chiudi la finestra va selezionata di nuovo.</p>
             </div>
           </div>
         </fieldset>
@@ -2339,7 +2342,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
             <input class="input" id="qd-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required data-error="Inserisci un numero di telefono valido, con almeno 6 cifre.">
           </div>
           <div class="field" data-only="quote">
-            <label for="qd-city">Comune dell'immobile</label>
+            <label for="qd-city">Comune dell’immobile</label>
             <input class="input" id="qd-city" name="comune" type="text" autocomplete="address-level2" required data-error="Indica il comune in cui si trova l'immobile.">
           </div>
         </div>
@@ -2362,7 +2365,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
-        <p class="field__hint">Controlla i dati prima dell'invio. Puoi modificare ogni sezione.</p>
+        <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
         <div class="qd__summary" id="qd-summary"></div>
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
@@ -2370,7 +2373,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
-        <p>Ti rispondiamo entro un giorno lavorativo, all'indirizzo email o al numero di telefono che hai indicato.</p>
+        <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
         <h4>Cosa succede ora</h4>
         <ol class="qd__next" data-mode-text="quote">
           <li>Un consulente legge la richiesta e ti contatta per chiarire i dettagli.</li>
@@ -2379,7 +2382,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </ol>
         <ol class="qd__next" data-mode-text="visit" hidden>
           <li>Verifichiamo la disponibilità nel giorno e nella fascia che hai scelto.</li>
-          <li>Ti confermiamo l'appuntamento per email o per telefono.</li>
+          <li>Ti confermiamo l’appuntamento per email o per telefono.</li>
           <li>In showroom trovi un consulente dedicato al tuo progetto.</li>
         </ol>
       </section>
@@ -2408,7 +2411,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
-    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall'icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
+    <p>Usiamo cookie tecnici, necessari al funzionamento del sito. Solo con il tuo consenso usiamo anche Google Analytics per misurare le visite in forma aggregata. Puoi cambiare scelta quando vuoi dall’icona dei cookie in basso a destra. <a class="text-link" href="/cookie/">Informativa cookie</a></p>
     <fieldset class="cookie__prefs" id="cookie-prefs" hidden>
       <legend class="sr-only">Categorie di cookie</legend>
       <div class="cookie__cat">
