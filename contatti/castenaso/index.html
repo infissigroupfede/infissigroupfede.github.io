@@ -30,7 +30,7 @@
 <meta property="og:title" content="Home Design Gallery di Castenaso: showroom infissi">
 <meta property="og:description" content="La Home Design Gallery di Infissi Group a Castenaso: oltre 800 m² con un appartamento campione. Indirizzo, orari e prenotazione della visita.">
 <meta property="og:url" content="https://infissigroup.com/contatti/castenaso/">
-<meta property="og:image" content="https://infissigroup.com/assets/img/news/nuovoshowroom-12-1536.jpg">
+<meta property="og:image" content="https://infissigroup.com/assets/img/chi-siamo/showroom-castenaso-1536.jpg">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -1920,6 +1920,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .lightbox__btn { display: inline-grid; flex: none; place-items: center; width: 48px; height: 48px; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: var(--radius); background: transparent; color: #FFFFFF; cursor: pointer; }
 .lightbox__btn:hover { border-color: #FFFFFF; }
 .lightbox__btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
+/* Dentro la Gallery: griglia a righe regolari, così la galleria finisce dritta in fondo. Le due foto verticali
+   occupano due righe (taglio di pochi pixel in altezza); sono messe in modo che l'ultima riga sia piena
+   sia a 2 colonne (telefono, tablet) sia a 3 (desktop). Righe tutte alte uguali (1fr): la foto verticale non
+   dà altezza alla riga, e una riga con sole foto verticali altrimenti si schiaccerebbe. */
+.masonry.masonry--griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: var(--space-16); columns: auto; }
+@media (min-width: 1024px) { .masonry.masonry--griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
+.masonry--griglia > li { margin-bottom: 0; }
+.masonry--griglia .media { aspect-ratio: 3 / 2; }
+.masonry--griglia > .masonry__v { position: relative; grid-row: span 2; }
+.masonry--griglia > .masonry__v .media { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
 </style>
 <link rel="stylesheet" href="/assets/accessibilita.css?v=6">
 <script>try{var a=localStorage.getItem("ig-a11y");if(a)document.documentElement.className+=" "+a}catch(e){}</script>
@@ -2110,7 +2120,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <p class="lead page-head__lead">La tua visione di casa inizia da qui. Oltre 800&nbsp;m² in cui infissi, porte e sistemi di design si vedono dentro una vera casa.</p>
     </div>
     <div class="container page-head__media">
-      <img class="media" src="/assets/img/news/nuovoshowroom-12-1536.jpg" srcset="/assets/img/news/nuovoshowroom-12-768.jpg 768w, /assets/img/news/nuovoshowroom-12-1024.jpg 1024w, /assets/img/news/nuovoshowroom-12-1536.jpg 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="1536" height="1024" alt="Appartamento campione della Home Design Gallery di Castenaso con salotto e pareti vetrate" loading="eager" fetchpriority="high" decoding="async">
+      <img class="media" src="/assets/img/chi-siamo/showroom-castenaso-1536.jpg" srcset="/assets/img/chi-siamo/showroom-castenaso-768.jpg 768w, /assets/img/chi-siamo/showroom-castenaso-1024.jpg 1024w, /assets/img/chi-siamo/showroom-castenaso-1536.jpg 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="1536" height="1024" alt="Galleria della Home Design Gallery di Castenaso con prodotti esposti e area riunioni vetrata" loading="eager" fetchpriority="high" decoding="async">
     </div>
   </section>
 
@@ -2134,12 +2144,23 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h2 class="attach" id="galleria-title">Dentro la Gallery</h2>
         <p class="lead">L’appartamento campione, le porte esposte, gli spazi per incontrarsi.</p>
       </div>
-      <ul class="masonry">
+      <ul class="masonry masonry--griglia">
+        <li><img class="media" src="/assets/img/contatti/castenaso-galleria-fioriera-768.webp" srcset="/assets/img/contatti/castenaso-galleria-fioriera-768.webp 768w, /assets/img/contatti/castenaso-galleria-fioriera-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Spazio centrale della Home Design Gallery con una fioriera, binari di faretti e opere alle pareti" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/news/nuovoshowroom-12-768.jpg" srcset="/assets/img/news/nuovoshowroom-12-768.jpg 768w, /assets/img/news/nuovoshowroom-12-1024.jpg 1024w, /assets/img/news/nuovoshowroom-12-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Appartamento campione della Home Design Gallery di Castenaso con salotto e pareti vetrate" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-lounge-768.webp" srcset="/assets/img/contatti/castenaso-lounge-768.webp 768w, /assets/img/contatti/castenaso-lounge-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Angolo d’attesa con due poltrone gialle davanti a una grande opera in bianco e nero" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-sale-riunioni-768.webp" srcset="/assets/img/contatti/castenaso-sale-riunioni-768.webp 768w, /assets/img/contatti/castenaso-sale-riunioni-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Due sale riunioni divise da pareti vetrate, con tavoli scuri e sedute arancioni" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-corridoio-ufficio-768.webp" srcset="/assets/img/contatti/castenaso-corridoio-ufficio-768.webp 768w, /assets/img/contatti/castenaso-corridoio-ufficio-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Corridoio con le porte esposte e un ufficio vetrato con piante" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-corridoio-porte-768.webp" srcset="/assets/img/contatti/castenaso-corridoio-porte-768.webp 768w, /assets/img/contatti/castenaso-corridoio-porte-1024.webp 1024w, /assets/img/contatti/castenaso-corridoio-porte-1500.webp 1500w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Corridoio della Home Design Gallery con porte e opere alle pareti" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/contatti/castenaso-galleria-porte-768.jpg" srcset="/assets/img/contatti/castenaso-galleria-porte-768.jpg 768w, /assets/img/contatti/castenaso-galleria-porte-1024.jpg 1024w, /assets/img/contatti/castenaso-galleria-porte-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Corridoio della Home Design Gallery con le porte esposte e l’area riunioni vetrata" loading="lazy" decoding="async"></li>
-        <li><img class="media" src="/assets/img/home/sede-castenaso-768.jpg" srcset="/assets/img/home/sede-castenaso-768.jpg 768w, /assets/img/home/sede-castenaso-1024.jpg 1024w, /assets/img/home/sede-castenaso-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Soggiorno dell’appartamento campione nella Home Design Gallery di Castenaso" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-porta-scura-768.webp" srcset="/assets/img/contatti/castenaso-porta-scura-768.webp 768w, /assets/img/contatti/castenaso-porta-scura-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Porta scura esposta accanto a un’opera con un volto classico" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/news/nuovoshowroom-10-768.jpg" srcset="/assets/img/news/nuovoshowroom-10-768.jpg 768w, /assets/img/news/nuovoshowroom-10-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Bagno campione con vasca dietro una parete vetrata nella Home Design Gallery" loading="lazy" decoding="async"></li>
-        <li><img class="media" src="/assets/img/news/nuovoshowroom-9-768.jpg" srcset="/assets/img/news/nuovoshowroom-9-768.jpg 768w, /assets/img/news/nuovoshowroom-9-1024.jpg 1024w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Corridoio della Home Design Gallery con porte e opere alle pareti" loading="lazy" decoding="async"></li>
-        <li><img class="media" src="/assets/img/chi-siamo/showroom-castenaso-768.jpg" srcset="/assets/img/chi-siamo/showroom-castenaso-768.jpg 768w, /assets/img/chi-siamo/showroom-castenaso-1024.jpg 1024w, /assets/img/chi-siamo/showroom-castenaso-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Galleria della Home Design Gallery di Castenaso con prodotti esposti e area riunioni vetrata" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/home/sede-castenaso-768.jpg" srcset="/assets/img/home/sede-castenaso-768.jpg 768w, /assets/img/home/sede-castenaso-1024.jpg 1024w, /assets/img/home/sede-castenaso-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Soggiorno dell’appartamento campione nella Home Design Gallery di Castenaso" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-cucina-768.webp" srcset="/assets/img/contatti/castenaso-cucina-768.webp 768w, /assets/img/contatti/castenaso-cucina-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Cucina dell’appartamento campione con isola, tavolo in vetro scuro e libreria in legno" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-camera-768.webp" srcset="/assets/img/contatti/castenaso-camera-768.webp 768w, /assets/img/contatti/castenaso-camera-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Camera dell’appartamento campione con parquet a spina di pesce e porta vetrata con telaio nero" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/home/area-cabine-armadio-768.jpg" srcset="/assets/img/home/area-cabine-armadio-768.jpg 768w, /assets/img/home/area-cabine-armadio-1536.jpg 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Cabina armadio con pareti in vetro dietro il letto" loading="lazy" decoding="async"></li>
+        <li class="masonry__v"><img class="media" src="/assets/img/contatti/castenaso-bagno-vasca-768.webp" srcset="/assets/img/contatti/castenaso-bagno-vasca-768.webp 768w, /assets/img/contatti/castenaso-bagno-vasca-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="1152" alt="Vasca da bagno freestanding sotto un’opera in bianco e nero" loading="lazy" decoding="async"></li>
+        <li class="masonry__v"><img class="media" src="/assets/img/contatti/castenaso-bagno-specchio-768.webp" srcset="/assets/img/contatti/castenaso-bagno-specchio-768.webp 768w, /assets/img/contatti/castenaso-bagno-specchio-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="1152" alt="Lavabo d’appoggio bianco e specchio retroilluminato su una parete effetto marmo" loading="lazy" decoding="async"></li>
+        <li><img class="media" src="/assets/img/contatti/castenaso-scorrevole-bagno-768.webp" srcset="/assets/img/contatti/castenaso-scorrevole-bagno-768.webp 768w, /assets/img/contatti/castenaso-scorrevole-bagno-1000.webp 1000w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Scorrevole in vetro satinato tra la camera e il bagno, con la cucina sullo sfondo" loading="lazy" decoding="async"></li>
       </ul>
     </div>
   </section>
