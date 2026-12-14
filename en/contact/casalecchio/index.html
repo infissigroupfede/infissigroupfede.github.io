@@ -1923,6 +1923,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .lightbox__btn { display: inline-grid; flex: none; place-items: center; width: 48px; height: 48px; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: var(--radius); background: transparent; color: #FFFFFF; cursor: pointer; }
 .lightbox__btn:hover { border-color: #FFFFFF; }
 .lightbox__btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
+/* Dentro l'Atelier: griglia a righe regolari come a Castenaso, sei foto orizzontali che finiscono dritte
+   sia a 2 colonne (telefono, tablet) sia a 3 (desktop). */
+.masonry.masonry--griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: var(--space-16); columns: auto; }
+@media (min-width: 1024px) { .masonry.masonry--griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
+.masonry--griglia > li { margin-bottom: 0; }
+.masonry--griglia .media { aspect-ratio: 3 / 2; }
 </style>
 <link rel="stylesheet" href="/assets/accessibilita.css?v=6">
 <script>try{var a=localStorage.getItem("ig-a11y");if(a)document.documentElement.className+=" "+a}catch(e){}</script>
@@ -2118,7 +2124,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid split">
       <div class="split__a stack">
         <h2 class="attach" id="atelier-title">Elegant living, tailored to you</h2>
-        <div class="model__media"><img class="media" src="/assets/img/contatti/casalecchio-lounge-768.webp" srcset="/assets/img/contatti/casalecchio-lounge-768.webp 768w, /assets/img/contatti/casalecchio-lounge-1024.webp 1024w, /assets/img/contatti/casalecchio-lounge-1536.webp 1536w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="512" alt="Reception area of the Atelier in Casalecchio, with a timber wall and soft lighting" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
         <p class="lead">The Atelier in Casalecchio is an intimate, refined space of soft lighting, warm materials and enveloping atmospheres, where projects move at a slower, more considered pace.</p>
@@ -2129,13 +2134,13 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     </div>
   </section>
 
-  <section class="section" aria-labelledby="galleria-title">
+  <section class="section section--calce" aria-labelledby="galleria-title">
     <div class="container">
       <div class="section-head">
         <h2 class="attach" id="galleria-title">Inside the Atelier</h2>
         <p class="lead">Doors and windows on display, profile and finish samples, and spaces to plan together.</p>
       </div>
-      <ul class="masonry">
+      <ul class="masonry masonry--griglia">
         <li><img class="media" src="/assets/img/contatti/casalecchio-ingresso-768.webp" srcset="/assets/img/contatti/casalecchio-ingresso-768.webp 768w, /assets/img/contatti/casalecchio-ingresso-1024.webp 1024w, /assets/img/contatti/casalecchio-ingresso-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Atelier entrance with a white interior door, a marble counter and the showroom corridor" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/contatti/casalecchio-porta-scorrevole-768.webp" srcset="/assets/img/contatti/casalecchio-porta-scorrevole-768.webp 768w, /assets/img/contatti/casalecchio-porta-scorrevole-1024.webp 1024w, /assets/img/contatti/casalecchio-porta-scorrevole-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="White front door and a large timber-framed glass sliding door on display in the Atelier" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/contatti/casalecchio-finestre-legno-768.webp" srcset="/assets/img/contatti/casalecchio-finestre-legno-768.webp 768w, /assets/img/contatti/casalecchio-finestre-legno-1024.webp 1024w, /assets/img/contatti/casalecchio-finestre-legno-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Wall of timber windows in different woods on display in the Atelier in Casalecchio" loading="lazy" decoding="async"></li>
@@ -2146,7 +2151,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     </div>
   </section>
 
-  <section class="section section--calce" aria-labelledby="visita-title">
+  <section class="section" aria-labelledby="visita-title">
     <div class="container grid split">
       <div class="split__a stack">
         <h2 class="attach" id="visita-title">Come and visit us</h2>

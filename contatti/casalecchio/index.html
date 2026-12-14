@@ -1920,6 +1920,12 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .lightbox__btn { display: inline-grid; flex: none; place-items: center; width: 48px; height: 48px; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: var(--radius); background: transparent; color: #FFFFFF; cursor: pointer; }
 .lightbox__btn:hover { border-color: #FFFFFF; }
 .lightbox__btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
+/* Dentro l'Atelier: griglia a righe regolari come a Castenaso, sei foto orizzontali che finiscono dritte
+   sia a 2 colonne (telefono, tablet) sia a 3 (desktop). */
+.masonry.masonry--griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: var(--space-16); columns: auto; }
+@media (min-width: 1024px) { .masonry.masonry--griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
+.masonry--griglia > li { margin-bottom: 0; }
+.masonry--griglia .media { aspect-ratio: 3 / 2; }
 </style>
 <link rel="stylesheet" href="/assets/accessibilita.css?v=6">
 <script>try{var a=localStorage.getItem("ig-a11y");if(a)document.documentElement.className+=" "+a}catch(e){}</script>
@@ -2118,7 +2124,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     <div class="container grid split">
       <div class="split__a stack">
         <h2 class="attach" id="atelier-title">L’eleganza dell’abitare, cucita attorno a te</h2>
-        <div class="model__media"><img class="media" src="/assets/img/contatti/casalecchio-lounge-768.webp" srcset="/assets/img/contatti/casalecchio-lounge-768.webp 768w, /assets/img/contatti/casalecchio-lounge-1024.webp 1024w, /assets/img/contatti/casalecchio-lounge-1536.webp 1536w" sizes="(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw" width="768" height="512" alt="Area di accoglienza dell’Atelier di Casalecchio, con parete in legno e luce soffusa" loading="lazy" decoding="async"></div>
       </div>
       <div class="split__b prose">
         <p class="lead">L’Atelier di Casalecchio è uno spazio intimo e ricercato, fatto di luci morbide, materiali caldi e atmosfere avvolgenti, dove il progetto prende un ritmo più lento e consapevole.</p>
@@ -2129,13 +2134,13 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     </div>
   </section>
 
-  <section class="section" aria-labelledby="galleria-title">
+  <section class="section section--calce" aria-labelledby="galleria-title">
     <div class="container">
       <div class="section-head">
         <h2 class="attach" id="galleria-title">Dentro l’Atelier</h2>
         <p class="lead">Porte e finestre montate, i campionari di profili e finiture, gli spazi per progettare insieme.</p>
       </div>
-      <ul class="masonry">
+      <ul class="masonry masonry--griglia">
         <li><img class="media" src="/assets/img/contatti/casalecchio-ingresso-768.webp" srcset="/assets/img/contatti/casalecchio-ingresso-768.webp 768w, /assets/img/contatti/casalecchio-ingresso-1024.webp 1024w, /assets/img/contatti/casalecchio-ingresso-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Ingresso dell’Atelier con porta interna bianca, bancone in marmo e il corridoio dello showroom" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/contatti/casalecchio-porta-scorrevole-768.webp" srcset="/assets/img/contatti/casalecchio-porta-scorrevole-768.webp 768w, /assets/img/contatti/casalecchio-porta-scorrevole-1024.webp 1024w, /assets/img/contatti/casalecchio-porta-scorrevole-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Porta d’ingresso bianca e grande scorrevole vetrato con telaio in legno esposti nell’Atelier" loading="lazy" decoding="async"></li>
         <li><img class="media" src="/assets/img/contatti/casalecchio-finestre-legno-768.webp" srcset="/assets/img/contatti/casalecchio-finestre-legno-768.webp 768w, /assets/img/contatti/casalecchio-finestre-legno-1024.webp 1024w, /assets/img/contatti/casalecchio-finestre-legno-1536.webp 1536w" sizes="(min-width: 1440px) 29vw, (min-width: 1024px) 30vw, 46vw" width="768" height="512" alt="Parete con finestre in legno di diverse essenze esposte nell’Atelier di Casalecchio" loading="lazy" decoding="async"></li>
@@ -2146,7 +2151,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     </div>
   </section>
 
-  <section class="section section--calce" aria-labelledby="visita-title">
+  <section class="section" aria-labelledby="visita-title">
     <div class="container grid split">
       <div class="split__a stack">
         <h2 class="attach" id="visita-title">Vieni a trovarci</h2>
