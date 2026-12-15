@@ -3,7 +3,7 @@
     "Dati delle realizzazioni: da qui genera.py crea /realizzazioni/ e /en/projects/ con una pagina per progetto.",
     "Testi in due lingue: {\"it\": \"...\", \"en\": \"...\"}. null = dato mancante: in pagina compare un riquadro 'Da inserire'.",
     "titolo: nome breve del progetto, come negli studi di architettura (es. Casa Verticale), uguale nelle due lingue. sottotitolo: la riga descrittiva sotto il nome (cosa e dove), facoltativa.",
-    "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.jpg). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp).",
+    "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.jpg). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp). Come prepararle (WebP qualità 90, larghezze, niente ingrandimenti): _sorgenti/IMMAGINI.md e _sorgenti/immagini.py.",
     "tipo: casa, commerciale, ristrutturazione, nuova-costruzione (anche più di uno).",
     "prodotto: finestre, porte, outdoor, oscuramento, arredo (anche più di uno).",
     "linea: inliving (interni) oppure outdoor; decide in quale delle due pagine di linea compare il progetto.",
