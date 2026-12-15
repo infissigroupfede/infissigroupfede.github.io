@@ -16,6 +16,216 @@
   "progetti": [
     {
       "slug": {
+        "it": "appartamento-infissi-pvc-porte-filo-muro",
+        "en": "apartment-pvc-windows-flush-doors"
+      },
+      "evidenza": true,
+      "verifica": "Progetto vero, dati dal cliente (2026-12-15): infissi Finstral in PVC e porte Bertolotto. Porte a filo muro e cerniere a scomparsa si vedono nelle foto. Foto raddrizzate (verticali; nelle frontali anche le orizzontali), luci e colori invariati. Nella foto 02 ci sono l'albero di Natale e un pupazzo di neve.",
+      "titolo": {
+        "it": "Casa S.",
+        "en": "Casa S."
+      },
+      "sottotitolo": {
+        "it": "Appartamento al quarto piano con infissi in PVC e porte a filo muro",
+        "en": "Fourth-floor apartment with PVC windows and flush doors"
+      },
+      "luogo": {
+        "it": "San Lazzaro di Savena, Bologna",
+        "en": "San Lazzaro di Savena, Bologna"
+      },
+      "anno": 2026,
+      "tipo": [
+        "casa",
+        "ristrutturazione"
+      ],
+      "prodotto": [
+        "finestre",
+        "porte"
+      ],
+      "intervento": {
+        "it": "Ristrutturazione con nuovi infissi e porte interne",
+        "en": "Renovation with new windows and interior doors"
+      },
+      "prodotti_usati": [
+        {
+          "nome": {
+            "it": "Finstral",
+            "en": "Finstral"
+          },
+          "pagina": {
+            "it": "/finestre/finstral/",
+            "en": "/en/windows/finstral/"
+          }
+        },
+        {
+          "nome": {
+            "it": "Bertolotto",
+            "en": "Bertolotto"
+          },
+          "pagina": {
+            "it": "/porte/bertolotto/",
+            "en": "/en/doors/bertolotto/"
+          }
+        }
+      ],
+      "partner": false,
+      "richiesta": {
+        "it": "Una ristrutturazione a San Lazzaro di Savena: un appartamento al quarto piano da rinnovare negli infissi e nelle porte interne.\n\nLa casa riceve tanta luce naturale, che contribuisce a far vivere gli spazi al meglio. Infissi e porte dovevano valorizzarla.",
+        "en": "A renovation in San Lazzaro di Savena: a fourth-floor apartment needing new windows and interior doors.\n\nThe home gets plenty of natural light, which helps the rooms feel at their best. The windows and doors had to make the most of it."
+      },
+      "foto_prima": null,
+      "copertina": {
+        "foto": "appartamento-pvc-filo-muro/01",
+        "didascalia": {
+          "it": "La portafinestra della zona pranzo, con la vista sui tetti di San Lazzaro",
+          "en": "The dining area French window, looking out over the rooftops of San Lazzaro"
+        }
+      },
+      "soluzione": [
+        {
+          "testo": {
+            "it": "Abbiamo sostituito gli infissi con serramenti Finstral in PVC bianco, che si accordano con le pareti chiare.\n\nAl quarto piano la luce naturale entra piena dalle portefinestre del soggiorno e della zona pranzo.",
+            "en": "We replaced the windows with white PVC Finstral frames, which blend in with the light-coloured walls.\n\nOn the fourth floor, natural light pours in through the French windows of the living and dining areas."
+          },
+          "foto": "appartamento-pvc-filo-muro/03",
+          "didascalia": {
+            "it": "La zona pranzo accanto alla portafinestra Finstral in PVC bianco",
+            "en": "The dining area beside the white PVC Finstral French window"
+          }
+        },
+        {
+          "testo": {
+            "it": "Per le porte interne abbiamo scelto Bertolotto a filo muro, con cerniere a scomparsa: a porta chiusa resta solo un taglio sottile nella parete.\n\nGli ambienti restano essenziali, senza linee in più.",
+            "en": "For the interior doors we chose flush Bertolotto doors with concealed hinges: when closed, only a thin line in the wall remains.\n\nThe rooms stay simple, with no extra lines."
+          },
+          "foto": "appartamento-pvc-filo-muro/04",
+          "didascalia": {
+            "it": "La porta Bertolotto a filo muro, chiusa: resta solo un taglio sottile nella parete",
+            "en": "The flush Bertolotto door, closed: only a thin line in the wall remains"
+          }
+        },
+        {
+          "testo": {
+            "it": "In bagno la finestra ha il vetro satinato: protegge la privacy e lascia entrare la luce.",
+            "en": "In the bathroom the window has frosted glass: it protects privacy and still lets the light in."
+          },
+          "foto": "appartamento-pvc-filo-muro/08",
+          "didascalia": {
+            "it": "Il bagno, con la finestra in vetro satinato",
+            "en": "The bathroom, with its frosted glass window"
+          }
+        }
+      ],
+      "prima_dopo": null,
+      "galleria": [
+        {
+          "foto": "appartamento-pvc-filo-muro/01",
+          "didascalia": {
+            "it": "La portafinestra della zona pranzo, con la vista sui tetti di San Lazzaro",
+            "en": "The dining area French window, looking out over the rooftops of San Lazzaro"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/02",
+          "didascalia": {
+            "it": "Il soggiorno, con la luce che entra dalla portafinestra in fondo",
+            "en": "The living room, with light coming in through the French window at the end"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/03",
+          "didascalia": {
+            "it": "La zona pranzo accanto alla portafinestra Finstral in PVC bianco",
+            "en": "The dining area beside the white PVC Finstral French window"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/04",
+          "didascalia": {
+            "it": "La porta Bertolotto a filo muro, chiusa: resta solo un taglio sottile nella parete",
+            "en": "The flush Bertolotto door, closed: only a thin line in the wall remains"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/05",
+          "didascalia": {
+            "it": "La stessa porta aperta, con le cerniere a scomparsa",
+            "en": "The same door open, with its concealed hinges"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/06",
+          "didascalia": {
+            "it": "La cerniera a scomparsa, nascosta nello spessore della porta",
+            "en": "The concealed hinge, hidden within the thickness of the door"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/07",
+          "didascalia": {
+            "it": "La cucina lineare con la finestra a due ante",
+            "en": "The galley kitchen with its two-panel window"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/08",
+          "didascalia": {
+            "it": "Il bagno, con la finestra in vetro satinato",
+            "en": "The bathroom, with its frosted glass window"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/09",
+          "didascalia": {
+            "it": "Il bagno visto dalla porta: il vetro satinato lascia passare la luce",
+            "en": "The bathroom seen from the door: the frosted glass lets the light through"
+          }
+        },
+        {
+          "foto": "appartamento-pvc-filo-muro/10",
+          "didascalia": {
+            "it": "La maniglia sulla porta a filo muro",
+            "en": "The handle on the flush door"
+          }
+        }
+      ],
+      "risultato": [
+        {
+          "titolo": {
+            "it": "Tanta luce naturale",
+            "en": "Plenty of natural light"
+          },
+          "testo": {
+            "it": "Le portefinestre bianche lasciano entrare la luce e la vista sui tetti.",
+            "en": "The white French windows let in the light and the view over the rooftops."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Porte che spariscono",
+            "en": "Doors that disappear"
+          },
+          "testo": {
+            "it": "A filo muro, le porte si confondono con le pareti.",
+            "en": "Fitted flush with the wall, the doors blend into it."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Privacy in bagno",
+            "en": "Privacy in the bathroom"
+          },
+          "testo": {
+            "it": "Il vetro satinato scherma la vista e lascia passare la luce.",
+            "en": "The frosted glass screens the view and lets the light through."
+          }
+        }
+      ],
+      "testimonianza": false,
+      "linea": "inliving"
+    },
+    {
+      "slug": {
         "it": "appartamento-fornitura-completa",
         "en": "apartment-complete-fit-out"
       },
