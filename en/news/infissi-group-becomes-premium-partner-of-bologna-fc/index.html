@@ -1797,6 +1797,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .story-intro__text h3 { margin-top: var(--space-24); color: var(--color-ardesia); font-size: var(--fs-small); font-weight: 600; letter-spacing: 0.02em; }
 .story-intro__media, .story-intro__before { display: grid; gap: var(--space-8); margin: 0; }
 .story-intro__media .media { aspect-ratio: 4 / 5; }
+.story-intro__media--wide .media { aspect-ratio: auto; } /* foto orizzontale: intera, senza ritaglio né ingrandimento */
 @media (min-width: 1024px) {
   .story-intro__text { grid-column: 1 / span 4; position: sticky; top: calc(var(--header-h) + var(--space-24)); }
   .story-intro__media { grid-column: 6 / -1; }

@@ -374,7 +374,7 @@ def project_page(p, lang):
         if not v: return f'<p>{todo(lang, what, block=True)}</p>'
         return "".join(f"<p>{esc(par)}</p>" for par in tr(v, lang).split("\n\n"))
     sol = "".join(text(r["testo"], t["t_sol"]) for r in p["soluzione"])
-    lead_photo = p["soluzione"][0]
+    lead_photo = p["soluzione"][0]  # verticale nel riquadro 4:5; orizzontale con le sue proporzioni, mai ingrandita per riempire
     prima = p.get("foto_prima")
     prima_html = (f'<figure class="story-intro__before">{img(prima["foto"], tr(prima["didascalia"], lang), SEQ_HALF)}<figcaption>{esc(tr(prima["didascalia"], lang))}</figcaption></figure>' if prima else "")
     story = (f'  <section class="section" id="progetto" aria-labelledby="progetto-title">\n    <div class="container grid story-intro">\n'
@@ -382,7 +382,7 @@ def project_page(p, lang):
              f'        <h3>{t["h_req"]}</h3>{text(p["richiesta"], t["t_req"])}{prima_html}\n        <h3>{t["h_sol"]}</h3>{sol}\n'
              + (f'        <p><button class="btn btn--secondary" type="button" data-lightbox-open>{t["see_gallery"]}</button></p>\n' if gallery else "")
              + '      </div>\n'
-             f'      <figure class="story-intro__media">{img(lead_photo["foto"], tr(lead_photo["didascalia"], lang), STORY)}<figcaption>{esc(tr(lead_photo["didascalia"], lang))}</figcaption></figure>\n'
+             f'      <figure class="story-intro__media{" story-intro__media--wide" if is_wide(lead_photo["foto"]) else ""}">{img(lead_photo["foto"], tr(lead_photo["didascalia"], lang), STORY)}<figcaption>{esc(tr(lead_photo["didascalia"], lang))}</figcaption></figure>\n'
              '    </div>\n  </section>\n')
 
     seq = (f'  <section class="section section--flush" id="foto" aria-labelledby="foto-title">\n    <div class="container">\n'

@@ -1787,6 +1787,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .story-intro__text h3 { margin-top: var(--space-24); color: var(--color-ardesia); font-size: var(--fs-small); font-weight: 600; letter-spacing: 0.02em; }
 .story-intro__media, .story-intro__before { display: grid; gap: var(--space-8); margin: 0; }
 .story-intro__media .media { aspect-ratio: 4 / 5; }
+.story-intro__media--wide .media { aspect-ratio: auto; } /* foto orizzontale: intera, senza ritaglio né ingrandimento */
 @media (min-width: 1024px) {
   .story-intro__text { grid-column: 1 / span 4; position: sticky; top: calc(var(--header-h) + var(--space-24)); }
   .story-intro__media { grid-column: 6 / -1; }
@@ -2064,7 +2065,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>La richiesta</h3><p>Un sottotetto da trasformare in soggiorno, con aperture verso il giardino da allargare.</p><p>Servivano finestre grandi ma ben isolate: sotto il tetto d’estate fa caldo e d’inverno si disperde calore.</p>
         <h3>La soluzione</h3><p>Abbiamo scelto finestre con vetri ad alto isolamento e una portafinestra scorrevole alzante, che apre il soggiorno sul terrazzo senza l’ingombro delle ante.</p>
       </div>
-      <figure class="story-intro__media"><img class="media" src="/assets/img/realizzazioni/inliving-01-768.jpg" srcset="/assets/img/realizzazioni/inliving-01-768.jpg 768w, /assets/img/realizzazioni/inliving-01-1024.jpg 1024w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="512" alt="Soggiorno con portafinestra scorrevole" loading="lazy" decoding="async"><figcaption>Soggiorno con portafinestra scorrevole</figcaption></figure>
+      <figure class="story-intro__media story-intro__media--wide"><img class="media" src="/assets/img/realizzazioni/inliving-01-768.jpg" srcset="/assets/img/realizzazioni/inliving-01-768.jpg 768w, /assets/img/realizzazioni/inliving-01-1024.jpg 1024w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="512" alt="Soggiorno con portafinestra scorrevole" loading="lazy" decoding="async"><figcaption>Soggiorno con portafinestra scorrevole</figcaption></figure>
     </div>
   </section>
 
