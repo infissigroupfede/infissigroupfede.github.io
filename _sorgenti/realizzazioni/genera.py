@@ -162,9 +162,12 @@ def sub(p, lang):
     return tr(p["sottotitolo"], lang) if p.get("sottotitolo") else ""
 
 def full_title(p, lang, sep=": "):
-    """Nome e riga descrittiva insieme, per <title> (sep ": ") e descrizione (sep ", "): «Casa CP: appartamento anni '70…»."""
+    """Nome e riga descrittiva insieme, per <title> (sep ": ") e descrizione (sep ", "): «Casa CP: appartamento anni '70…».
+    L'iniziale passa in minuscolo, tranne quando la riga comincia col nome di un marchio dei prodotti (es. Finstral)."""
     name, d = tr(p["titolo"], lang), sub(p, lang)
-    return f"{name}{sep}{d[0].lower()}{d[1:]}" if d else name
+    if not d: return name
+    marchi = {tr(x["nome"], lang) for x in p["prodotti_usati"] if " " not in tr(x["nome"], lang)}
+    return f"{name}{sep}{d if d.split()[0] in marchi else d[0].lower() + d[1:]}"
 
 def products(p, lang, links=True):
     if not p["prodotti_usati"]: return todo(lang, L[lang]["s_prod"].lower())

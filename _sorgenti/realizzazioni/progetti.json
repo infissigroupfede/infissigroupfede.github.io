@@ -16,6 +16,159 @@
   "progetti": [
     {
       "slug": {
+        "it": "casa-infissi-alluminio-colori",
+        "en": "house-aluminium-windows-colours"
+      },
+      "evidenza": true,
+      "verifica": "Dati dal cliente (2026-12-16): infissi Finstral in alluminio, un colore RAL diverso per ogni stanza. Luogo Casalecchio di Reno, confermato dal cliente. I nomi dei colori (nero, verde oliva, bianco, bronzo, marrone) sono letti dalle foto: i codici RAL non sono stati forniti. Foto raddrizzate (verticali; nelle frontali anche le orizzontali), luci e colori invariati.",
+      "titolo": {
+        "it": "Casa NT",
+        "en": "Casa NT"
+      },
+      "sottotitolo": {
+        "it": "Infissi Finstral in alluminio, con un colore RAL diverso in ogni stanza",
+        "en": "Finstral aluminium windows, with a different RAL colour in each room"
+      },
+      "luogo": {
+        "it": "Casalecchio di Reno, Bologna",
+        "en": "Casalecchio di Reno, Bologna"
+      },
+      "anno": 2026,
+      "tipo": [
+        "casa",
+        "ristrutturazione"
+      ],
+      "prodotto": [
+        "finestre"
+      ],
+      "intervento": {
+        "it": "Sostituzione degli infissi in tutta la casa",
+        "en": "Replacement of the windows throughout the house"
+      },
+      "prodotti_usati": [
+        {
+          "nome": {
+            "it": "Finstral",
+            "en": "Finstral"
+          },
+          "pagina": {
+            "it": "/finestre/finstral/",
+            "en": "/en/windows/finstral/"
+          }
+        }
+      ],
+      "partner": false,
+      "richiesta": {
+        "it": "A Casalecchio di Reno abbiamo sostituito gli infissi di tutta la casa con serramenti Finstral in alluminio.\n\nLa richiesta era precisa: non un solo colore per tutte le finestre, ma un colore per ogni stanza.",
+        "en": "In Casalecchio di Reno we replaced the windows throughout the house with Finstral aluminium frames.\n\nThe brief was clear: not one colour for every window, but a colour for each room."
+      },
+      "foto_prima": null,
+      "copertina": {
+        "foto": "casa-alluminio-colori/01",
+        "didascalia": {
+          "it": "La cucina, con la portafinestra a due ante in alluminio marrone",
+          "en": "The kitchen, with its two-leaf French window in brown aluminium"
+        }
+      },
+      "soluzione": [
+        {
+          "testo": {
+            "it": "L'alluminio Finstral si può avere in molti colori RAL, e il colore può cambiare da una stanza all'altra della stessa casa.\n\nCosì il telaio entra nel progetto di ogni ambiente: verde oliva e nero nelle camere, bianco in bagno, marrone in cucina.",
+            "en": "Finstral aluminium comes in a wide range of RAL colours, and the colour can change from one room to the next in the same house.\n\nSo the frame becomes part of each room's design: olive green and black in the bedrooms, white in the bathroom, brown in the kitchen."
+          },
+          "foto": "casa-alluminio-colori/02",
+          "didascalia": {
+            "it": "Una camera, con la finestra in alluminio verde oliva",
+            "en": "A bedroom, with its olive green aluminium window"
+          }
+        },
+        {
+          "testo": {
+            "it": "In cucina la portafinestra marrone riprende i toni caldi del piano e delle pareti. In bagno quella bianca accompagna le piastrelle chiare.",
+            "en": "In the kitchen the brown French window picks up the warm tones of the worktop and walls. In the bathroom the white one goes with the light tiles."
+          },
+          "foto": "casa-alluminio-colori/04",
+          "didascalia": {
+            "it": "Il bagno, con la portafinestra in alluminio bianco",
+            "en": "The bathroom, with its white aluminium French window"
+          }
+        }
+      ],
+      "prima_dopo": null,
+      "galleria": [
+        {
+          "foto": "casa-alluminio-colori/01",
+          "didascalia": {
+            "it": "La cucina, con la portafinestra a due ante in alluminio marrone",
+            "en": "The kitchen, with its two-leaf French window in brown aluminium"
+          }
+        },
+        {
+          "foto": "casa-alluminio-colori/02",
+          "didascalia": {
+            "it": "Una camera, con la finestra in alluminio verde oliva",
+            "en": "A bedroom, with its olive green aluminium window"
+          }
+        },
+        {
+          "foto": "casa-alluminio-colori/05",
+          "didascalia": {
+            "it": "Un'altra camera, con la finestra in alluminio bronzo",
+            "en": "Another room, with its bronze aluminium window"
+          }
+        },
+        {
+          "foto": "casa-alluminio-colori/03",
+          "didascalia": {
+            "it": "La camera matrimoniale, con la finestra in alluminio nero",
+            "en": "The main bedroom, with its black aluminium window"
+          }
+        },
+        {
+          "foto": "casa-alluminio-colori/04",
+          "didascalia": {
+            "it": "Il bagno, con la portafinestra in alluminio bianco",
+            "en": "The bathroom, with its white aluminium French window"
+          }
+        }
+      ],
+      "risultato": [
+        {
+          "titolo": {
+            "it": "Un colore per ogni stanza",
+            "en": "A colour for each room"
+          },
+          "testo": {
+            "it": "Il telaio si accorda con l'ambiente, come un arredo.",
+            "en": "The frame matches the room, like a piece of furniture."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Profili sottili",
+            "en": "Slim profiles"
+          },
+          "testo": {
+            "it": "L'alluminio permette telai snelli e vetri ampi.",
+            "en": "Aluminium allows slim frames and large panes of glass."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un solo produttore",
+            "en": "A single manufacturer"
+          },
+          "testo": {
+            "it": "Tutti gli infissi sono Finstral: stessa qualità in tutta la casa.",
+            "en": "All the windows are Finstral: the same quality throughout the house."
+          }
+        }
+      ],
+      "testimonianza": false,
+      "linea": "inliving"
+    },
+    {
+      "slug": {
         "it": "appartamento-infissi-pvc-porte-filo-muro",
         "en": "apartment-pvc-windows-flush-doors"
       },
