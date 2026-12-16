@@ -1812,11 +1812,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2060,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Renovated apartment with a complete fit-out</p></div>
     </div>
     <div class="container page-head__media page-head__media--16x9">
-      <img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/01-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1932.webp 1932w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="The French windows onto the terrace: black aluminium outside, in keeping with the building’s façade" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/appartamento-fornitura-completa/01-1932.webp" data-lightbox data-caption="The French windows onto the terrace: black aluminium outside, in keeping with the building’s façade"><img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/01-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1932.webp 1932w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="The French windows onto the terrace: black aluminium outside, in keeping with the building’s façade" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2079,7 +2082,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>The solution</h3><p>We handled the entire supply, from the windows to the walk-in wardrobe, as the single point of contact for both the client and the builder. Choices, measurements and details were settled before work on site began: clear timings and coordinated work, with no waiting between one stage and the next.</p><p>Every design choice starts from the room. The kitchen door has smoked glass and a black frame, like the black kitchen and the concrete-effect floor, in the cooler tones of the living area. The walk-in wardrobe door, by contrast, has a brown frame, in tune with the wardrobe and the warm tones of the bedroom parquet.</p><p>All the windows are black aluminium on the outside, in keeping with the building, and white on the inside, to reflect and make the most of natural light.</p><p>The installation was planned in advance, which allowed us to prepare recesses for concealed insect screens. If the owners ever want to fit them, they will not take any light away from the openings.</p><p>The security door is motorised: it can be operated remotely and locks itself securely every time it closes behind you. With the apartment on the first floor, it saves a great many trips up and down the stairs.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>View the gallery</button></p>
       </div>
-      <figure class="story-intro__media story-intro__media--wide"><img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1953.webp 1953w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame" loading="lazy" decoding="async"><figcaption>The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame</figcaption></figure>
+      <figure class="story-intro__media story-intro__media--wide"><a href="/assets/img/realizzazioni/appartamento-fornitura-completa/02-1953.webp" data-lightbox data-caption="The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame"><img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1953.webp 1953w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame" loading="lazy" decoding="async"></a><figcaption>The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame</figcaption></figure>
     </div>
   </section>
 

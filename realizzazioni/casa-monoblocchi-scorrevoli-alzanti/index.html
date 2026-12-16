@@ -1809,11 +1809,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2060,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Casa ristrutturata con monoblocchi, scorrevoli alzanti e avvolgibili verde Bologna</p></div>
     </div>
     <div class="container page-head__media page-head__media--16x9">
-      <img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1922.webp 1922w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Una stanza con la nicchia nella parete e la finestra" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1922.webp" data-lightbox data-caption="Una stanza con la nicchia nella parete e la finestra"><img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1922.webp 1922w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Una stanza con la nicchia nella parete e la finestra" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2079,7 +2082,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>La soluzione</h3><p>Bisognava inserire i nuovi elementi in una struttura esistente, rispettandone l’architettura e curandone l’efficienza.</p><p>Abbiamo scelto i monoblocchi, che integrano gli avvolgibili: dentro casa nessun cassonetto a vista. Una soluzione che ha chiesto attenzione anche alla posizione delle zanzariere e delle ispezioni.</p><p>Il punto più impegnativo è stata la finestra del vano scala, alta più di tre metri. Tra le due parti vetrate passa un cordolo strutturale: abbiamo usato elementi fissi e rivestito il cordolo con pannelli isolanti in PVC, nella stessa finitura degli infissi, per limitare i ponti termici e mantenere la continuità estetica.</p><p>Due grandi scorrevoli alzanti portano luce negli ambienti principali e rafforzano il rapporto tra interno ed esterno.</p><p>Per gli avvolgibili è stato scelto il verde Bologna. Per le porte interne si è valutata una pantografatura più contemporanea, ma alla fine si è tornati alle bugne classiche, profonde e arrotondate, della tradizione bolognese.</p><p>Oggi la casa è abitata da alcuni mesi: è nell’uso di tutti i giorni che queste scelte trovano la loro verifica.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>Guarda la galleria</button></p>
       </div>
-      <figure class="story-intro__media story-intro__media--wide"><img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1973.webp 1973w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="Il soggiorno: l’avvolgibile è integrato nel monoblocco, senza cassonetto a vista" loading="lazy" decoding="async"><figcaption>Il soggiorno: l’avvolgibile è integrato nel monoblocco, senza cassonetto a vista</figcaption></figure>
+      <figure class="story-intro__media story-intro__media--wide"><a href="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1973.webp" data-lightbox data-caption="Il soggiorno: l’avvolgibile è integrato nel monoblocco, senza cassonetto a vista"><img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1973.webp 1973w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="Il soggiorno: l’avvolgibile è integrato nel monoblocco, senza cassonetto a vista" loading="lazy" decoding="async"></a><figcaption>Il soggiorno: l’avvolgibile è integrato nel monoblocco, senza cassonetto a vista</figcaption></figure>
     </div>
   </section>
 

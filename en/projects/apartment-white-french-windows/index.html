@@ -1814,11 +1814,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2062,7 +2065,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Apartment with white French windows</p></div>
     </div>
     <div class="container page-head__media page-head__media--16x9">
-      <img class="media" src="/assets/img/realizzazioni/inliving-57-768.jpg" srcset="/assets/img/realizzazioni/inliving-57-768.jpg 768w, /assets/img/realizzazioni/inliving-57-1024.jpg 1024w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="960" alt="Living room with a white French window onto the balcony" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/inliving-57-1024.jpg" data-lightbox data-caption="Living room with a white French window onto the balcony"><img class="media" src="/assets/img/realizzazioni/inliving-57-768.jpg" srcset="/assets/img/realizzazioni/inliving-57-768.jpg 768w, /assets/img/realizzazioni/inliving-57-1024.jpg 1024w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="960" alt="Living room with a white French window onto the balcony" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2081,7 +2084,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>The solution</h3><p>We fitted white two-leaf French windows with double glazing and insulated the roller shutter box, one of the main places the cold was getting in.</p><p>The work took two days, room by room, with no building work: the new frames were fixed to the existing subframes, with new interior trims.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>View the gallery</button></p>
       </div>
-      <figure class="story-intro__media"><img class="media" src="/assets/img/realizzazioni/inliving-59-768.jpg" srcset="/assets/img/realizzazioni/inliving-59-768.jpg 768w, /assets/img/realizzazioni/inliving-59-1024.jpg 1024w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="960" alt="White two-leaf French window with a roller shutter box" loading="lazy" decoding="async"><figcaption>White two-leaf French window with a roller shutter box</figcaption></figure>
+      <figure class="story-intro__media"><a href="/assets/img/realizzazioni/inliving-59-1024.jpg" data-lightbox data-caption="White two-leaf French window with a roller shutter box"><img class="media" src="/assets/img/realizzazioni/inliving-59-768.jpg" srcset="/assets/img/realizzazioni/inliving-59-768.jpg 768w, /assets/img/realizzazioni/inliving-59-1024.jpg 1024w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="960" alt="White two-leaf French window with a roller shutter box" loading="lazy" decoding="async"></a><figcaption>White two-leaf French window with a roller shutter box</figcaption></figure>
     </div>
   </section>
 

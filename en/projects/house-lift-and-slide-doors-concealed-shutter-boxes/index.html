@@ -1812,11 +1812,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2060,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Renovated house with monoblock units, lift-and-slide doors and Bologna green roller shutters</p></div>
     </div>
     <div class="container page-head__media page-head__media--16x9">
-      <img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1922.webp 1922w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="A room with a wall niche and a window" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1922.webp" data-lightbox data-caption="A room with a wall niche and a window"><img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01-1922.webp 1922w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="A room with a wall niche and a window" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2079,7 +2082,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>The solution</h3><p>The new elements had to fit into an existing structure, respecting its architecture and improving its efficiency.</p><p>We chose monoblock units with built-in roller shutters: no shutter boxes in sight inside the house. A solution that also called for care over where the insect screens and inspection hatches went.</p><p>The most demanding point was the stairwell window, over three metres high. A structural ring beam runs between its two glazed sections: we used fixed elements and clad the beam with insulating PVC panels in the same finish as the windows, to limit thermal bridging and keep the look continuous.</p><p>Two large lift-and-slide doors bring light into the main rooms and strengthen the link between inside and outside.</p><p>Bologna green was chosen for the roller shutters. For the interior doors a more contemporary routed design was considered, but in the end the choice went back to classic raised panels, deep and rounded, in the Bolognese tradition.</p><p>The house has now been lived in for a few months: it is in everyday use that these choices are put to the test.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>View the gallery</button></p>
       </div>
-      <figure class="story-intro__media story-intro__media--wide"><img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1973.webp 1973w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="The living room: the roller shutter is built into the monoblock unit, with no visible shutter box" loading="lazy" decoding="async"><figcaption>The living room: the roller shutter is built into the monoblock unit, with no visible shutter box</figcaption></figure>
+      <figure class="story-intro__media story-intro__media--wide"><a href="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1973.webp" data-lightbox data-caption="The living room: the roller shutter is built into the monoblock unit, with no visible shutter box"><img class="media" src="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp" srcset="/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-768.webp 768w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1024.webp 1024w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1536.webp 1536w, /assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02-1973.webp 1973w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="The living room: the roller shutter is built into the monoblock unit, with no visible shutter box" loading="lazy" decoding="async"></a><figcaption>The living room: the roller shutter is built into the monoblock unit, with no visible shutter box</figcaption></figure>
     </div>
   </section>
 

@@ -4,7 +4,7 @@
     "Testi in due lingue: {\"it\": \"...\", \"en\": \"...\"}. null = dato mancante: in pagina compare un riquadro 'Da inserire'.",
     "titolo: nome breve del progetto, come negli studi di architettura (es. Casa CP), uguale nelle due lingue. sottotitolo: la riga descrittiva sotto il nome (cosa e dove), facoltativa.",
     "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.jpg). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp). Come prepararle (WebP qualità 90, larghezze, niente ingrandimenti): _sorgenti/IMMAGINI.md e _sorgenti/immagini.py.",
-    "copertina.intera: true = la foto di copertina compare intera, con le sue proporzioni; senza, è tagliata in 16:9 da tablet in su.",
+    "foto_intere: true = tutte le foto del progetto (copertina e galleria) compaiono intere, con le loro proporzioni, mai tagliate in altezza; senza, la copertina è in 16:9 e la galleria nei suoi riquadri.",
     "tipo: casa, commerciale, ristrutturazione, nuova-costruzione (anche più di uno).",
     "prodotto: finestre, porte, outdoor, oscuramento, arredo (anche più di uno).",
     "linea: inliving (interni) oppure outdoor; decide in quale delle due pagine di linea compare il progetto.",
@@ -21,6 +21,7 @@
         "en": "house-aluminium-windows-colours"
       },
       "evidenza": true,
+      "foto_intere": true,
       "verifica": "Dati dal cliente (2026-12-16): infissi Finstral in alluminio, un colore RAL diverso per ogni stanza. Luogo Casalecchio di Reno, confermato dal cliente. I nomi dei colori (nero, verde oliva, bianco, bronzo, marrone) sono letti dalle foto: i codici RAL non sono stati forniti. Foto raddrizzate (verticali; nelle frontali anche le orizzontali), luci e colori invariati.",
       "titolo": {
         "it": "Casa NT",
@@ -66,7 +67,6 @@
       "foto_prima": null,
       "copertina": {
         "foto": "casa-alluminio-colori/01",
-        "intera": true,
         "didascalia": {
           "it": "La cucina, con la portafinestra a due ante in alluminio marrone",
           "en": "The kitchen, with its two-leaf French window in brown aluminium"

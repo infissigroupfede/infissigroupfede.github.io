@@ -1809,11 +1809,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2060,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Soggiorno con scorrevole in alluminio bicolore</p></div>
     </div>
     <div class="container page-head__media page-head__media--16x9">
-      <img class="media" src="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1536.webp" srcset="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-768.webp 768w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1024.webp 1024w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1536.webp 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Il soggiorno con il nuovo scorrevole a due ante, aperto sul terrazzo e sulle colline" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1536.webp" data-lightbox data-caption="Il soggiorno con il nuovo scorrevole a due ante, aperto sul terrazzo e sulle colline"><img class="media" src="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1536.webp" srcset="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-768.webp 768w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1024.webp 1024w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01-1536.webp 1536w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Il soggiorno con il nuovo scorrevole a due ante, aperto sul terrazzo e sulle colline" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2079,7 +2082,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>La soluzione</h3><p>Li abbiamo sostituiti con infissi tutti in alluminio a taglio termico, bicolori: all’interno riprendono il grigio ardesia del piano e del rivestimento della cucina, all’esterno il colore della facciata del condominio.</p><p>La portafinestra a tre ante battenti è diventata uno scorrevole a due ante. Il passaggio verso il terrazzo è più comodo e le ante non ingombrano più verso la casa, dove c’è il tavolo in cristallo della penisola.</p><p>Poi il vetro. Abbiamo mantenuto un doppio vetro con l’isolamento richiesto dalla normativa e consigliato un vetro a controllo solare: il soggiorno è esposto a sud e così resta riparato dal caldo più forte, senza perdere luminosità.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>Guarda la galleria</button></p>
       </div>
-      <figure class="story-intro__media"><img class="media" src="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-768.webp" srcset="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-768.webp 768w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-1024.webp 1024w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-1500.webp 1500w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="1024" alt="Lo scorrevole in alluminio grigio ardesia, coordinato con il piano e il rivestimento della cucina" loading="lazy" decoding="async"><figcaption>Lo scorrevole in alluminio grigio ardesia, coordinato con il piano e il rivestimento della cucina</figcaption></figure>
+      <figure class="story-intro__media"><a href="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-1500.webp" data-lightbox data-caption="Lo scorrevole in alluminio grigio ardesia, coordinato con il piano e il rivestimento della cucina"><img class="media" src="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-768.webp" srcset="/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-768.webp 768w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-1024.webp 1024w, /assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02-1500.webp 1500w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="1024" alt="Lo scorrevole in alluminio grigio ardesia, coordinato con il piano e il rivestimento della cucina" loading="lazy" decoding="async"></a><figcaption>Lo scorrevole in alluminio grigio ardesia, coordinato con il piano e il rivestimento della cucina</figcaption></figure>
     </div>
   </section>
 

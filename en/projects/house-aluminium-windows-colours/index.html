@@ -1812,11 +1812,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2060,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Finstral aluminium windows, with a different RAL colour in each room</p></div>
     </div>
     <div class="container page-head__media page-head__media--intera">
-      <img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/01-1536.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/01-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/01-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/01-1536.webp 1536w, /assets/img/realizzazioni/casa-alluminio-colori/01-1973.webp 1973w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="The kitchen, with its two-leaf French window in brown aluminium" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/casa-alluminio-colori/01-1973.webp" data-lightbox data-caption="The kitchen, with its two-leaf French window in brown aluminium"><img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/01-1536.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/01-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/01-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/01-1536.webp 1536w, /assets/img/realizzazioni/casa-alluminio-colori/01-1973.webp 1973w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="The kitchen, with its two-leaf French window in brown aluminium" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2079,14 +2082,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>The solution</h3><p>Finstral aluminium comes in a wide range of RAL colours, and the colour can change from one room to the next in the same house.</p><p>So the frame becomes part of each room’s design: olive green and black in the bedrooms, white in the bathroom, brown in the kitchen.</p><p>In the kitchen the brown French window picks up the warm tones of the worktop and walls. In the bathroom the white one goes with the light tiles.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>View the gallery</button></p>
       </div>
-      <figure class="story-intro__media story-intro__media--wide"><img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/02-768.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/02-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/02-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/02-1536.webp 1536w, /assets/img/realizzazioni/casa-alluminio-colori/02-1948.webp 1948w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="A bedroom, with its olive green aluminium window" loading="lazy" decoding="async"><figcaption>A bedroom, with its olive green aluminium window</figcaption></figure>
+      <figure class="story-intro__media story-intro__media--wide"><a href="/assets/img/realizzazioni/casa-alluminio-colori/02-1948.webp" data-lightbox data-caption="A bedroom, with its olive green aluminium window"><img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/02-768.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/02-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/02-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/02-1536.webp 1536w, /assets/img/realizzazioni/casa-alluminio-colori/02-1948.webp 1948w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="A bedroom, with its olive green aluminium window" loading="lazy" decoding="async"></a><figcaption>A bedroom, with its olive green aluminium window</figcaption></figure>
     </div>
   </section>
 
   <section class="section section--flush" id="foto" aria-labelledby="foto-title">
     <div class="container">
       <h2 class="sr-only" id="foto-title">Photos</h2>
-      <div class="sequence">
+      <div class="sequence sequence--intere">
         <div class="seq seq--full"><figure class=""><a href="/assets/img/realizzazioni/casa-alluminio-colori/05-1954.webp" data-lightbox data-caption="Another room, with its bronze aluminium window"><img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/05-768.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/05-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/05-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/05-1536.webp 1536w, /assets/img/realizzazioni/casa-alluminio-colori/05-1954.webp 1954w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Another room, with its bronze aluminium window" loading="lazy" decoding="async"></a><figcaption>Another room, with its bronze aluminium window</figcaption></figure></div>
         <div class="seq seq--pair seq--tall"><figure class=""><a href="/assets/img/realizzazioni/casa-alluminio-colori/03-1477.webp" data-lightbox data-caption="The main bedroom, with its black aluminium window"><img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/03-768.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/03-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/03-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/03-1477.webp 1477w" sizes="(min-width: 1440px) 44vw, (min-width: 768px) 46vw, 92vw" width="768" height="1024" alt="The main bedroom, with its black aluminium window" loading="lazy" decoding="async"></a><figcaption>The main bedroom, with its black aluminium window</figcaption></figure><figure class=""><a href="/assets/img/realizzazioni/casa-alluminio-colori/04-1475.webp" data-lightbox data-caption="The bathroom, with its white aluminium French window"><img class="media" src="/assets/img/realizzazioni/casa-alluminio-colori/04-768.webp" srcset="/assets/img/realizzazioni/casa-alluminio-colori/04-768.webp 768w, /assets/img/realizzazioni/casa-alluminio-colori/04-1024.webp 1024w, /assets/img/realizzazioni/casa-alluminio-colori/04-1475.webp 1475w" sizes="(min-width: 1440px) 44vw, (min-width: 768px) 46vw, 92vw" width="768" height="1024" alt="The bathroom, with its white aluminium French window" loading="lazy" decoding="async"></a><figcaption>The bathroom, with its white aluminium French window</figcaption></figure></div>
       </div>

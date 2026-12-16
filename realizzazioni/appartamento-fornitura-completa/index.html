@@ -1809,11 +1809,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+.page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
+.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -2060,7 +2063,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
       <div class="page-head__lead"><p class="lead">Appartamento ristrutturato con fornitura completa</p></div>
     </div>
     <div class="container page-head__media page-head__media--16x9">
-      <img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/01-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1932.webp 1932w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Le portefinestre sul terrazzo: alluminio nero all’esterno, in linea con la facciata del condominio" loading="eager" fetchpriority="high" decoding="async">
+      <a href="/assets/img/realizzazioni/appartamento-fornitura-completa/01-1932.webp" data-lightbox data-caption="Le portefinestre sul terrazzo: alluminio nero all’esterno, in linea con la facciata del condominio"><img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/01-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/01-1932.webp 1932w" sizes="(min-width: 1440px) 91vw, 92vw" width="768" height="576" alt="Le portefinestre sul terrazzo: alluminio nero all’esterno, in linea con la facciata del condominio" loading="eager" fetchpriority="high" decoding="async"></a>
     </div>
   </section>
 
@@ -2079,7 +2082,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <h3>La soluzione</h3><p>Abbiamo seguito l’intera fornitura, dagli infissi alla cabina armadio, come unico interlocutore per il cliente e per l’impresa. Scelte, misure e dettagli sono stati definiti prima del cantiere: tempi chiari e lavorazioni coordinate, senza attese tra una fase e l’altra.</p><p>Ogni scelta estetica parte dall’ambiente. La porta della cucina ha vetro fumé e profilo nero, come la cucina nera e il pavimento effetto cemento, nei toni più freddi della zona giorno. La porta della cabina armadio ha invece il profilo marrone, in accordo con la cabina e con i toni caldi del parquet delle camere.</p><p>Tutti gli infissi sono in alluminio nero all’esterno, in linea con il condominio, e bianchi all’interno, per riflettere e massimizzare la luce naturale.</p><p>La posa è stata progettata in anticipo: così abbiamo predisposto l’incasso per zanzariere a scomparsa. Se un giorno i clienti vorranno installarle, non toglieranno luce alle aperture.</p><p>La porta blindata è motorizzata: si gestisce anche da remoto e si mette in sicurezza ogni volta che ci si chiude la porta alle spalle. Con l’appartamento al primo piano, risparmia molte salite e discese per le scale.</p>
         <p><button class="btn btn--secondary" type="button" data-lightbox-open>Guarda la galleria</button></p>
       </div>
-      <figure class="story-intro__media story-intro__media--wide"><img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1953.webp 1953w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero" loading="lazy" decoding="async"><figcaption>La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero</figcaption></figure>
+      <figure class="story-intro__media story-intro__media--wide"><a href="/assets/img/realizzazioni/appartamento-fornitura-completa/02-1953.webp" data-lightbox data-caption="La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero"><img class="media" src="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp" srcset="/assets/img/realizzazioni/appartamento-fornitura-completa/02-768.webp 768w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1024.webp 1024w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1536.webp 1536w, /assets/img/realizzazioni/appartamento-fornitura-completa/02-1953.webp 1953w" sizes="(min-width: 1440px) 52vw, (min-width: 1024px) 55vw, 92vw" width="768" height="576" alt="La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero" loading="lazy" decoding="async"></a><figcaption>La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero</figcaption></figure>
     </div>
   </section>
 

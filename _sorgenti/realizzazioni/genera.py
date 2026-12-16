@@ -278,9 +278,13 @@ def lightbox(lang):
             f'<p class="lightbox__caption"></p><button class="lightbox__btn" type="button" data-lb-next aria-label="{t["lb_next"]}">{icon("chevron-right")}</button></div>\n'
             '  </dialog>\n')
 
+def zoom(g, lang, sizes, **kw):
+    """La foto dentro il link che la apre nel carosello a schermo intero (tutte le foto della pagina, copertina compresa)."""
+    return f'<a href="{largest(g["foto"])}" data-lightbox data-caption="{esc(tr(g["didascalia"], lang))}">{img(g["foto"], tr(g["didascalia"], lang), sizes, **kw)}</a>'
+
 def photo(g, lang, sizes, cls=""):
     cap = esc(tr(g["didascalia"], lang))
-    return (f'<figure class="{cls}"><a href="{largest(g["foto"])}" data-lightbox data-caption="{cap}">{img(g["foto"], tr(g["didascalia"], lang), sizes)}</a>'
+    return (f'<figure class="{cls}">{zoom(g, lang, sizes)}'
             f"<figcaption>{cap}</figcaption></figure>")
 
 # Nessuna foto ripetuta nella stessa pagina: la card della linea non usa la copertina di un progetto.
@@ -353,7 +357,7 @@ def project_page(p, lang):
             f'      <h1 id="page-title">{esc(title)}</h1>\n'
             + (f'      <div class="page-head__lead"><p class="lead">{esc(sub(p, lang))}</p></div>\n' if sub(p, lang) else "")
             + '    </div>\n'
-            f'    <div class="container page-head__media page-head__media--{"intera" if c.get("intera") else "16x9"}">\n      {img(c["foto"], tr(c["didascalia"], lang), HERO, eager=True)}\n    </div>\n  </section>\n')
+            f'    <div class="container page-head__media page-head__media--{"intera" if p.get("foto_intere") else "16x9"}">\n      {zoom(c, lang, HERO, eager=True)}\n    </div>\n  </section>\n')
 
     # La sequenza di foto salta quelle già in pagina (copertina, foto della storia, prima e dopo): nessuna foto ripetuta
     pd = p.get("prima_dopo")
@@ -385,11 +389,11 @@ def project_page(p, lang):
              f'        <h3>{t["h_req"]}</h3>{text(p["richiesta"], t["t_req"])}{prima_html}\n        <h3>{t["h_sol"]}</h3>{sol}\n'
              + (f'        <p><button class="btn btn--secondary" type="button" data-lightbox-open>{t["see_gallery"]}</button></p>\n' if gallery else "")
              + '      </div>\n'
-             f'      <figure class="story-intro__media{" story-intro__media--wide" if is_wide(lead_photo["foto"]) else ""}">{img(lead_photo["foto"], tr(lead_photo["didascalia"], lang), STORY)}<figcaption>{esc(tr(lead_photo["didascalia"], lang))}</figcaption></figure>\n'
+             f'      <figure class="story-intro__media{" story-intro__media--wide" if is_wide(lead_photo["foto"]) else ""}">{zoom(lead_photo, lang, STORY)}<figcaption>{esc(tr(lead_photo["didascalia"], lang))}</figcaption></figure>\n'
              '    </div>\n  </section>\n')
 
     seq = (f'  <section class="section section--flush" id="foto" aria-labelledby="foto-title">\n    <div class="container">\n'
-           f'      <h2 class="sr-only" id="foto-title">{t["n_foto"]}</h2>\n      <div class="sequence">\n{sequence(gallery, lang)}      </div>\n    </div>\n  </section>\n') if gallery else ""
+           f'      <h2 class="sr-only" id="foto-title">{t["n_foto"]}</h2>\n      <div class="sequence{" sequence--intere" if p.get("foto_intere") else ""}">\n{sequence(gallery, lang)}      </div>\n    </div>\n  </section>\n') if gallery else ""
 
     cmp_html = ""
     if pd:
