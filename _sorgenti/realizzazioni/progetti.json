@@ -374,411 +374,6 @@
     },
     {
       "slug": {
-        "it": "appartamento-fornitura-completa",
-        "en": "apartment-complete-fit-out"
-      },
-      "evidenza": true,
-      "verifica": "Progetto vero, testi e dati dal cliente (2026-11-24). Marchi di infissi, blindato, porte e cabina armadio non indicati: aggiungerli se si vuole. Nelle foto 02 e 04 c'è un festone di Halloween; targa dell'auto sfocata nella foto 11.",
-      "titolo": {
-        "it": "Casa RB",
-        "en": "Casa RB"
-      },
-      "sottotitolo": {
-        "it": "Appartamento ristrutturato con fornitura completa",
-        "en": "Renovated apartment with a complete fit-out"
-      },
-      "luogo": {
-        "it": "Bologna",
-        "en": "Bologna"
-      },
-      "anno": 2026,
-      "tipo": [
-        "casa",
-        "ristrutturazione"
-      ],
-      "prodotto": [
-        "finestre",
-        "porte",
-        "arredo"
-      ],
-      "intervento": {
-        "it": "Ristrutturazione con infissi, porta blindata motorizzata, porte interne e cabina armadio",
-        "en": "Renovation with windows, a motorised security door, interior doors and a walk-in wardrobe"
-      },
-      "prodotti_usati": [
-        {
-          "nome": {
-            "it": "Infissi in alluminio",
-            "en": "Aluminium windows"
-          },
-          "pagina": {
-            "it": "/finestre/alluminio/",
-            "en": "/en/windows/aluminium/"
-          }
-        },
-        {
-          "nome": {
-            "it": "Porta blindata motorizzata",
-            "en": "Motorised security door"
-          },
-          "pagina": {
-            "it": "/porte/blindati/",
-            "en": "/en/doors/security-doors/"
-          }
-        },
-        {
-          "nome": {
-            "it": "Porte interne",
-            "en": "Interior doors"
-          },
-          "pagina": {
-            "it": "/porte/",
-            "en": "/en/doors/"
-          }
-        },
-        {
-          "nome": {
-            "it": "Cabina armadio",
-            "en": "Walk-in wardrobe"
-          },
-          "pagina": {
-            "it": "/arredo-design/cabine-armadio/",
-            "en": "/en/interior-design/walk-in-wardrobes/"
-          }
-        }
-      ],
-      "partner": false,
-      "richiesta": {
-        "it": "Una ristrutturazione importante a Bologna: un appartamento al primo piano, con il tetto in legno a vista e un ampio terrazzo, da rinnovare negli infissi, nell'ingresso, nelle porte interne e nella cabina armadio.\n\nQuattro forniture che di solito passano per altrettanti fornitori. Qui la richiesta era averne uno solo, con le scelte già definite prima di aprire il cantiere.",
-        "en": "A major renovation in Bologna: a first-floor apartment, with an exposed timber roof and a large terrace, needing new windows, a new front door, interior doors and a walk-in wardrobe.\n\nFour supplies that usually involve as many suppliers. Here the brief was to have just one, with every choice settled before work on site began."
-      },
-      "foto_prima": null,
-      "copertina": {
-        "foto": "appartamento-fornitura-completa/01",
-        "didascalia": {
-          "it": "Le portefinestre sul terrazzo: alluminio nero all'esterno, in linea con la facciata del condominio",
-          "en": "The French windows onto the terrace: black aluminium outside, in keeping with the building's façade"
-        }
-      },
-      "soluzione": [
-        {
-          "testo": {
-            "it": "Abbiamo seguito l'intera fornitura, dagli infissi alla cabina armadio, come unico interlocutore per il cliente e per l'impresa. Scelte, misure e dettagli sono stati definiti prima del cantiere: tempi chiari e lavorazioni coordinate, senza attese tra una fase e l'altra.\n\nOgni scelta estetica parte dall'ambiente. La porta della cucina ha vetro fumé e profilo nero, come la cucina nera e il pavimento effetto cemento, nei toni più freddi della zona giorno. La porta della cabina armadio ha invece il profilo marrone, in accordo con la cabina e con i toni caldi del parquet delle camere.",
-            "en": "We handled the entire supply, from the windows to the walk-in wardrobe, as the single point of contact for both the client and the builder. Choices, measurements and details were settled before work on site began: clear timings and coordinated work, with no waiting between one stage and the next.\n\nEvery design choice starts from the room. The kitchen door has smoked glass and a black frame, like the black kitchen and the concrete-effect floor, in the cooler tones of the living area. The walk-in wardrobe door, by contrast, has a brown frame, in tune with the wardrobe and the warm tones of the bedroom parquet."
-          },
-          "foto": "appartamento-fornitura-completa/02",
-          "didascalia": {
-            "it": "La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero",
-            "en": "The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame"
-          }
-        },
-        {
-          "testo": {
-            "it": "Tutti gli infissi sono in alluminio nero all'esterno, in linea con il condominio, e bianchi all'interno, per riflettere e massimizzare la luce naturale.\n\nLa posa è stata progettata in anticipo: così abbiamo predisposto l'incasso per zanzariere a scomparsa. Se un giorno i clienti vorranno installarle, non toglieranno luce alle aperture.",
-            "en": "All the windows are black aluminium on the outside, in keeping with the building, and white on the inside, to reflect and make the most of natural light.\n\nThe installation was planned in advance, which allowed us to prepare recesses for concealed insect screens. If the owners ever want to fit them, they will not take any light away from the openings."
-          },
-          "foto": "appartamento-fornitura-completa/04",
-          "didascalia": {
-            "it": "La portafinestra della cucina vista dall'interno: bianca, per portare in casa più luce",
-            "en": "The kitchen French window from inside: white, to bring more light into the home"
-          }
-        },
-        {
-          "testo": {
-            "it": "La porta blindata è motorizzata: si gestisce anche da remoto e si mette in sicurezza ogni volta che ci si chiude la porta alle spalle. Con l'appartamento al primo piano, risparmia molte salite e discese per le scale.",
-            "en": "The security door is motorised: it can be operated remotely and locks itself securely every time it closes behind you. With the apartment on the first floor, it saves a great many trips up and down the stairs."
-          },
-          "foto": "appartamento-fornitura-completa/06",
-          "didascalia": {
-            "it": "La porta blindata motorizzata vista dall'esterno, nera con maniglione verticale in acciaio",
-            "en": "The motorised security door from outside, black with a vertical steel pull handle"
-          }
-        }
-      ],
-      "prima_dopo": null,
-      "galleria": [
-        {
-          "foto": "appartamento-fornitura-completa/01",
-          "didascalia": {
-            "it": "Le portefinestre sul terrazzo: alluminio nero all'esterno, in linea con la facciata del condominio",
-            "en": "The French windows onto the terrace: black aluminium outside, in keeping with the building's façade"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/02",
-          "didascalia": {
-            "it": "La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero",
-            "en": "The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/03",
-          "didascalia": {
-            "it": "Lo scorrevole in alluminio nero tra intonaco e mattone a vista",
-            "en": "The black aluminium sliding door between render and exposed brick"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/04",
-          "didascalia": {
-            "it": "La portafinestra della cucina vista dall'interno: bianca, per portare in casa più luce",
-            "en": "The kitchen French window from inside: white, to bring more light into the home"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/06",
-          "didascalia": {
-            "it": "La porta blindata motorizzata vista dall'esterno, nera con maniglione verticale in acciaio",
-            "en": "The motorised security door from outside, black with a vertical steel pull handle"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/07",
-          "didascalia": {
-            "it": "L'ingresso, con la porta interna grigia a incisioni ondulate accanto al videocitofono",
-            "en": "The entrance hall, with the grey interior door with wavy grooves next to the video intercom"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/08",
-          "didascalia": {
-            "it": "La porta della cabina armadio in vetro, con profilo marrone come la cabina e il parquet della camera",
-            "en": "The glass walk-in wardrobe door, with a brown frame to match the wardrobe and the bedroom parquet"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/09",
-          "didascalia": {
-            "it": "Il corridoio con le porte interne in finitura legno chiaro, una a battente e una scorrevole a scomparsa",
-            "en": "The corridor with light wood-finish interior doors, one hinged and one pocket sliding door"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/10",
-          "didascalia": {
-            "it": "Il bagno dietro la porta scorrevole a scomparsa, con la finestra bianca e il vetro satinato",
-            "en": "The bathroom behind the pocket sliding door, with the white window and frosted glass"
-          }
-        },
-        {
-          "foto": "appartamento-fornitura-completa/11",
-          "didascalia": {
-            "it": "Una finestra bianca all'interno, con il cassonetto coordinato sotto le travi a vista",
-            "en": "A window that is white on the inside, with a matching roller shutter box below the exposed beams"
-          }
-        }
-      ],
-      "risultato": [
-        {
-          "titolo": {
-            "it": "Un solo interlocutore",
-            "en": "A single point of contact"
-          },
-          "testo": {
-            "it": "Infissi, blindato, porte interne e cabina armadio da un'unica regia, con tempi chiari e coordinati.",
-            "en": "Windows, security door, interior doors and walk-in wardrobe under one direction, with clear, coordinated timings."
-          }
-        },
-        {
-          "titolo": {
-            "it": "Ogni stanza il suo tono",
-            "en": "Each room its own tone"
-          },
-          "testo": {
-            "it": "Profili e vetri scelti sui materiali: nero e fumé in cucina, marrone verso il parquet delle camere.",
-            "en": "Frames and glass chosen to suit the materials: black and smoked in the kitchen, brown towards the bedroom parquet."
-          }
-        },
-        {
-          "titolo": {
-            "it": "Pronto per domani",
-            "en": "Ready for the future"
-          },
-          "testo": {
-            "it": "L'incasso già predisposto accoglierà zanzariere a scomparsa senza togliere luce.",
-            "en": "The recesses already in place will take concealed insect screens without losing any light."
-          }
-        }
-      ],
-      "testimonianza": false,
-      "linea": "inliving"
-    },
-    {
-      "slug": {
-        "it": "appartamento-anni-70-porte-tutta-altezza",
-        "en": "1970s-apartment-full-height-doors"
-      },
-      "evidenza": true,
-      "verifica": "Progetto vero, testi e dati dal cliente; progetto della casa dell'arch. Domenico Celadin.",
-      "titolo": {
-        "it": "Casa CP",
-        "en": "Casa CP"
-      },
-      "sottotitolo": {
-        "it": "Appartamento anni '70 con porte a tutta altezza",
-        "en": "1970s apartment with full-height doors"
-      },
-      "luogo": {
-        "it": "Bologna",
-        "en": "Bologna"
-      },
-      "anno": 2026,
-      "tipo": [
-        "casa",
-        "ristrutturazione"
-      ],
-      "prodotto": [
-        "porte"
-      ],
-      "intervento": {
-        "it": "Ristrutturazione con nuova pianta e porte interne Bertolotto a tutta altezza",
-        "en": "Renovation with a new layout and full-height Bertolotto interior doors"
-      },
-      "prodotti_usati": [
-        {
-          "nome": {
-            "it": "Bertolotto",
-            "en": "Bertolotto"
-          },
-          "pagina": {
-            "it": "/porte/bertolotto/",
-            "en": "/en/doors/bertolotto/"
-          }
-        }
-      ],
-      "partner": {
-        "it": "Arch. Domenico Celadin, progetto della casa",
-        "en": "Architect Domenico Celadin, home design"
-      },
-      "richiesta": {
-        "it": "Un appartamento degli anni '70 a Bologna, ripensato dall'arch. Domenico Celadin attorno alla luce e alla pulizia delle linee.\n\nLa casa di partenza era il classico appartamento bolognese di quegli anni: un ampio ingresso, un salone, un corridoio di 12 m², cucina, bagno, ripostiglio e due camere. Molto spazio restava inutilizzato e le finestre davano su un solo lato, verso il parco.",
-        "en": "A 1970s apartment in Bologna, redesigned by architect Domenico Celadin around light and clean lines.\n\nThe starting point was the classic Bologna apartment of those years: a large entrance hall, a living room, a 12 m² corridor, kitchen, bathroom, storeroom and two bedrooms. A lot of space went unused, and the windows faced one side only, towards the park."
-      },
-      "foto_prima": null,
-      "copertina": {
-        "foto": "appartamento-porte-tutta-altezza/01",
-        "didascalia": {
-          "it": "La zona pranzo con lo scorrevole in vetro satinato aperto sulla cucina, il gradino e la porta a tutta altezza",
-          "en": "The dining area with the frosted glass sliding door open onto the kitchen, the step and the full-height door"
-        }
-      },
-      "soluzione": [
-        {
-          "testo": {
-            "it": "I clienti avevano in mente una loro soluzione. Accanto a quella, l'architetto ha proposto una pianta completamente diversa, che hanno accettato dopo una settimana di riflessione.\n\nIl corridoio scende da 12 a 4 m² e si sposta più in basso, i bagni prendono il suo posto e il vecchio bagno diventa una cucina più ampia. La vecchia cucina, unita al soggiorno, crea una zona pranzo che prima non esisteva: oggi dall'ingresso si entra al centro di un unico spazio aperto verso le finestre, con il pranzo a sinistra e il divano a destra.",
-            "en": "The owners had their own solution in mind. Alongside it, the architect proposed a completely different layout, which they accepted after a week of thinking it over.\n\nThe corridor shrinks from 12 to 4 m² and moves further down, the bathrooms take its place and the old bathroom becomes a larger kitchen. The old kitchen, joined to the living room, creates a dining area that did not exist before: today the entrance leads into the middle of a single open space facing the windows, with dining on the left and the sofa on the right."
-          },
-          "foto": "appartamento-porte-tutta-altezza/02",
-          "didascalia": {
-            "it": "La nuova zona pranzo, ricavata dalla vecchia cucina, con la finestra sul parco",
-            "en": "The new dining area, created from the old kitchen, with the window onto the park"
-          }
-        },
-        {
-          "testo": {
-            "it": "Spostare i bagni ha richiesto un gradino, e il progetto lo ha trasformato in un elemento di qualità: insieme a un controsoffitto più basso, segna il passaggio tra la zona giorno e la zona notte. Lo stesso controsoffitto, necessario per gli impianti di condizionamento, prosegue nella zona pranzo e nell'ingresso, così le altezze risultano allineate.\n\nLe porte a tutta altezza, alte 240 cm, eliminano le linee orizzontali e lasciano solo tagli verticali, rendendo lo spazio più armonico. La porta scorrevole in vetro satinato della cucina lascia passare la luce del grande cavedio interno e dà profondità alla vista dal soggiorno.",
-            "en": "Moving the bathrooms meant adding a step, and the design turned it into a feature: together with a lower ceiling, it marks the passage from the living area to the sleeping area. The same lowered ceiling, needed for the air conditioning, continues over the dining area and the entrance, so the heights line up.\n\nThe full-height doors, 240 cm tall, remove horizontal lines and leave only vertical cuts, making the space more harmonious. The kitchen's frosted glass sliding door lets through light from the large internal light well and adds depth to the view from the living room."
-          },
-          "foto": "appartamento-porte-tutta-altezza/03",
-          "didascalia": {
-            "it": "Lo scorrevole chiuso lascia passare la luce del cavedio; accanto, la porta alta 240 cm sotto il controsoffitto",
-            "en": "Even when closed, the sliding door lets in light from the light well; beside it, the 240 cm door below the lowered ceiling"
-          }
-        },
-        {
-          "testo": {
-            "it": "Porte, pareti e arredi fissi condividono lo stesso bianco caldo, con telai e maniglie coordinati, l'acciaio ammorbidito dal colore e il pavimento in rovere: il risultato è un ambiente continuo, avvolgente e luminoso.\n\nResta volutamente aperto l'ingresso, dove l'architetto ha previsto un guardaroba e un piccolo studio: una scelta che i proprietari faranno vivendo la casa.",
-            "en": "Doors, walls and fitted furniture share the same warm white, with matching frames and handles, steel softened by the colour and oak flooring: the result is a continuous, enveloping and bright space.\n\nThe entrance has been deliberately left open: the architect planned a wardrobe and a small study there, a choice the owners will make as they live in the house."
-          },
-          "foto": "appartamento-porte-tutta-altezza/04",
-          "didascalia": {
-            "it": "Il corridoio ridotto a 4 m², con le porte a tutta altezza nello stesso bianco caldo delle pareti",
-            "en": "The corridor, cut down to 4 m², with full-height doors in the same warm white as the walls"
-          }
-        }
-      ],
-      "prima_dopo": null,
-      "galleria": [
-        {
-          "foto": "appartamento-porte-tutta-altezza/01",
-          "didascalia": {
-            "it": "La zona pranzo con lo scorrevole in vetro satinato aperto sulla cucina, il gradino e la porta a tutta altezza",
-            "en": "The dining area with the frosted glass sliding door open onto the kitchen, the step and the full-height door"
-          }
-        },
-        {
-          "foto": "appartamento-porte-tutta-altezza/02",
-          "didascalia": {
-            "it": "La nuova zona pranzo, ricavata dalla vecchia cucina, con la finestra sul parco",
-            "en": "The new dining area, created from the old kitchen, with the window onto the park"
-          }
-        },
-        {
-          "foto": "appartamento-porte-tutta-altezza/03",
-          "didascalia": {
-            "it": "Lo scorrevole chiuso lascia passare la luce del cavedio; accanto, la porta alta 240 cm sotto il controsoffitto",
-            "en": "Even when closed, the sliding door lets in light from the light well; beside it, the 240 cm door below the lowered ceiling"
-          }
-        },
-        {
-          "foto": "appartamento-porte-tutta-altezza/04",
-          "didascalia": {
-            "it": "Il corridoio ridotto a 4 m², con le porte a tutta altezza nello stesso bianco caldo delle pareti",
-            "en": "The corridor, cut down to 4 m², with full-height doors in the same warm white as the walls"
-          }
-        },
-        {
-          "foto": "appartamento-porte-tutta-altezza/05",
-          "didascalia": {
-            "it": "La cerniera a scomparsa, invisibile a porta chiusa",
-            "en": "The concealed hinge, invisible when the door is closed"
-          }
-        },
-        {
-          "foto": "appartamento-porte-tutta-altezza/06",
-          "didascalia": {
-            "it": "Il profilo nero dello scorrevole, a filo con il soffitto",
-            "en": "The black frame of the sliding door, flush with the ceiling"
-          }
-        }
-      ],
-      "risultato": [
-        {
-          "titolo": {
-            "it": "Un unico spazio aperto",
-            "en": "One open space"
-          },
-          "testo": {
-            "it": "Dall'ingresso si entra al centro della casa, con il pranzo a sinistra e il divano a destra.",
-            "en": "The entrance leads into the middle of the home, with dining on the left and the sofa on the right."
-          }
-        },
-        {
-          "titolo": {
-            "it": "Solo linee verticali",
-            "en": "Only vertical lines"
-          },
-          "testo": {
-            "it": "Le porte alte 240 cm arrivano al controsoffitto e cancellano le linee orizzontali.",
-            "en": "The 240 cm doors reach the lowered ceiling and remove the horizontal lines."
-          }
-        },
-        {
-          "titolo": {
-            "it": "Luce anche dal cavedio",
-            "en": "Light from the light well too"
-          },
-          "testo": {
-            "it": "Lo scorrevole in vetro satinato porta in casa la luce del cavedio interno.",
-            "en": "The frosted glass sliding door brings in light from the internal light well."
-          }
-        }
-      ],
-      "testimonianza": false,
-      "linea": "inliving"
-    },
-    {
-      "slug": {
         "it": "casa-monoblocchi-scorrevoli-alzanti",
         "en": "house-lift-and-slide-doors-concealed-shutter-boxes"
       },
@@ -1007,6 +602,411 @@
           "testo": {
             "it": "Avvolgibili verde Bologna e porte interne con le bugne classiche bolognesi.",
             "en": "Bologna green roller shutters and interior doors with classic Bolognese raised panels."
+          }
+        }
+      ],
+      "testimonianza": false,
+      "linea": "inliving"
+    },
+    {
+      "slug": {
+        "it": "appartamento-anni-70-porte-tutta-altezza",
+        "en": "1970s-apartment-full-height-doors"
+      },
+      "evidenza": true,
+      "verifica": "Progetto vero, testi e dati dal cliente; progetto della casa dell'arch. Domenico Celadin.",
+      "titolo": {
+        "it": "Casa CP",
+        "en": "Casa CP"
+      },
+      "sottotitolo": {
+        "it": "Appartamento anni '70 con porte a tutta altezza",
+        "en": "1970s apartment with full-height doors"
+      },
+      "luogo": {
+        "it": "Bologna",
+        "en": "Bologna"
+      },
+      "anno": 2026,
+      "tipo": [
+        "casa",
+        "ristrutturazione"
+      ],
+      "prodotto": [
+        "porte"
+      ],
+      "intervento": {
+        "it": "Ristrutturazione con nuova pianta e porte interne Bertolotto a tutta altezza",
+        "en": "Renovation with a new layout and full-height Bertolotto interior doors"
+      },
+      "prodotti_usati": [
+        {
+          "nome": {
+            "it": "Bertolotto",
+            "en": "Bertolotto"
+          },
+          "pagina": {
+            "it": "/porte/bertolotto/",
+            "en": "/en/doors/bertolotto/"
+          }
+        }
+      ],
+      "partner": {
+        "it": "Arch. Domenico Celadin, progetto della casa",
+        "en": "Architect Domenico Celadin, home design"
+      },
+      "richiesta": {
+        "it": "Un appartamento degli anni '70 a Bologna, ripensato dall'arch. Domenico Celadin attorno alla luce e alla pulizia delle linee.\n\nLa casa di partenza era il classico appartamento bolognese di quegli anni: un ampio ingresso, un salone, un corridoio di 12 m², cucina, bagno, ripostiglio e due camere. Molto spazio restava inutilizzato e le finestre davano su un solo lato, verso il parco.",
+        "en": "A 1970s apartment in Bologna, redesigned by architect Domenico Celadin around light and clean lines.\n\nThe starting point was the classic Bologna apartment of those years: a large entrance hall, a living room, a 12 m² corridor, kitchen, bathroom, storeroom and two bedrooms. A lot of space went unused, and the windows faced one side only, towards the park."
+      },
+      "foto_prima": null,
+      "copertina": {
+        "foto": "appartamento-porte-tutta-altezza/01",
+        "didascalia": {
+          "it": "La zona pranzo con lo scorrevole in vetro satinato aperto sulla cucina, il gradino e la porta a tutta altezza",
+          "en": "The dining area with the frosted glass sliding door open onto the kitchen, the step and the full-height door"
+        }
+      },
+      "soluzione": [
+        {
+          "testo": {
+            "it": "I clienti avevano in mente una loro soluzione. Accanto a quella, l'architetto ha proposto una pianta completamente diversa, che hanno accettato dopo una settimana di riflessione.\n\nIl corridoio scende da 12 a 4 m² e si sposta più in basso, i bagni prendono il suo posto e il vecchio bagno diventa una cucina più ampia. La vecchia cucina, unita al soggiorno, crea una zona pranzo che prima non esisteva: oggi dall'ingresso si entra al centro di un unico spazio aperto verso le finestre, con il pranzo a sinistra e il divano a destra.",
+            "en": "The owners had their own solution in mind. Alongside it, the architect proposed a completely different layout, which they accepted after a week of thinking it over.\n\nThe corridor shrinks from 12 to 4 m² and moves further down, the bathrooms take its place and the old bathroom becomes a larger kitchen. The old kitchen, joined to the living room, creates a dining area that did not exist before: today the entrance leads into the middle of a single open space facing the windows, with dining on the left and the sofa on the right."
+          },
+          "foto": "appartamento-porte-tutta-altezza/02",
+          "didascalia": {
+            "it": "La nuova zona pranzo, ricavata dalla vecchia cucina, con la finestra sul parco",
+            "en": "The new dining area, created from the old kitchen, with the window onto the park"
+          }
+        },
+        {
+          "testo": {
+            "it": "Spostare i bagni ha richiesto un gradino, e il progetto lo ha trasformato in un elemento di qualità: insieme a un controsoffitto più basso, segna il passaggio tra la zona giorno e la zona notte. Lo stesso controsoffitto, necessario per gli impianti di condizionamento, prosegue nella zona pranzo e nell'ingresso, così le altezze risultano allineate.\n\nLe porte a tutta altezza, alte 240 cm, eliminano le linee orizzontali e lasciano solo tagli verticali, rendendo lo spazio più armonico. La porta scorrevole in vetro satinato della cucina lascia passare la luce del grande cavedio interno e dà profondità alla vista dal soggiorno.",
+            "en": "Moving the bathrooms meant adding a step, and the design turned it into a feature: together with a lower ceiling, it marks the passage from the living area to the sleeping area. The same lowered ceiling, needed for the air conditioning, continues over the dining area and the entrance, so the heights line up.\n\nThe full-height doors, 240 cm tall, remove horizontal lines and leave only vertical cuts, making the space more harmonious. The kitchen's frosted glass sliding door lets through light from the large internal light well and adds depth to the view from the living room."
+          },
+          "foto": "appartamento-porte-tutta-altezza/03",
+          "didascalia": {
+            "it": "Lo scorrevole chiuso lascia passare la luce del cavedio; accanto, la porta alta 240 cm sotto il controsoffitto",
+            "en": "Even when closed, the sliding door lets in light from the light well; beside it, the 240 cm door below the lowered ceiling"
+          }
+        },
+        {
+          "testo": {
+            "it": "Porte, pareti e arredi fissi condividono lo stesso bianco caldo, con telai e maniglie coordinati, l'acciaio ammorbidito dal colore e il pavimento in rovere: il risultato è un ambiente continuo, avvolgente e luminoso.\n\nResta volutamente aperto l'ingresso, dove l'architetto ha previsto un guardaroba e un piccolo studio: una scelta che i proprietari faranno vivendo la casa.",
+            "en": "Doors, walls and fitted furniture share the same warm white, with matching frames and handles, steel softened by the colour and oak flooring: the result is a continuous, enveloping and bright space.\n\nThe entrance has been deliberately left open: the architect planned a wardrobe and a small study there, a choice the owners will make as they live in the house."
+          },
+          "foto": "appartamento-porte-tutta-altezza/04",
+          "didascalia": {
+            "it": "Il corridoio ridotto a 4 m², con le porte a tutta altezza nello stesso bianco caldo delle pareti",
+            "en": "The corridor, cut down to 4 m², with full-height doors in the same warm white as the walls"
+          }
+        }
+      ],
+      "prima_dopo": null,
+      "galleria": [
+        {
+          "foto": "appartamento-porte-tutta-altezza/01",
+          "didascalia": {
+            "it": "La zona pranzo con lo scorrevole in vetro satinato aperto sulla cucina, il gradino e la porta a tutta altezza",
+            "en": "The dining area with the frosted glass sliding door open onto the kitchen, the step and the full-height door"
+          }
+        },
+        {
+          "foto": "appartamento-porte-tutta-altezza/02",
+          "didascalia": {
+            "it": "La nuova zona pranzo, ricavata dalla vecchia cucina, con la finestra sul parco",
+            "en": "The new dining area, created from the old kitchen, with the window onto the park"
+          }
+        },
+        {
+          "foto": "appartamento-porte-tutta-altezza/03",
+          "didascalia": {
+            "it": "Lo scorrevole chiuso lascia passare la luce del cavedio; accanto, la porta alta 240 cm sotto il controsoffitto",
+            "en": "Even when closed, the sliding door lets in light from the light well; beside it, the 240 cm door below the lowered ceiling"
+          }
+        },
+        {
+          "foto": "appartamento-porte-tutta-altezza/04",
+          "didascalia": {
+            "it": "Il corridoio ridotto a 4 m², con le porte a tutta altezza nello stesso bianco caldo delle pareti",
+            "en": "The corridor, cut down to 4 m², with full-height doors in the same warm white as the walls"
+          }
+        },
+        {
+          "foto": "appartamento-porte-tutta-altezza/05",
+          "didascalia": {
+            "it": "La cerniera a scomparsa, invisibile a porta chiusa",
+            "en": "The concealed hinge, invisible when the door is closed"
+          }
+        },
+        {
+          "foto": "appartamento-porte-tutta-altezza/06",
+          "didascalia": {
+            "it": "Il profilo nero dello scorrevole, a filo con il soffitto",
+            "en": "The black frame of the sliding door, flush with the ceiling"
+          }
+        }
+      ],
+      "risultato": [
+        {
+          "titolo": {
+            "it": "Un unico spazio aperto",
+            "en": "One open space"
+          },
+          "testo": {
+            "it": "Dall'ingresso si entra al centro della casa, con il pranzo a sinistra e il divano a destra.",
+            "en": "The entrance leads into the middle of the home, with dining on the left and the sofa on the right."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Solo linee verticali",
+            "en": "Only vertical lines"
+          },
+          "testo": {
+            "it": "Le porte alte 240 cm arrivano al controsoffitto e cancellano le linee orizzontali.",
+            "en": "The 240 cm doors reach the lowered ceiling and remove the horizontal lines."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Luce anche dal cavedio",
+            "en": "Light from the light well too"
+          },
+          "testo": {
+            "it": "Lo scorrevole in vetro satinato porta in casa la luce del cavedio interno.",
+            "en": "The frosted glass sliding door brings in light from the internal light well."
+          }
+        }
+      ],
+      "testimonianza": false,
+      "linea": "inliving"
+    },
+    {
+      "slug": {
+        "it": "appartamento-fornitura-completa",
+        "en": "apartment-complete-fit-out"
+      },
+      "evidenza": true,
+      "verifica": "Progetto vero, testi e dati dal cliente (2026-11-24). Marchi di infissi, blindato, porte e cabina armadio non indicati: aggiungerli se si vuole. Nelle foto 02 e 04 c'è un festone di Halloween; targa dell'auto sfocata nella foto 11.",
+      "titolo": {
+        "it": "Casa RB",
+        "en": "Casa RB"
+      },
+      "sottotitolo": {
+        "it": "Appartamento ristrutturato con fornitura completa",
+        "en": "Renovated apartment with a complete fit-out"
+      },
+      "luogo": {
+        "it": "Bologna",
+        "en": "Bologna"
+      },
+      "anno": 2026,
+      "tipo": [
+        "casa",
+        "ristrutturazione"
+      ],
+      "prodotto": [
+        "finestre",
+        "porte",
+        "arredo"
+      ],
+      "intervento": {
+        "it": "Ristrutturazione con infissi, porta blindata motorizzata, porte interne e cabina armadio",
+        "en": "Renovation with windows, a motorised security door, interior doors and a walk-in wardrobe"
+      },
+      "prodotti_usati": [
+        {
+          "nome": {
+            "it": "Infissi in alluminio",
+            "en": "Aluminium windows"
+          },
+          "pagina": {
+            "it": "/finestre/alluminio/",
+            "en": "/en/windows/aluminium/"
+          }
+        },
+        {
+          "nome": {
+            "it": "Porta blindata motorizzata",
+            "en": "Motorised security door"
+          },
+          "pagina": {
+            "it": "/porte/blindati/",
+            "en": "/en/doors/security-doors/"
+          }
+        },
+        {
+          "nome": {
+            "it": "Porte interne",
+            "en": "Interior doors"
+          },
+          "pagina": {
+            "it": "/porte/",
+            "en": "/en/doors/"
+          }
+        },
+        {
+          "nome": {
+            "it": "Cabina armadio",
+            "en": "Walk-in wardrobe"
+          },
+          "pagina": {
+            "it": "/arredo-design/cabine-armadio/",
+            "en": "/en/interior-design/walk-in-wardrobes/"
+          }
+        }
+      ],
+      "partner": false,
+      "richiesta": {
+        "it": "Una ristrutturazione importante a Bologna: un appartamento al primo piano, con il tetto in legno a vista e un ampio terrazzo, da rinnovare negli infissi, nell'ingresso, nelle porte interne e nella cabina armadio.\n\nQuattro forniture che di solito passano per altrettanti fornitori. Qui la richiesta era averne uno solo, con le scelte già definite prima di aprire il cantiere.",
+        "en": "A major renovation in Bologna: a first-floor apartment, with an exposed timber roof and a large terrace, needing new windows, a new front door, interior doors and a walk-in wardrobe.\n\nFour supplies that usually involve as many suppliers. Here the brief was to have just one, with every choice settled before work on site began."
+      },
+      "foto_prima": null,
+      "copertina": {
+        "foto": "appartamento-fornitura-completa/01",
+        "didascalia": {
+          "it": "Le portefinestre sul terrazzo: alluminio nero all'esterno, in linea con la facciata del condominio",
+          "en": "The French windows onto the terrace: black aluminium outside, in keeping with the building's façade"
+        }
+      },
+      "soluzione": [
+        {
+          "testo": {
+            "it": "Abbiamo seguito l'intera fornitura, dagli infissi alla cabina armadio, come unico interlocutore per il cliente e per l'impresa. Scelte, misure e dettagli sono stati definiti prima del cantiere: tempi chiari e lavorazioni coordinate, senza attese tra una fase e l'altra.\n\nOgni scelta estetica parte dall'ambiente. La porta della cucina ha vetro fumé e profilo nero, come la cucina nera e il pavimento effetto cemento, nei toni più freddi della zona giorno. La porta della cabina armadio ha invece il profilo marrone, in accordo con la cabina e con i toni caldi del parquet delle camere.",
+            "en": "We handled the entire supply, from the windows to the walk-in wardrobe, as the single point of contact for both the client and the builder. Choices, measurements and details were settled before work on site began: clear timings and coordinated work, with no waiting between one stage and the next.\n\nEvery design choice starts from the room. The kitchen door has smoked glass and a black frame, like the black kitchen and the concrete-effect floor, in the cooler tones of the living area. The walk-in wardrobe door, by contrast, has a brown frame, in tune with the wardrobe and the warm tones of the bedroom parquet."
+          },
+          "foto": "appartamento-fornitura-completa/02",
+          "didascalia": {
+            "it": "La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero",
+            "en": "The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame"
+          }
+        },
+        {
+          "testo": {
+            "it": "Tutti gli infissi sono in alluminio nero all'esterno, in linea con il condominio, e bianchi all'interno, per riflettere e massimizzare la luce naturale.\n\nLa posa è stata progettata in anticipo: così abbiamo predisposto l'incasso per zanzariere a scomparsa. Se un giorno i clienti vorranno installarle, non toglieranno luce alle aperture.",
+            "en": "All the windows are black aluminium on the outside, in keeping with the building, and white on the inside, to reflect and make the most of natural light.\n\nThe installation was planned in advance, which allowed us to prepare recesses for concealed insect screens. If the owners ever want to fit them, they will not take any light away from the openings."
+          },
+          "foto": "appartamento-fornitura-completa/04",
+          "didascalia": {
+            "it": "La portafinestra della cucina vista dall'interno: bianca, per portare in casa più luce",
+            "en": "The kitchen French window from inside: white, to bring more light into the home"
+          }
+        },
+        {
+          "testo": {
+            "it": "La porta blindata è motorizzata: si gestisce anche da remoto e si mette in sicurezza ogni volta che ci si chiude la porta alle spalle. Con l'appartamento al primo piano, risparmia molte salite e discese per le scale.",
+            "en": "The security door is motorised: it can be operated remotely and locks itself securely every time it closes behind you. With the apartment on the first floor, it saves a great many trips up and down the stairs."
+          },
+          "foto": "appartamento-fornitura-completa/06",
+          "didascalia": {
+            "it": "La porta blindata motorizzata vista dall'esterno, nera con maniglione verticale in acciaio",
+            "en": "The motorised security door from outside, black with a vertical steel pull handle"
+          }
+        }
+      ],
+      "prima_dopo": null,
+      "galleria": [
+        {
+          "foto": "appartamento-fornitura-completa/01",
+          "didascalia": {
+            "it": "Le portefinestre sul terrazzo: alluminio nero all'esterno, in linea con la facciata del condominio",
+            "en": "The French windows onto the terrace: black aluminium outside, in keeping with the building's façade"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/02",
+          "didascalia": {
+            "it": "La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero",
+            "en": "The living area under the timber roof: the French window onto the terrace and, on the right, the kitchen door with a black frame"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/03",
+          "didascalia": {
+            "it": "Lo scorrevole in alluminio nero tra intonaco e mattone a vista",
+            "en": "The black aluminium sliding door between render and exposed brick"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/04",
+          "didascalia": {
+            "it": "La portafinestra della cucina vista dall'interno: bianca, per portare in casa più luce",
+            "en": "The kitchen French window from inside: white, to bring more light into the home"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/06",
+          "didascalia": {
+            "it": "La porta blindata motorizzata vista dall'esterno, nera con maniglione verticale in acciaio",
+            "en": "The motorised security door from outside, black with a vertical steel pull handle"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/07",
+          "didascalia": {
+            "it": "L'ingresso, con la porta interna grigia a incisioni ondulate accanto al videocitofono",
+            "en": "The entrance hall, with the grey interior door with wavy grooves next to the video intercom"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/08",
+          "didascalia": {
+            "it": "La porta della cabina armadio in vetro, con profilo marrone come la cabina e il parquet della camera",
+            "en": "The glass walk-in wardrobe door, with a brown frame to match the wardrobe and the bedroom parquet"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/09",
+          "didascalia": {
+            "it": "Il corridoio con le porte interne in finitura legno chiaro, una a battente e una scorrevole a scomparsa",
+            "en": "The corridor with light wood-finish interior doors, one hinged and one pocket sliding door"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/10",
+          "didascalia": {
+            "it": "Il bagno dietro la porta scorrevole a scomparsa, con la finestra bianca e il vetro satinato",
+            "en": "The bathroom behind the pocket sliding door, with the white window and frosted glass"
+          }
+        },
+        {
+          "foto": "appartamento-fornitura-completa/11",
+          "didascalia": {
+            "it": "Una finestra bianca all'interno, con il cassonetto coordinato sotto le travi a vista",
+            "en": "A window that is white on the inside, with a matching roller shutter box below the exposed beams"
+          }
+        }
+      ],
+      "risultato": [
+        {
+          "titolo": {
+            "it": "Un solo interlocutore",
+            "en": "A single point of contact"
+          },
+          "testo": {
+            "it": "Infissi, blindato, porte interne e cabina armadio da un'unica regia, con tempi chiari e coordinati.",
+            "en": "Windows, security door, interior doors and walk-in wardrobe under one direction, with clear, coordinated timings."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Ogni stanza il suo tono",
+            "en": "Each room its own tone"
+          },
+          "testo": {
+            "it": "Profili e vetri scelti sui materiali: nero e fumé in cucina, marrone verso il parquet delle camere.",
+            "en": "Frames and glass chosen to suit the materials: black and smoked in the kitchen, brown towards the bedroom parquet."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Pronto per domani",
+            "en": "Ready for the future"
+          },
+          "testo": {
+            "it": "L'incasso già predisposto accoglierà zanzariere a scomparsa senza togliere luce.",
+            "en": "The recesses already in place will take concealed insect screens without losing any light."
           }
         }
       ],
