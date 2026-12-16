@@ -1564,6 +1564,8 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .page-head__media > * { aspect-ratio: 21 / 9; }
   .page-head__media--16x9 > * { aspect-ratio: 16 / 9; }
 }
+/* Copertina intera: la foto con le sue proporzioni, senza tagli (copertina.intera in progetti.json) */
+.page-head__media--intera > * { aspect-ratio: auto; }
 .areas--wide .area__media > * { aspect-ratio: 3 / 2; }
 /* Dati di attività: numeri statici in una griglia a partizioni 3x3 */
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }

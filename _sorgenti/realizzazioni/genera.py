@@ -353,7 +353,7 @@ def project_page(p, lang):
             f'      <h1 id="page-title">{esc(title)}</h1>\n'
             + (f'      <div class="page-head__lead"><p class="lead">{esc(sub(p, lang))}</p></div>\n' if sub(p, lang) else "")
             + '    </div>\n'
-            f'    <div class="container page-head__media page-head__media--16x9">\n      {img(c["foto"], tr(c["didascalia"], lang), HERO, eager=True)}\n    </div>\n  </section>\n')
+            f'    <div class="container page-head__media page-head__media--{"intera" if c.get("intera") else "16x9"}">\n      {img(c["foto"], tr(c["didascalia"], lang), HERO, eager=True)}\n    </div>\n  </section>\n')
 
     # La sequenza di foto salta quelle già in pagina (copertina, foto della storia, prima e dopo): nessuna foto ripetuta
     pd = p.get("prima_dopo")
