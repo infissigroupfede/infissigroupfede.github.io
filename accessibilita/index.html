@@ -1386,8 +1386,7 @@ label.cookie__cat { cursor: pointer; }
    all'uscita torna indietro più in fretta. Solo transform, niente con movimento ridotto o "Ferma le animazioni". */
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   html:not(.a11y-fermo) .area:hover .area__media > *, html:not(.a11y-fermo) .work:hover .work__media > *,
-  html:not(.a11y-fermo) .news__item:hover .news__media > *, html:not(.a11y-fermo) .pcard__media:hover .media { transform: scale(1.06); transition: transform 1100ms var(--ease-out); }
-  html:not(.a11y-fermo) .seq a:hover .media, html:not(.a11y-fermo) .pgallery a:hover .media { transform: scale(1.04); transition: transform 1100ms var(--ease-out); }
+  html:not(.a11y-fermo) .news__item:hover .news__media > * { transform: scale(1.06); transition: transform 1100ms var(--ease-out); }
 }
 @supports selector(:has(a)) {
   /* Card dei progetti: foto e titolo reagiscono insieme, da qualunque dei due si passi */
@@ -1395,7 +1394,6 @@ label.cookie__cat { cursor: pointer; }
     .pcard:has(.pcard__media:hover) .pcard__title a { text-decoration-line: underline; }
   }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    html:not(.a11y-fermo) .pcard:has(.pcard__title a:hover) .media { transform: scale(1.06); transition: transform 1100ms var(--ease-out); }
   }
 }
 /* Movimento della pagina: apertura e comparsa allo scroll (script 12).
@@ -1410,8 +1408,8 @@ label.cookie__cat { cursor: pointer; }
 .rv.rv--in { opacity: 1; transform: none; transition: opacity var(--rv-o) cubic-bezier(0.33, 1, 0.68, 1) var(--rv-d, 0ms), transform var(--rv-t) var(--ease-out) var(--rv-d, 0ms); }
 .rv.attach::before { transform: scaleX(0); transform-origin: 0 50%; }
 .rv.rv--in.attach::before { transform: none; transition: transform var(--rv-t) var(--ease-out) calc(var(--rv-d, 0ms) + 140ms); }
-.rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.model__media > *, .rv:is(.seq, .pgallery > li) a > .media { transform: scale(var(--rv-zoom)); }
-.rv.rv--in :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.rv--in.model__media > *, .rv.rv--in:is(.seq, .pgallery > li) a > .media { transform: none; transition: transform var(--rv-zoom-t) var(--ease-out) var(--rv-d, 0ms); }
+.rv :is(.area__media, .work__media, .news__media) > *, .rv.model__media > * { transform: scale(var(--rv-zoom)); }
+.rv.rv--in :is(.area__media, .work__media, .news__media) > *, .rv.rv--in.model__media > * { transform: none; transition: transform var(--rv-zoom-t) var(--ease-out) var(--rv-d, 0ms); }
 html.a11y-fermo .rv, html.a11y-fermo .rv.attach::before { opacity: 1; transform: none; }
 html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, html.a11y-fermo .rv.model__media > *, html.a11y-fermo .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
 /* Partizioni (griglie e liste divise da filetti, come le aree prodotto e le fasi di lavoro): la tessera resta
@@ -1437,7 +1435,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > :nth-child(1) { animation-delay: 90ms; }
   html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > :nth-child(2) { animation-delay: 210ms; }
   html:not(.a11y-fermo) :is(.page-head__grid, .project-head__row, .article__head) > :nth-child(n+3) { animation-delay: 300ms; }
-  html:not(.a11y-fermo) :is(.page-head__media, .article__cover) > * { animation: rv-assesta 1600ms var(--ease-out) both; }
+  html:not(.a11y-fermo) :is(.page-head:not(.project-head) .page-head__media, .article__cover) > * { animation: rv-assesta 1600ms var(--ease-out) both; }
   html:not(.a11y-fermo) .hero__claim { animation: rv-su 1200ms var(--ease-out) 350ms both; }
 }
 @media print {
@@ -1724,7 +1722,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .pcard { display: grid; align-content: start; }
 .pcard[hidden] { display: none; }
 .pcard__media { display: block; overflow: hidden; margin-bottom: var(--space-16); background: var(--color-calce); }
-.pcard__media .media { aspect-ratio: 4 / 3; transition: transform var(--dur-zoom) var(--ease); }
+.pcard__media .media { aspect-ratio: 4 / 3; } /* foto dei progetti: mai ingrandite */
 .pgrid--two .pcard__media .media { aspect-ratio: 3 / 2; }
 .pcard__head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-12); padding-bottom: var(--space-12); border-bottom: 1px solid var(--color-ink); }
 .pcard__title { font: 600 1.0625rem/1.3 var(--font-display); }
@@ -1780,7 +1778,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
-.seq .media, .pgallery .media { transition: transform var(--dur-zoom) var(--ease); }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }

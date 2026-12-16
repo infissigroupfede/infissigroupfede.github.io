@@ -162,7 +162,7 @@ def sub(p, lang):
     return tr(p["sottotitolo"], lang) if p.get("sottotitolo") else ""
 
 def full_title(p, lang, sep=": "):
-    """Nome e riga descrittiva insieme, per <title> (sep ": ") e descrizione (sep ", "): «Casa Verticale: appartamento anni '70…»."""
+    """Nome e riga descrittiva insieme, per <title> (sep ": ") e descrizione (sep ", "): «Casa CP: appartamento anni '70…»."""
     name, d = tr(p["titolo"], lang), sub(p, lang)
     return f"{name}{sep}{d[0].lower()}{d[1:]}" if d else name
 

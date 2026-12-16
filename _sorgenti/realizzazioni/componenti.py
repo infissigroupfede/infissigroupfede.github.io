@@ -47,7 +47,6 @@ CSS = r"""
 .pcard__media { display: block; overflow: hidden; margin-bottom: var(--space-16); background: var(--color-calce); }
 .pcard__media .media { aspect-ratio: 4 / 3; transition: transform var(--dur-slow) var(--ease); }
 .pgrid--two .pcard__media .media { aspect-ratio: 3 / 2; }
-@media (hover: hover) { .pcard__media:hover .media, .pcard:has(.pcard__title a:hover) .media { transform: scale(1.03); } }
 .pcard__head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-12); padding-bottom: var(--space-12); border-bottom: 1px solid var(--color-ink); }
 .pcard__title { font: 600 1.0625rem/1.3 var(--font-display); }
 .pcard__title a { color: var(--color-ink); text-decoration: none; text-decoration-thickness: 1px; text-underline-offset: 4px; }
@@ -103,7 +102,6 @@ CSS = r"""
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq .media, .pgallery .media { transition: transform var(--dur-slow) var(--ease); }
-@media (hover: hover) { .seq a:hover .media, .pgallery a:hover .media { transform: scale(1.015); } }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }

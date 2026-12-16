@@ -23,7 +23,7 @@ python _sorgenti/immagini.py FOTO-ORIGINALE assets/img/<cartella>/<nome>
 
 - **Partire sempre dall'originale** (il JPG della fotocamera, un PNG o un TIFF). Non si ricomprime mai un file già preparato per il sito: si perde qualità e il file cresce senza guadagnare nulla.
 - **Luci e colori non si toccano.** Si può raddrizzare (verticali e orizzontali) e ritagliare i bordi, nient'altro.
-- **In pagina le foto non si ingrandiscono.** Un riquadro può tagliare una foto, ma non la deve ingrandire per riempire lo spazio: una foto orizzontale non va in un riquadro verticale.
+- **In pagina le foto non si ingrandiscono.** Un riquadro può tagliare una foto, ma non la deve ingrandire per riempire lo spazio: una foto orizzontale non va in un riquadro verticale. Le foto dei progetti (copertina, galleria, card) non hanno nemmeno effetti di zoom all'apertura, alla comparsa o al passaggio del mouse.
 - Il browser sceglie da solo la larghezza giusta (`srcset` e `sizes`): sugli schermi ad alta densità prende la versione più grande.
 
 ## Foto dei progetti (Realizzazioni)
@@ -33,5 +33,5 @@ In `_sorgenti/realizzazioni/progetti.json` si scrive il nome senza larghezza ed 
 
 ## Le foto già online
 
-Prima di questo standard si usava la qualità 80. Le foto di Casa S. e della Home Design Gallery di Castenaso sono già a 90.
+Prima di questo standard si usava la qualità 80. Le foto di Casa ES e della Home Design Gallery di Castenaso sono già a 90.
 Le altre restano come sono finché non si hanno gli originali: si riesportano a 90 quando si ricevono.

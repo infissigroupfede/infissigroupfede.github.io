@@ -2,7 +2,7 @@
   "_istruzioni": [
     "Dati delle realizzazioni: da qui genera.py crea /realizzazioni/ e /en/projects/ con una pagina per progetto.",
     "Testi in due lingue: {\"it\": \"...\", \"en\": \"...\"}. null = dato mancante: in pagina compare un riquadro 'Da inserire'.",
-    "titolo: nome breve del progetto, come negli studi di architettura (es. Casa Verticale), uguale nelle due lingue. sottotitolo: la riga descrittiva sotto il nome (cosa e dove), facoltativa.",
+    "titolo: nome breve del progetto, come negli studi di architettura (es. Casa CP), uguale nelle due lingue. sottotitolo: la riga descrittiva sotto il nome (cosa e dove), facoltativa.",
     "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.jpg). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp). Come prepararle (WebP qualità 90, larghezze, niente ingrandimenti): _sorgenti/IMMAGINI.md e _sorgenti/immagini.py.",
     "tipo: casa, commerciale, ristrutturazione, nuova-costruzione (anche più di uno).",
     "prodotto: finestre, porte, outdoor, oscuramento, arredo (anche più di uno).",
@@ -22,8 +22,8 @@
       "evidenza": true,
       "verifica": "Progetto vero, dati dal cliente (2026-12-15): infissi Finstral in PVC e porte Bertolotto. Porte a filo muro e cerniere a scomparsa si vedono nelle foto. Foto raddrizzate (verticali; nelle frontali anche le orizzontali), luci e colori invariati. Nella foto 02 ci sono l'albero di Natale e un pupazzo di neve.",
       "titolo": {
-        "it": "Casa S.",
-        "en": "Casa S."
+        "it": "Casa ES",
+        "en": "Casa ES"
       },
       "sottotitolo": {
         "it": "Appartamento al quarto piano con infissi in PVC e porte a filo muro",
@@ -225,8 +225,8 @@
       "evidenza": true,
       "verifica": "Progetto vero, testi e dati dal cliente (2026-11-24). Marchi di infissi, blindato, porte e cabina armadio non indicati: aggiungerli se si vuole. Nelle foto 02 e 04 c'è un festone di Halloween; targa dell'auto sfocata nella foto 11.",
       "titolo": {
-        "it": "Casa Terrazza",
-        "en": "Casa Terrazza"
+        "it": "Casa RB",
+        "en": "Casa RB"
       },
       "sottotitolo": {
         "it": "Appartamento ristrutturato con fornitura completa",
@@ -463,8 +463,8 @@
       "evidenza": true,
       "verifica": "Progetto vero, testi e dati dal cliente; progetto della casa dell'arch. Domenico Celadin.",
       "titolo": {
-        "it": "Casa Verticale",
-        "en": "Casa Verticale"
+        "it": "Casa CP",
+        "en": "Casa CP"
       },
       "sottotitolo": {
         "it": "Appartamento anni '70 con porte a tutta altezza",
@@ -631,14 +631,249 @@
     },
     {
       "slug": {
+        "it": "casa-monoblocchi-scorrevoli-alzanti",
+        "en": "house-lift-and-slide-doors-concealed-shutter-boxes"
+      },
+      "evidenza": true,
+      "verifica": "Dati dal cliente (2026-12-16). Luogo San Giovanni in Persiceto, confermato dal cliente. Infissi in PVC dedotto dai pannelli isolanti in PVC nella stessa finitura degli infissi. Le porte interne a bugne non sono nelle foto: la porta grigia a bugne è quella d'ingresso. Foto raddrizzate (verticali; nelle frontali anche le orizzontali), luci e colori invariati. Escluse 4 foto: un doppione dell'ingresso, un bagno con cavi elettrici a vista, un bagno con oggetti personali, la cameretta.",
+      "titolo": {
+        "it": "Casa MS",
+        "en": "Casa MS"
+      },
+      "sottotitolo": {
+        "it": "Casa ristrutturata con monoblocchi, scorrevoli alzanti e avvolgibili verde Bologna",
+        "en": "Renovated house with monoblock units, lift-and-slide doors and Bologna green roller shutters"
+      },
+      "luogo": {
+        "it": "San Giovanni in Persiceto, Bologna",
+        "en": "San Giovanni in Persiceto, Bologna"
+      },
+      "anno": 2026,
+      "tipo": [
+        "casa",
+        "ristrutturazione"
+      ],
+      "prodotto": [
+        "finestre",
+        "oscuramento",
+        "porte"
+      ],
+      "intervento": {
+        "it": "Ristrutturazione con infissi, monoblocchi con avvolgibili e porte interne",
+        "en": "Renovation with windows, monoblock units with roller shutters and interior doors"
+      },
+      "prodotti_usati": [
+        {
+          "nome": {
+            "it": "Infissi e scorrevoli alzanti in PVC",
+            "en": "PVC windows and lift-and-slide doors"
+          },
+          "pagina": {
+            "it": "/finestre/",
+            "en": "/en/windows/"
+          }
+        },
+        {
+          "nome": {
+            "it": "Monoblocchi con avvolgibili",
+            "en": "Monoblock units with roller shutters"
+          },
+          "pagina": {
+            "it": "/oscuramento/",
+            "en": "/en/shading/"
+          }
+        },
+        {
+          "nome": {
+            "it": "Porte interne",
+            "en": "Interior doors"
+          },
+          "pagina": {
+            "it": "/porte/",
+            "en": "/en/doors/"
+          }
+        }
+      ],
+      "partner": false,
+      "richiesta": {
+        "it": "Una ristrutturazione importante a San Giovanni in Persiceto: una casa da ripensare, in cui estetica, comfort e prestazioni dovevano trovare il giusto equilibrio.\n\nAbbiamo affiancato i proprietari e il progettista nella scelta di infissi, oscuranti e porte interne. Il lavoro è cominciato quando i proprietari vivevano ancora in un'altra città: consulenze a distanza e videochiamate su materiali, colori e soluzioni, per arrivare ai sopralluoghi con un progetto già definito.",
+        "en": "A major renovation in San Giovanni in Persiceto: a house to be rethought, where looks, comfort and performance had to find the right balance.\n\nWe worked alongside the owners and their designer to choose the windows, shutters and interior doors. The work began while the owners were still living in another city: remote consultations and video calls on materials, colours and solutions, so that the site visits started from a project already well defined."
+      },
+      "foto_prima": null,
+      "copertina": {
+        "foto": "casa-monoblocchi-scorrevoli/01",
+        "didascalia": {
+          "it": "Una stanza con la nicchia nella parete e la finestra",
+          "en": "A room with a wall niche and a window"
+        }
+      },
+      "soluzione": [
+        {
+          "testo": {
+            "it": "Bisognava inserire i nuovi elementi in una struttura esistente, rispettandone l'architettura e curandone l'efficienza.\n\nAbbiamo scelto i monoblocchi, che integrano gli avvolgibili: dentro casa nessun cassonetto a vista. Una soluzione che ha chiesto attenzione anche alla posizione delle zanzariere e delle ispezioni.",
+            "en": "The new elements had to fit into an existing structure, respecting its architecture and improving its efficiency.\n\nWe chose monoblock units with built-in roller shutters: no shutter boxes in sight inside the house. A solution that also called for care over where the insect screens and inspection hatches went."
+          },
+          "foto": "casa-monoblocchi-scorrevoli/02",
+          "didascalia": {
+            "it": "Il soggiorno: l'avvolgibile è integrato nel monoblocco, senza cassonetto a vista",
+            "en": "The living room: the roller shutter is built into the monoblock unit, with no visible shutter box"
+          }
+        },
+        {
+          "testo": {
+            "it": "Il punto più impegnativo è stata la finestra del vano scala, alta più di tre metri. Tra le due parti vetrate passa un cordolo strutturale: abbiamo usato elementi fissi e rivestito il cordolo con pannelli isolanti in PVC, nella stessa finitura degli infissi, per limitare i ponti termici e mantenere la continuità estetica.\n\nDue grandi scorrevoli alzanti portano luce negli ambienti principali e rafforzano il rapporto tra interno ed esterno.",
+            "en": "The most demanding point was the stairwell window, over three metres high. A structural ring beam runs between its two glazed sections: we used fixed elements and clad the beam with insulating PVC panels in the same finish as the windows, to limit thermal bridging and keep the look continuous.\n\nTwo large lift-and-slide doors bring light into the main rooms and strengthen the link between inside and outside."
+          },
+          "foto": "casa-monoblocchi-scorrevoli/04",
+          "didascalia": {
+            "it": "La finestra del vano scala, alta più di tre metri, divisa dal cordolo strutturale",
+            "en": "The stairwell window, over three metres high, divided by the structural ring beam"
+          }
+        },
+        {
+          "testo": {
+            "it": "Per gli avvolgibili è stato scelto il verde Bologna. Per le porte interne si è valutata una pantografatura più contemporanea, ma alla fine si è tornati alle bugne classiche, profonde e arrotondate, della tradizione bolognese.\n\nOggi la casa è abitata da alcuni mesi: è nell'uso di tutti i giorni che queste scelte trovano la loro verifica.",
+            "en": "Bologna green was chosen for the roller shutters. For the interior doors a more contemporary routed design was considered, but in the end the choice went back to classic raised panels, deep and rounded, in the Bolognese tradition.\n\nThe house has now been lived in for a few months: it is in everyday use that these choices are put to the test."
+          },
+          "foto": "casa-monoblocchi-scorrevoli/03",
+          "didascalia": {
+            "it": "Il terrazzo, con lo scorrevole alzante e l'avvolgibile verde Bologna",
+            "en": "The terrace, with the lift-and-slide door and the Bologna green roller shutter"
+          }
+        }
+      ],
+      "prima_dopo": null,
+      "galleria": [
+        {
+          "foto": "casa-monoblocchi-scorrevoli/01",
+          "didascalia": {
+            "it": "Una stanza con la nicchia nella parete e la finestra",
+            "en": "A room with a wall niche and a window"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/02",
+          "didascalia": {
+            "it": "Il soggiorno: l'avvolgibile è integrato nel monoblocco, senza cassonetto a vista",
+            "en": "The living room: the roller shutter is built into the monoblock unit, with no visible shutter box"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/03",
+          "didascalia": {
+            "it": "Il terrazzo, con lo scorrevole alzante e l'avvolgibile verde Bologna",
+            "en": "The terrace, with the lift-and-slide door and the Bologna green roller shutter"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/04",
+          "didascalia": {
+            "it": "La finestra del vano scala, alta più di tre metri, divisa dal cordolo strutturale",
+            "en": "The stairwell window, over three metres high, divided by the structural ring beam"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/05",
+          "didascalia": {
+            "it": "La stessa finestra vista dal piano di sopra",
+            "en": "The same window seen from the floor above"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/06",
+          "didascalia": {
+            "it": "Uno dei due scorrevoli alzanti, aperto sul portico e sul giardino",
+            "en": "One of the two lift-and-slide doors, opening onto the porch and the garden"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/07",
+          "didascalia": {
+            "it": "Una stanza con due finestre, su due pareti",
+            "en": "A room with two windows, on two walls"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/08",
+          "didascalia": {
+            "it": "La porta d'ingresso sotto il portico",
+            "en": "The front door under the porch"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/09",
+          "didascalia": {
+            "it": "Il corridoio, verso la porta d'ingresso",
+            "en": "The corridor, towards the front door"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/10",
+          "didascalia": {
+            "it": "La cucina, con lo scorrevole alzante verso il terrazzo",
+            "en": "The kitchen, with the lift-and-slide door onto the terrace"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/11",
+          "didascalia": {
+            "it": "Una camera con la portafinestra sul giardino",
+            "en": "A bedroom with its French window onto the garden"
+          }
+        },
+        {
+          "foto": "casa-monoblocchi-scorrevoli/12",
+          "didascalia": {
+            "it": "Le ante a filo muro accanto alla scala",
+            "en": "Flush-to-wall doors beside the stairs"
+          }
+        }
+      ],
+      "risultato": [
+        {
+          "titolo": {
+            "it": "Nessun cassonetto a vista",
+            "en": "No visible shutter boxes"
+          },
+          "testo": {
+            "it": "Gli avvolgibili sono integrati nei monoblocchi: dentro casa restano solo le finestre.",
+            "en": "The roller shutters are built into the monoblock units: inside, only the windows show."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Oltre tre metri di vetrata",
+            "en": "Over three metres of glazing"
+          },
+          "testo": {
+            "it": "Nel vano scala il cordolo è rivestito con pannelli isolanti nella finitura degli infissi.",
+            "en": "In the stairwell the ring beam is clad with insulating panels in the same finish as the windows."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Finiture della tradizione",
+            "en": "Traditional finishes"
+          },
+          "testo": {
+            "it": "Avvolgibili verde Bologna e porte interne con le bugne classiche bolognesi.",
+            "en": "Bologna green roller shutters and interior doors with classic Bolognese raised panels."
+          }
+        }
+      ],
+      "testimonianza": false,
+      "linea": "inliving"
+    },
+    {
+      "slug": {
         "it": "soggiorno-scorrevole-alluminio-bicolore",
         "en": "living-room-two-tone-aluminium-sliding-door"
       },
       "evidenza": true,
       "verifica": "Progetto vero, testi e dati dal cliente.",
       "titolo": {
-        "it": "Casa Ardesia",
-        "en": "Casa Ardesia"
+        "it": "Casa AC",
+        "en": "Casa AC"
       },
       "sottotitolo": {
         "it": "Soggiorno con scorrevole in alluminio bicolore",
@@ -951,6 +1186,10 @@
       "evidenza": false,
       "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
       "titolo": {
+        "it": "Casa FT",
+        "en": "Casa FT"
+      },
+      "sottotitolo": {
         "it": "Casa in collina con finestre in legno",
         "en": "Hillside house with timber windows"
       },
@@ -1278,6 +1517,10 @@
       "evidenza": false,
       "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
       "titolo": {
+        "it": "Casa LM",
+        "en": "Casa LM"
+      },
+      "sottotitolo": {
         "it": "Appartamento con portefinestre bianche",
         "en": "Apartment with white French windows"
       },
@@ -1437,6 +1680,10 @@
       "evidenza": false,
       "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
       "titolo": {
+        "it": "Casa EV",
+        "en": "Casa EV"
+      },
+      "sottotitolo": {
         "it": "Mansarda con grandi finestre sul giardino",
         "en": "Attic with large windows onto the garden"
       },
