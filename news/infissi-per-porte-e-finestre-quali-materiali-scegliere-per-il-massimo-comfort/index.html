@@ -1198,6 +1198,10 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   font: inherit;
 }
 .footer__legal button:hover { color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; }
+/* Credito di chi ha realizzato il sito: sotto la riga legale, col logo */
+.footer__credit { grid-column: 1 / -1; }
+.footer__legal .footer__credit a { gap: var(--space-8); }
+.footer__credit img { flex: none; }
 /* Telefono: sedi a tutta larghezza, Prodotti e Azienda affiancati, Seguici sotto Azienda */
 @media (max-width: 767.98px) {
   .footer { padding-bottom: var(--space-16); }
@@ -2205,6 +2209,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <li><a href="/accessibilita/">Dichiarazione di accessibilità</a></li>
         <li><button type="button" data-cookie-open hidden>Preferenze cookie</button></li>
       </ul>
+      <p class="footer__credit"><a href="https://wonder-web.it/">Sito realizzato da <img src="/assets/img/crediti/wonderweb.webp" width="26" height="16" alt="" loading="lazy" decoding="async"> WonderWeb Bologna</a></p>
     </div>
   </div>
 </footer>
