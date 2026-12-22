@@ -79,13 +79,6 @@ TIPI = {"casa": ("Casa", "Residential"), "commerciale": ("Commerciale", "Commerc
 PRODOTTI = {"finestre": ("Finestre", "Windows"), "porte": ("Porte", "Doors"), "outdoor": ("Outdoor", "Outdoor"),
             "oscuramento": ("Oscuramento", "Shading"), "arredo": ("Arredo", "Interiors")}
 QUOTE_CAT = {"finestre": "finestre", "porte": "porte", "outdoor": "outdoor", "oscuramento": "persiane"}
-TEMPLATE_LINES = [
-    "Pagina generata dal modello index.html: stile, header, footer, dialog, banner cookie",
-    "e script sono identici. Se cambiano nel modello, vanno aggiornati anche qui.",
-    "Percorsi assoluti (/assets/...): la pagina va vista tramite un server, non aprendo il file.",
-    "NON MODIFICARE A MANO <main>, titolo e dati strutturati: li genera _sorgenti/realizzazioni/genera.py",
-    "da progetti.json. Per cambiare un progetto si cambiano i dati e si rilancia lo script.",
-]
 
 def esc(t):
     # apostrofo tipografico tra lettere (l’, all’, it’s) e puntini come carattere unico, come nel resto del sito
@@ -177,14 +170,14 @@ def products(p, lang, links=True):
 def specs(rows, cls="specs"):
     return f'<dl class="{cls}">' + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in rows) + "</dl>"
 
-def card(p, lang):
+def card(p, lang, eager=False):
     """Card: foto, titolo e "Dettagli" apribile con la scheda tecnica.
     Niente etichette di tipo o prodotto: le sole distinzioni sono le due linee, InLiving e Outdoor."""
     t, c, u = L[lang], p["copertina"], url(p, lang)
     rows = [(t["s_place"], val(p, "luogo", lang, t["s_place"].lower())), (t["s_year"], val(p, "anno", lang, t["s_year"].lower())),
             (t["s_int"], val(p, "intervento", lang, t["s_int"].lower())), (t["s_prod"], products(p, lang, links=False))]
     return ('        <li class="pcard">\n'
-            f'          <a class="pcard__media" href="{u}" tabindex="-1" aria-hidden="true">{img(c["foto"], tr(c["didascalia"], lang), CARD)}</a>\n'
+            f'          <a class="pcard__media" href="{u}" tabindex="-1" aria-hidden="true">{img(c["foto"], tr(c["didascalia"], lang), CARD, eager=eager)}</a>\n'
             f'          <div class="pcard__head"><h3 class="pcard__title"><a href="{u}">{esc(tr(p["titolo"], lang))}</a></h3></div>\n'
             + (f'          <p class="pcard__text">{esc(sub(p, lang))}</p>\n' if sub(p, lang) else "")
             + f'          <details class="pcard__details"><summary>{t["details"]}{icon("chevron-down")}</summary>{specs(rows)}</details>\n'
@@ -259,7 +252,7 @@ def projects_section(lang, projects, cls="section section--flush"):
             '      <div class="filters" data-filters hidden>\n'
             f'        <p class="filters__status" data-status data-one="{t["one"]}" data-many="{t["many"]}" aria-live="polite"></p>\n'
             '      </div>\n'
-            f'      <ul class="pgrid{" pgrid--two" if len(ordered) <= 2 else ""}" data-grid>\n{"".join(card(p, lang) for p in ordered)}      </ul>\n'
+            f'      <ul class="pgrid{" pgrid--two" if len(ordered) <= 2 else ""}" data-grid>\n{"".join(card(p, lang, eager=i == 0) for i, p in enumerate(ordered))}      </ul>\n'
             f'      <div class="projects__empty" data-empty hidden><p>{t["empty"]}</p><button class="btn btn--secondary" type="button" data-reset>{t["reset"]}</button></div>\n'
             f'      <div class="projects__more"><button class="btn btn--secondary" type="button" data-more hidden>{t["more"]}</button></div>\n'
             '    </div>\n  </section>\n')
@@ -433,14 +426,10 @@ def sub1(pat, rep, s, flags=0):
     if not n: raise SystemExit(f"nel guscio manca: {pat[:70]}")
     return s2
 
-def page(shell, lang, *, path, it, en, title, desc, og, comment, crumbs_ld, kind, main_html, nav_current, noindex):
+def page(shell, lang, *, path, it, en, title, desc, og, crumbs_ld, kind, main_html, nav_current, noindex):
     s = shell.replace(NOINDEX, "")
     if noindex:
         s = sub1(r'(<meta name="viewport"[^>]*>\n)', lambda m: m.group(1) + NOINDEX, s)
-    body = "\n".join("  " + l if l else "" for l in comment)
-    s = sub1(r"(<!--\n)  INFISSI GROUP.*?\n(?=\n  DATI COMPILATI)", lambda m: m.group(1) + body + "\n", s, re.S)
-    if lang == "en":
-        s = sub1(r"<!-- VERSIONE INGLESE[^\n]*-->", f"<!-- VERSIONE INGLESE di {it}: generata insieme alla pagina italiana -->", s)
     s = sub1(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", s)
     s = sub1(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{esc(desc)}">', s)
     s = sub1(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE}{path}">', s)
@@ -465,7 +454,6 @@ def page(shell, lang, *, path, it, en, title, desc, og, comment, crumbs_ld, kind
     return s
 
 NOINDEX = '<meta name="robots" content="noindex">\n'
-DEMO_LINE = "CONTIENE DATI INVENTATI DI ESEMPIO (pagina in noindex): sostituirli con quelli veri prima della pubblicazione."
 
 def write(path, s):
     s = tipografia.fix_html(s, tipografia.lang_of(s))  # apostrofi, virgolette e puntini come nel resto del sito
@@ -481,8 +469,6 @@ def run():
         cover = PROJECTS[0]["copertina"]["foto"]
         s = page(shells[lang], lang, path=t["base"], it=L["it"]["base"], en=L["en"]["base"], title=t["list_title"], desc=t["list_desc"],
                  og=src(cover, 1024), kind="CollectionPage", nav_current=True, noindex=bool(demo),
-                 comment=["INFISSI GROUP, REALIZZAZIONI: I NOSTRI LAVORI A BOLOGNA (/realizzazioni/)", *TEMPLATE_LINES,
-                          *([DEMO_LINE] if demo else [])],
                  crumbs_ld=[(t["home"], "Home"), (t["base"], t["section"])], main_html=list_page(lang))
         write(t["base"], s)
         for key in LINES:
@@ -492,9 +478,6 @@ def run():
             has_demo = any(p.get("esempio") for p in PROJECTS if p["linea"] == key)
             s = page(shell, lang, path=c["path"], it=other["it"], en=other["en"], title=c["title"], desc=c["desc"],
                      og=src(c["cover"], 1024), kind="CollectionPage", nav_current=False, noindex=has_demo,
-                     comment=[f"INFISSI GROUP, {LINES[key]['it']['name'].upper()} ({other['it']})", *TEMPLATE_LINES,
-                              "I progetti della linea sono in progetti.json (campo linea); la foto della card in archivio.json.",
-                              *([DEMO_LINE] if has_demo else [])],
                      crumbs_ld=[(t["home"], "Home"), (t["base"], t["section"]), (c["path"], c["crumb"])], main_html=line_page(lang, key))
             write(c["path"], s)
         for p in PROJECTS:
@@ -504,8 +487,6 @@ def run():
             s = page(shells[lang], lang, path=url(p, lang), it=url(p, "it"), en=url(p, "en"),
                      title=t["p_title"].format(t=full) if full == title else full, desc=t["p_desc"].format(t=full_title(p, lang, ", "), where=where),
                      og=src(p["copertina"]["foto"], 1024), kind="WebPage", nav_current=False, noindex=bool(p.get("esempio")),
-                     comment=[f"INFISSI GROUP, REALIZZAZIONE: {tr(p['titolo'], 'it').upper()} ({url(p, 'it')})", *TEMPLATE_LINES,
-                              *([DEMO_LINE] if p.get("esempio") else []), f"DA VERIFICARE: {p.get('verifica') or '-'}"],
                      crumbs_ld=[(t["home"], "Home"), (t["base"], t["section"]), (url(p, lang), title)], main_html=project_page(p, lang))
             write(url(p, lang), s)
     print(f"generate: 2 pagine elenco, 4 pagine di linea e {2 * len(PROJECTS)} pagine progetto")

@@ -1,3 +1,5 @@
 # Credenziali dell'area riservata: restano solo sul server
 api/area/config.php
 __pycache__/
+# Promemoria interni: restano solo sul computer
+_privato/

@@ -1,0 +1,48 @@
+# INFISSI GROUP: regole per il server definitivo (Hostinger, Apache/LiteSpeed). GitHub Pages ignora questo file.
+# Scritto il 2026-12-22 e mai provato su un server vero: dopo la messa online controllare home, una pagina interna,
+# un indirizzo inesistente (404) e /_sorgenti/ (deve dare 403).
+
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # File di lavoro mai raggiungibili dal web, anche se caricati per errore
+  RewriteRule ^(_sorgenti|_privato|\.git|\.claude)(/|$) - [F,L]
+  RewriteRule ^(AVVIA-SITO\.bat|\.gitignore)$ - [F,L]
+  # Sempre HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  # Limita cornici, moduli e plugin. Non limita gli script: quelli in pagina e Google Tag Manager continuano a funzionare.
+  Header always set Content-Security-Policy "base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'"
+  # Da attivare quando HTTPS funziona stabilmente: i browser lo ricordano per 6 mesi.
+  # Header always set Strict-Transport-Security "max-age=15552000"
+</IfModule>
+
+# Testi compressi
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+
+# Cache del browser: pagine sempre ricontrollate, foto un mese, font e file con ?v= un anno.
+# Se si sostituisce una foto tenendo lo stesso nome, chi l'ha già vista può vedere la vecchia fino a un mese.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+</IfModule>

@@ -16,9 +16,6 @@ ROOT = Path(__file__).resolve().parents[2]
 MODELLO = (ROOT / "privacy" / "index.html").read_text(encoding="utf-8")
 
 CSS = """
-/* =====================================================================
-   AREA RISERVATA: pannelli bianchi su calce, filetto superiore brand come le schede recensione
-   ===================================================================== */
 .riservata { padding-block: 0 var(--section-space); }
 .riservata__head { display: grid; gap: var(--space-16); max-width: 46ch; margin-block: var(--space-16) clamp(32px, 4vw, 56px); }
 .riservata__head h1 { font-size: var(--fs-h1); line-height: 1.08; letter-spacing: -0.02em; }
@@ -42,12 +39,10 @@ CSS = """
 .riservata-off { display: grid; gap: var(--space-8); margin-bottom: var(--space-32); padding: var(--space-16) var(--space-24); border-left: 2px solid var(--color-brand); background: var(--color-bg); }
 .riservata-off[hidden] { display: none; }
 .riservata-off p:first-child { font-weight: 600; }
-/* Password con pulsante Mostra dentro il campo */
 .pw { position: relative; }
 .pw .input { padding-right: 96px; }
 .pw__toggle { position: absolute; top: 4px; right: 4px; min-width: 80px; min-height: 40px; padding: 0 12px; border: 0; border-radius: var(--radius); background: transparent; color: var(--color-brand); font: 500 0.9375rem var(--font-text); cursor: pointer; }
 .pw__toggle:hover { background: var(--color-calce); color: var(--color-brand-dark); }
-/* Documenti: righe intere cliccabili con icona, nome, formato e peso, azione a destra */
 .riservata__user { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-16); margin-bottom: clamp(32px, 4vw, 56px); padding-block: var(--space-16); border-block: 1px solid var(--color-line-calce); }
 .riservata__user[hidden] { display: none; }
 .docs { display: grid; gap: clamp(40px, 5vw, 64px); }
@@ -224,10 +219,6 @@ def pagina(percorso, p):
     s = MODELLO
     url = f"https://infissigroup.com/{percorso}/"
     titolo = f"{p['titolo']}: Infissi Group"
-    intestazione = (f"<!--\n  INFISSI GROUP, {p['titolo'].upper()} (/{percorso}/)\n"
-                    "  Pagina generata da _sorgenti/area-riservata/genera.py sul modello privacy/index.html: non modificarla a mano.\n"
-                    "  Moduli e documenti in /assets/area-riservata.js, server in /api/area/ (PHP su Hostinger).\n-->")
-    s = re.sub(r"<!--\n  INFISSI GROUP, INFORMATIVA PRIVACY.*?-->", lambda m: intestazione, s, count=1, flags=re.S)
     s = re.sub(r"<title>.*?</title>", f"<title>{titolo}</title>", s, count=1)
     s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{p["descr"]}">\n<meta name="robots" content="noindex, nofollow">', s, count=1)
     s = re.sub(r'<link rel="canonical"[^>]*>\n(<link rel="alternate"[^>]*>\n)+', f'<link rel="canonical" href="{url}">\n', s, count=1)

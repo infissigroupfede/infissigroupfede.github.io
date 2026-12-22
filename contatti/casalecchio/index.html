@@ -1,19 +1,4 @@
 <!doctype html>
-<!--
-  INFISSI GROUP, ATELIER DI CASALECCHIO DI RENO: SHOWROOM INFISSI (/contatti/casalecchio/)
-  Pagina generata dal modello index.html: stile, header, footer, dialog, banner cookie
-  e script sono identici. Se cambiano nel modello, vanno aggiornati anche qui.
-  Percorsi assoluti (/assets/...): la pagina va vista tramite un server, non aprendo il file.
-  Testi ripresi e riscritti da infissigroup.com (Contatti, Showroom Castenaso, Showroom Casalecchio, Lavora con noi)
-  il 2026-10-05. Nessuna mappa Google incorporata (cookie di terze parti): solo link a Google Maps.
-  Escluse le foto stock della pagina Lavora con noi e l'immagine ChatGPT della pagina Casalecchio.
-
-  DATI COMPILATI IL 2026-10-05 (prima erano segnaposto DA_INSERIRE), da verificare prima della pubblicazione:
-  - dominio: infissigroup.com (dominio del sito attuale)
-  - ragione sociale: Infissi Group Bologna S.r.l. (indicata dal cliente)
-  - tempi di risposta: un giorno lavorativo
-  - WhatsApp: 39051781570, il numero fisso con WhatsApp Business (il sito attuale non ha un numero WhatsApp)
--->
 <html lang="it">
 <head>
 <meta charset="utf-8">
@@ -144,13 +129,6 @@
 }
 </script>
 <style>
-/* =====================================================================
-   1. FONT-FACE
-   Inter Tight (titoli) e Inter (testo), file variabili woff2 da
-   @fontsource-variable, subset latin e latin-ext.
-   Fallback su Arial/Helvetica con metriche calibrate sui file reali,
-   per evitare spostamenti prima del caricamento.
-   ===================================================================== */
 @font-face {
   font-family: "Inter Tight";
   font-style: normal;
@@ -183,7 +161,6 @@
   src: url("/assets/fonts/inter-latin-ext-wght-normal.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-/* Metriche calcolate confrontando Inter 400 e Inter Tight 500 con Arial su un testo italiano */
 @font-face {
   font-family: "Inter Fallback";
   src: local("Arial"), local("ArialMT"), local("Helvetica");
@@ -201,33 +178,26 @@
   line-gap-override: 0%;
 }
 
-/* =====================================================================
-   2. TOKEN
-   ===================================================================== */
 :root {
   color-scheme: light;
 
-  /* Colori del marchio (brand estratto dal logo) */
   --color-bg: #FFFFFF;
-  --color-calce: #F5F4F0;          /* sezioni alternate, segnaposto immagini */
-  --color-acqua-velata: #E6EFEF;   /* fondi evidenziati, tag */
-  --color-brand: #3A7676;          /* logo, link, icone, motivo telaio, focus */
-  --color-brand-dark: #2C5E5E;     /* hover, stati attivi, testo su acqua velata */
-  --color-ink: #112E2E;            /* testo, pulsante primario, footer, fasce CTA */
-  --color-ardesia: #5A6868;        /* testo secondario, didascalie */
-  --color-line: #E3E6E6;           /* linee sottili e divisori */
-  --color-line-strong: #849292;    /* bordi di campi e controlli */
-  --color-on-ink-muted: #B7C4C4;   /* testo secondario su inchiostro */
+  --color-calce: #F5F4F0;
+  --color-acqua-velata: #E6EFEF;
+  --color-brand: #3A7676;
+  --color-brand-dark: #2C5E5E;
+  --color-ink: #112E2E;
+  --color-ardesia: #5A6868;
+  --color-line: #E3E6E6;
+  --color-line-strong: #849292;
+  --color-on-ink-muted: #B7C4C4;
   --color-error: #A3302A;
-  /* Derivati, solo per divisori su fondi diversi dal bianco */
   --color-line-calce: #DEDCD6;
   --color-line-on-ink: #374F4F;
 
-  /* Famiglie */
   --font-display: "Inter Tight", "Inter Tight Fallback", Arial, Helvetica, sans-serif;
   --font-text: "Inter", "Inter Fallback", Arial, Helvetica, sans-serif;
 
-  /* Scala tipografica */
   --fs-display: clamp(2.5rem, 1.6rem + 3.8vw, 5.25rem);
   --fs-h1: clamp(2rem, 1.4rem + 2.6vw, 4rem);
   --fs-h2: clamp(1.625rem, 1.3rem + 1.4vw, 2.75rem);
@@ -238,7 +208,6 @@
   --fs-small: 0.875rem;
   --fs-tag: 0.8125rem;
 
-  /* Spaziatura su base 4px */
   --space-4: 4px;
   --space-8: 8px;
   --space-12: 12px;
@@ -252,28 +221,24 @@
   --space-160: 160px;
   --section-space: clamp(4rem, 8vw, 9rem);
 
-  /* Griglia: 4 colonne su mobile, 8 su tablet, 12 su desktop */
-  --container-max: 1760px;       /* su schermi 16:9 il contenuto occupa quasi tutta la larghezza */
+  --container-max: 1760px;
   --container-pad: clamp(20px, 4.5vw, 96px);
   --cols: 4;
   --gutter: 16px;
 
-  /* Forme e profondità */
-  --radius: 2px;                                    /* mai oltre 4px */
-  --shadow-overlay: 0 12px 32px rgba(17, 46, 46, 0.08); /* solo mega menu e dialog */
+  --radius: 2px;
+  --shadow-overlay: 0 12px 32px rgba(17, 46, 46, 0.08);
 
-  /* Movimento */
   --ease: cubic-bezier(0.2, 0, 0, 1);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* frenata lunga, per la comparsa allo scroll */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --dur-fast: 150ms;
   --dur-ui: 200ms;
   --dur-slow: 250ms;
-  --dur-zoom: 500ms; /* zoom delle foto al passaggio del mouse */
+  --dur-zoom: 500ms;
 
-  /* Header */
-  --header-h: 72px;       /* altezza iniziale, riservata in cima alla pagina */
-  --bar-h: 72px;          /* riga principale dell'header */
-  --bar-h-compact: 64px;  /* riga principale dopo lo scroll */
+  --header-h: 72px;
+  --bar-h: 72px;
+  --bar-h-compact: 64px;
 }
 @media (min-width: 768px) {
   :root { --cols: 8; --gutter: 24px; }
@@ -282,9 +247,6 @@
   :root { --cols: 12; }
 }
 
-/* =====================================================================
-   3. RESET E BASE
-   ===================================================================== */
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html {
@@ -323,7 +285,6 @@ img, svg, picture { display: block; max-width: 100%; }
 picture > img { width: 100%; height: 100%; object-fit: cover; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
-/* Riscontro al tocco su telefono: velatura nel colore del logo al posto del grigio di sistema */
 a, button, label, summary { -webkit-tap-highlight-color: rgba(58, 118, 118, 0.14); }
 fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 legend { padding: 0; }
@@ -351,7 +312,6 @@ legend { padding: 0; }
   text-decoration: none;
 }
 .skip-link:focus { top: 16px; }
-/* Icone Lucide: tratto 1.5, colore dal testo */
 .icon {
   width: 24px; height: 24px;
   flex: none;
@@ -363,9 +323,6 @@ legend { padding: 0; }
 }
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
-/* =====================================================================
-   4. LAYOUT
-   ===================================================================== */
 .container {
   width: min(100% - 2 * var(--container-pad), var(--container-max));
   margin-inline: auto;
@@ -389,15 +346,9 @@ legend { padding: 0; }
 }
 .section-head h2 { max-width: 22ch; }
 .section-head p { max-width: 46ch; }
-/* Variante con il testo sotto il titolo invece che a destra */
 .section-head--stack { flex-direction: column; align-items: flex-start; }
-/* Variante con titolo e testo su righe più lunghe */
 .section-head--wide h2 { max-width: none; }
 .section-head--wide p { max-width: 72ch; }
-/* Testo a destra dei titoli: una sola verticale e la stessa linea di base in tutto il sito.
-   Da 1024px titolo sulle colonne 1-5 e testo dalla colonna 6, come nelle sezioni a due colonne e negli elenchi;
-   la prima riga del testo sta sulla linea di base della prima riga del titolo, non sul filetto sopra.
-   Righe al massimo di 44rem, anche sugli schermi molto larghi. Sotto i 1024px titolo e testo vanno uno sotto l'altro. */
 .section-head:not(.section-head--stack):has(> .attach) { align-items: baseline; }
 .section-head:not(.section-head--stack):has(> .attach) > a { align-self: flex-end; }
 @media (min-width: 1024px) {
@@ -410,7 +361,6 @@ legend { padding: 0; }
 }
 .lead { font-size: var(--fs-lead); line-height: 1.55; color: var(--color-ardesia); }
 .stack { display: grid; gap: var(--space-24); align-content: start; }
-/* Motivo telaio: attacco dei titoli delle sezioni principali (40x2px) */
 .attach::before {
   content: "";
   display: block;
@@ -419,10 +369,6 @@ legend { padding: 0; }
   background: var(--color-brand);
 }
 
-/* =====================================================================
-   5. COMPONENTI
-   ===================================================================== */
-/* Pulsanti */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -439,7 +385,7 @@ legend { padding: 0; }
   transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
 }
 @media (min-width: 768px) { .btn { min-height: 48px; } }
-.btn--primary { background: var(--color-ink); color: #FFFFFF; } /* verde petrolio del footer: contrasto 14:1 col testo bianco */
+.btn--primary { background: var(--color-ink); color: #FFFFFF; }
 .btn--primary:hover { background: var(--color-brand-dark); }
 .btn--secondary { border-color: var(--color-ink); background: transparent; color: var(--color-ink); }
 .btn--secondary:hover { background: var(--color-calce); }
@@ -449,7 +395,6 @@ legend { padding: 0; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-12) var(--space-24); }
 @media (max-width: 479.98px) { .actions .btn { flex: 1 1 100%; } }
 
-/* Link testuale: sottolineatura 1px con offset 4px, nessuna freccia */
 .link {
   display: inline-flex;
   align-items: center;
@@ -468,7 +413,6 @@ legend { padding: 0; }
 .text-link { color: var(--color-brand); text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .text-link:hover { color: var(--color-brand-dark); }
 
-/* Tag rettangolari */
 .tag {
   display: inline-flex;
   align-items: center;
@@ -480,8 +424,6 @@ legend { padding: 0; }
   font: 500 var(--fs-tag)/1.3 var(--font-text);
 }
 
-/* Segnaposto immagine: fondo calce e didascalia generata dall'aria-label.
-   Per la foto definitiva sostituire il div con il <picture> del commento accanto. */
 .ph {
   position: relative;
   display: flex;
@@ -498,14 +440,11 @@ legend { padding: 0; }
   line-height: 1.45;
 }
 
-/* Foto: riempiono il riquadro del contenitore, il rapporto d'aspetto arriva dal componente */
 .media { display: block; width: 100%; height: auto; object-fit: cover; background: var(--color-calce); }
-.media--right { object-position: 85% 50%; } /* soggetto sul lato destro della foto */
-/* Foto di prodotto su fondo bianco: il bianco prende il tono calce del riquadro */
+.media--right { object-position: 85% 50%; }
 .area__media:has(.media--product) { background: var(--color-calce); }
 .media--product { mix-blend-mode: multiply; }
 
-/* Campi del modulo */
 .fields { display: grid; gap: var(--space-24); }
 @media (min-width: 768px) { .fields--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .field { display: grid; align-content: start; gap: var(--space-8); }
@@ -549,7 +488,6 @@ input[type="file"].input { padding: 7px; }
 }
 .field__error .icon { width: 18px; height: 18px; margin-top: 1px; }
 
-/* Tessere di selezione: rettangolari, selezione con bordo 2px brand e spunta */
 .tiles { display: grid; gap: var(--space-12); margin-top: var(--space-12); }
 @media (min-width: 480px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 768px) { .tiles--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -585,23 +523,18 @@ input[type="file"].input { padding: 7px; }
 .tile__input:focus-visible + .tile__body { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 fieldset[aria-invalid="true"] .tile__body { border-color: var(--color-error); }
 
-/* Caselle di consenso */
 .checks { display: grid; gap: var(--space-16); }
 .check-field { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--space-4) var(--space-12); align-items: start; }
 .check-field input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--color-brand); }
 .check-field label { font-size: var(--fs-small); line-height: 1.55; }
 .check-field .field__error { grid-column: 2; }
 
-/* Selettore lingua: testo, nessuna bandiera */
 .lang { display: flex; align-items: center; gap: 6px; font-size: var(--fs-small); }
 .lang a { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; min-height: 24px; padding: 0 2px; color: var(--color-ardesia); text-decoration: none; }
 .lang a[aria-current] { color: var(--color-ink); font-weight: 600; }
 .lang a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; }
 .lang > span { color: var(--color-ardesia); }
 
-/* =====================================================================
-   6. HEADER E NAVIGAZIONE
-   ===================================================================== */
 .header { position: relative; z-index: 40; background: var(--color-bg); }
 .js .header {
   position: fixed;
@@ -630,7 +563,6 @@ fieldset[aria-invalid="true"] .tile__body { border-color: var(--color-error); }
 }
 .js .header.is-compact .header__bar { height: var(--bar-h-compact); }
 
-/* Logo: SVG ufficiale nello sprite (#logo), colore ereditato da currentColor */
 .logo {
   display: inline-flex;
   align-items: center;
@@ -656,8 +588,6 @@ fieldset[aria-invalid="true"] .tile__body { border-color: var(--color-error); }
   font: 500 1rem/1 var(--font-text);
 }
 .nav__extra, .nav__top { display: none; }
-/* Icona del menu a tre linee, disegnata in CSS per poterla animare:
-   si trasforma in una X quando il menu si apre e torna a tre linee quando si chiude */
 .burger { position: relative; display: inline-block; flex: none; width: 24px; height: 24px; }
 .burger > span {
   position: absolute;
@@ -669,7 +599,6 @@ fieldset[aria-invalid="true"] .tile__body { border-color: var(--color-error); }
 }
 .burger > span:nth-child(1) { transform: translateY(-5.25px); }
 .burger > span:nth-child(3) { transform: translateY(5.25px); }
-/* Stato X: pulsante Chiudi a menu aperto, e il pulsante Menu mentre il pannello lo copre */
 .nav.is-open .nav__close .burger > span,
 html.menu-open .menu-toggle .burger > span { transition-delay: 80ms; }
 .nav.is-open .nav__close .burger > span:nth-child(1),
@@ -679,7 +608,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(2) { opacity: 0; transform:
 .nav.is-open .nav__close .burger > span:nth-child(3),
 html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45deg); }
 
-/* Senza JavaScript, sotto 1200px: voci di primo livello come link in riga */
 @media (max-width: 1199.98px) {
   html:not(.js) .header__bar { flex-wrap: wrap; height: auto; padding-block: var(--space-12); }
   html:not(.js) .nav { flex-basis: 100%; order: 3; }
@@ -688,7 +616,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   html:not(.js) .nav__panel { display: none; }
 }
 
-/* Con JavaScript, sotto 1200px: pannello a schermo intero con livelli sovrapposti */
 @media (max-width: 1199.98px) {
   .js .nav {
     position: fixed;
@@ -703,7 +630,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
     transition: opacity 220ms var(--ease), transform 280ms var(--ease), visibility 0s linear 280ms;
   }
   .js .nav.is-open { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
-  /* Apertura del menu: le voci entrano dal basso una dopo l'altra; in chiusura spariscono insieme */
   .js .nav__list > li,
   .js .nav__extra { opacity: 0; transform: translateY(10px); transition: opacity 200ms var(--ease), transform 200ms var(--ease); }
   .js .nav.is-open .nav__list > li,
@@ -729,7 +655,7 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   .js .nav__inner {
     flex: 1;
     min-height: 0;
-    overflow-y: auto;
+    overflow: hidden auto;
     overscroll-behavior: contain;
     padding: var(--space-8) var(--container-pad) calc(var(--space-32) + env(safe-area-inset-bottom));
   }
@@ -813,9 +739,7 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   .nav__extra .lang a { min-height: 44px; padding-inline: 6px; }
 }
 
-/* Desktop, da 1200px: voci al centro, lingua e telefono a destra, pannelli a tendina e mega menu */
 @media (min-width: 1200px) {
-  /* Lingua e telefono prima del pulsante del preventivo, separati da un filetto */
   .header__tools { display: flex; align-items: center; gap: var(--space-4); }
   .header__lang a { min-height: 44px; padding-inline: 6px; }
   .header__lang::after { content: ""; width: 1px; height: 20px; margin-left: var(--space-8); background: var(--color-line); }
@@ -867,7 +791,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   .nav__link[aria-expanded="true"]::after,
   .nav__link[aria-current="page"]::after { transform: scaleX(1); }
   .nav__chev, .nav__level-head { display: none; }
-  /* Le voci che aprono un pannello sono pulsanti, non link: cursore normale, la manina resta solo sui link */
   button.nav__link { cursor: default; }
   .nav__panel {
     position: absolute;
@@ -892,7 +815,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   .nav__divided { margin-top: var(--space-8); padding-top: var(--space-8); border-top: 1px solid var(--color-line); }
   .nav__all a { color: var(--color-brand); font-weight: 500; }
 
-  /* Mega menu Prodotti: a tutta larghezza, divisori verticali del motivo telaio */
   .nav__panel--mega { right: 0; left: 0; padding: 0; border: 0; border-top: 1px solid var(--color-line); box-shadow: var(--shadow-overlay); }
   .mega {
     display: grid;
@@ -911,7 +833,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   .mega__cat:hover, .mega__links a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 }
 
-/* Desktop stretti, da 1200 a 1359px: voci più piccole e pulsante breve, così l'header resta su una riga */
 @media (min-width: 1200px) and (max-width: 1359.98px) {
   .header__bar { gap: var(--space-16); }
   .nav__link { font-size: 0.875rem; }
@@ -919,10 +840,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   .header__cta-long { display: none; }
   .header__cta-short { display: inline; }
 }
-/* Header trasparente sopra l'hero (classe header--overlay, solo nelle home).
-   In cima alla pagina: fondo trasparente, logo e voci bianchi su una sfumatura scura
-   che tiene il contrasto sopra 4.5:1 su qualsiasi foto. Resta trasparente finché copre
-   la foto dell'hero (is-solid dallo script); dopo, o con un menu aperto, è bianco pieno. Senza :has o senza JavaScript resta bianco. */
 @supports selector(:has(*)) {
   .js body:has(.header--overlay) { padding-top: 0; }
   @media (min-width: 768px) {
@@ -938,8 +855,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
     top: 0; right: 0; left: 0;
     z-index: -1;
     height: calc(100% + 200px);
-    /* Piena dietro l'header, poi si dissolve in 200px lungo una curva morbida a entrambe le estremità: niente bordo netto e niente
-       alone chiaro dove la sfumatura finisce (una dissolvenza corta e lineare lo fa percepire sulla foto). */
     background: linear-gradient(to bottom, rgba(17, 46, 46, 0.72) 0, rgba(17, 46, 46, 0.66) calc(100% - 200px), rgba(17, 46, 46, 0.647) calc(100% - 183.3px), rgba(17, 46, 46, 0.611) calc(100% - 166.7px), rgba(17, 46, 46, 0.557) calc(100% - 150px), rgba(17, 46, 46, 0.489) calc(100% - 133.3px), rgba(17, 46, 46, 0.412) calc(100% - 116.7px), rgba(17, 46, 46, 0.33) calc(100% - 100px), rgba(17, 46, 46, 0.248) calc(100% - 83.3px), rgba(17, 46, 46, 0.171) calc(100% - 66.7px), rgba(17, 46, 46, 0.103) calc(100% - 50px), rgba(17, 46, 46, 0.049) calc(100% - 33.3px), rgba(17, 46, 46, 0.013) calc(100% - 16.7px), rgba(17, 46, 46, 0) 100%);
     opacity: 0;
     pointer-events: none;
@@ -947,7 +862,7 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   }
   html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open)) { background: transparent; }
   html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open))::before { opacity: 1; }
-  html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open))::after { opacity: 0; } /* niente filetto di separazione sopra la foto */
+  html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open))::after { opacity: 0; }
   html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open)) .logo,
   html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open)) .menu-toggle { color: #FFFFFF; }
   html.js:not(.menu-open) .header--overlay:not(.is-solid):not(:has(.is-open)) .header__lang a,
@@ -967,24 +882,17 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
   }
 }
 
-/* =====================================================================
-   7. SEZIONI DELLA HOME
-   ===================================================================== */
-/* 7.1 Hero: carosello a tutto schermo subito sotto l'header, poi titolo sulle colonne 1-8 e testo e azioni sulle 9-12 */
 .hero { padding-bottom: var(--section-space); }
 .hero__grid { row-gap: var(--space-32); padding-top: clamp(40px, 6vw, 112px); }
 .hero__title { font-size: var(--fs-display); line-height: 1.05; letter-spacing: -0.025em; }
 .hero__title span { display: block; }
-.hero__title span:first-child { color: var(--color-brand); } /* "Infissi Group" nel colore del logo */
-.hero__title .hero__dot { display: inline; color: var(--color-brand); } /* punto finale nel colore del logo */
+.hero__title span:first-child { color: var(--color-brand); }
+.hero__title .hero__dot { display: inline; color: var(--color-brand); }
 .hero__aside { display: grid; gap: var(--space-24); align-content: end; }
 @media (min-width: 1200px) {
   .hero__title { grid-column: 1 / span 8; }
-  /* Il titolo resta allineato a sinistra: righe lunghe, nessun rientro */
   .hero__aside { grid-column: 9 / -1; padding-bottom: 0.4em; }
 }
-/* Carosello dell'hero: a tutta larghezza, foto sovrapposte, cambio in dissolvenza.
-   4:5 sul telefono; da 768px riempie lo schermo sotto l'header (al massimo 4:3 sugli schermi alti). */
 .hero__frame { position: relative; }
 .hero__slides { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: var(--color-calce); }
 @media (min-width: 768px) {
@@ -1000,7 +908,6 @@ html.menu-open .menu-toggle .burger > span:nth-child(3) { transform: rotate(-45d
 .hero__slide.is-active { opacity: 1; }
 html:not(.js) .hero__slide:not(:first-child) { display: none; }
 
-/* 7.2 Selezione europea: composizione 5/7 senza card */
 .split { row-gap: var(--space-48); }
 @media (min-width: 1024px) {
   .split__a { grid-column: 1 / span 5; padding-right: var(--space-32); }
@@ -1011,9 +918,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
 .pillar { padding-block: var(--space-24) var(--space-32); border-top: 1px solid var(--color-brand); }
 .pillar h3 { margin-bottom: var(--space-8); font-size: var(--fs-h4); line-height: 1.3; }
 .pillar p { color: var(--color-ardesia); }
-/* Variante della home: da 1024px il titolo sta da solo sulla prima riga e i punti a destra partono con il testo
-   (stessa distanza dal titolo della colonna di sinistra); l'ultima riga elastica assorbe l'altezza in più
-   dei punti, così tra i paragrafi a sinistra resta lo stesso spazio */
 @media (min-width: 1024px) {
   .split--dal-testo { row-gap: var(--space-24); grid-template-rows: auto auto auto 1fr; }
   .split--dal-testo > .split__a { display: contents; }
@@ -1022,13 +926,9 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .split--dal-testo > .split__a > :nth-child(2) { grid-row: 2; }
   .split--dal-testo > .split__a > :nth-child(3) { grid-row: 3; }
   .split--dal-testo > .split__b { grid-row: 2 / -1; }
-  /* La prima riga di punti non ha il filetto sopra: il titolo del punto sta sulla stessa linea di base della prima
-     riga del testo a sinistra (Inter e Inter Tight: ascendente 0,969, ingombro 1,211; interlinea 1,55 e 1,3) */
   .split--dal-testo .pillar:nth-child(-n + 2) { border-top: 0; padding-top: calc(var(--fs-lead) * 1.1383 - var(--fs-h4) * 1.0133); }
 }
 
-/* 7.3 Aree prodotto: griglia divisa dal motivo telaio (linee 1px brand tra le tessere).
-   Bordi sulle tessere e non sfondo nel gap: niente filetti spuri con scale di schermo frazionarie. */
 .areas { display: grid; }
 .area + .area { border-top: 1px solid var(--color-brand); }
 .area {
@@ -1050,9 +950,7 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   text-decoration-thickness: 1px;
   text-underline-offset: 5px;
 }
-/* L'intera tessera è cliccabile, il nome del link resta breve */
 .area__link::after, .work__link::after, .news__link::after { content: ""; position: absolute; inset: 0; }
-/* Effetti al passaggio del mouse solo dove il mouse c'è: sui telefoni non restano attivi dopo il tocco */
 @media (hover: hover) {
   .area:hover .area__link, .work:hover .work__link, .news__item:hover .news__link { color: var(--color-brand-dark); text-decoration-line: underline; }
 }
@@ -1073,7 +971,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .area__media { grid-row: auto; margin-bottom: var(--space-16); }
   .area__name { font-size: var(--fs-h3); }
 }
-/* Home: 7 aree prodotto + una casella di contatto, su 2 colonne (tablet) e 4 (desktop): righe sempre complete */
 @media (min-width: 768px) {
   .areas.areas--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .areas.areas--4 .area { border-top: 1px solid var(--color-brand); border-left: 0; }
@@ -1091,7 +988,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
 .area--cta p { color: var(--color-ardesia); font-size: var(--fs-small); }
 @media (min-width: 768px) { .area--cta { padding: var(--space-32) var(--space-24); } .area--cta .area__name { font-size: var(--fs-h3); } }
 
-/* 7.5 Come lavoriamo: sei fasi numerate in una griglia a partizioni */
 .steps { display: grid; counter-reset: fase; }
 .step + .step { border-top: 1px solid var(--color-brand); }
 .step {
@@ -1126,7 +1022,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .step:not(:nth-child(3n+1)) { border-left: 1px solid var(--color-brand); }
 }
 
-/* 7.6 Realizzazioni: un progetto grande (7 colonne) e due piccoli (5 colonne) */
 .works { display: grid; gap: var(--space-48) var(--gutter); }
 .work { position: relative; display: grid; align-content: start; gap: var(--space-16); }
 .work__media { overflow: hidden; }
@@ -1138,13 +1033,11 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .works { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .work--main { grid-column: 1 / -1; }
 }
-/* Tre realizzazioni affiancate, tutte in formato orizzontale 3:2 */
 @media (min-width: 1024px) {
   .works { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .work--main { grid-column: auto; }
 }
 
-/* 7.7 Le due sedi: introduzione su 4 colonne, sedi su 4 + 4 */
 .sedi { row-gap: var(--space-48); }
 .sede { display: grid; align-content: start; gap: var(--space-16); }
 .sede__media > * { aspect-ratio: 3 / 2; }
@@ -1160,7 +1053,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
 @media (min-width: 768px) { .sede { grid-column: span 4; } }
 @media (min-width: 1024px) { .sedi__head { grid-column: 1 / span 4; } }
 
-/* 7.8 Bonus e finanziamenti */
 .bonus { row-gap: var(--space-48); }
 .bonus__list > li { display: grid; gap: var(--space-8); padding-block: var(--space-24); border-top: 1px solid var(--color-line-calce); }
 .bonus__list > li:last-child { border-bottom: 1px solid var(--color-line-calce); }
@@ -1173,7 +1065,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .bonus__list { grid-column: 6 / -1; }
 }
 
-/* 7.9 Ultime news */
 .news { display: grid; column-gap: var(--gutter); }
 @media (min-width: 768px) { .news { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .news__item {
@@ -1189,7 +1080,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
 .news__media { overflow: hidden; margin-bottom: var(--space-4); }
 .news__media > * { aspect-ratio: 3 / 2; transition: transform var(--dur-zoom) var(--ease); }
 
-/* 7.10 Fascia finale su inchiostro, composizione speculare all'hero */
 .cta-band { padding-block: var(--section-space); background: var(--color-brand-dark); color: #FFFFFF; }
 .cta-band__inner { row-gap: var(--space-32); }
 .cta-band h2 { color: #FFFFFF; font-size: var(--fs-h1); line-height: 1.08; letter-spacing: -0.02em; }
@@ -1200,9 +1090,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .cta-band__aside { grid-column: 9 / -1; align-self: end; }
 }
 
-/* =====================================================================
-   8. FOOTER
-   ===================================================================== */
 .footer { padding-bottom: var(--space-32); background: var(--color-ink); color: #FFFFFF; font-size: 0.9375rem; }
 .footer a { color: #FFFFFF; text-decoration: none; }
 .footer a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
@@ -1225,7 +1112,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
 .footer__sede address, .footer__sede p { color: var(--color-on-ink-muted); }
 .footer__sede a { display: inline-flex; align-items: center; min-height: 24px; color: #FFFFFF; }
 .footer__sedi > p > a { display: inline-flex; align-items: center; min-height: 24px; }
-/* Schermi touch: area di tocco di almeno 44px per i link brevi, senza cambiare l'impaginazione */
 @media (pointer: coarse) {
   .footer__sede a, .footer__sedi > p > a { padding-block: 10px; margin-block: -10px; }
   .rows h3 a, .sede__info dd a { padding-block: 11px; }
@@ -1254,11 +1140,9 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   font: inherit;
 }
 .footer__legal button:hover { color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; }
-/* Credito di chi ha realizzato il sito: sotto la riga legale, col logo */
 .footer__credit { grid-column: 1 / -1; }
 .footer__legal .footer__credit a { gap: var(--space-8); }
 .footer__credit img { flex: none; }
-/* Telefono: sedi a tutta larghezza, Prodotti e Azienda affiancati, Seguici sotto Azienda */
 @media (max-width: 767.98px) {
   .footer { padding-bottom: var(--space-16); }
   .footer__top { padding-block: var(--space-32) var(--space-24); }
@@ -1277,12 +1161,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
   .footer__legal ul { justify-content: flex-end; }
 }
 
-/* =====================================================================
-   9. PULSANTE PREFERENZE COOKIE
-   Piccolo e chiaro, poco sopra il pulsante dell'accessibilità (assets/accessibilita.css), con lo stesso
-   aspetto. Riapre il banner; sparisce mentre il banner è aperto e, come l'altro, si ritira
-   mentre si scende nella pagina (classe fab-giu su <html>, messa da assets/accessibilita.js).
-   ===================================================================== */
 .cookie-fab {
   position: fixed;
   right: 16px;
@@ -1309,7 +1187,6 @@ html:not(.js) .hero__slide:not(:first-child) { display: none; }
 .cookie-fab .icon { width: 20px; height: 20px; }
 .menu-open .cookie-fab, body:has(.cookie:not([hidden])) .cookie-fab { display: none; }
 html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3d(0, 8px, 0); pointer-events: none; }
-/* Pagine dei progetti: si alza col pulsante dell'accessibilità quando compare la barra delle sezioni */
 @media (min-width: 768px) {
   body:has(.pnav.is-visible) .cookie-fab { bottom: calc(52px + 16px + 40px + 6px); }
 }
@@ -1319,9 +1196,6 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (forced-colors: active) { .cookie-fab { border: 2px solid ButtonText; } }
 @media print { .cookie-fab { display: none !important; } }
 
-/* =====================================================================
-   10. DIALOG DEL PREVENTIVATORE
-   ===================================================================== */
 .qd {
   width: 100%; max-width: 100%;
   height: 100%; max-height: 100%;
@@ -1337,7 +1211,7 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 @media (min-width: 768px) {
   .qd {
     width: min(100% - 48px, 760px);
-    height: fit-content; /* il dialog modale ha inset: 0: con height auto si allungherebbe fino al massimo */
+    height: fit-content;
     max-height: min(100% - 48px, 880px);
     margin: auto;
     border-radius: var(--radius);
@@ -1383,7 +1257,6 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
   border-top: 1px solid var(--color-line);
 }
 .qd__foot [data-next] { margin-left: auto; }
-/* Campo trappola contro lo spam: fuori dallo schermo, escluso da tastiera e lettori */
 .qd__hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .qd__sum { padding-block: var(--space-16); border-top: 1px solid var(--color-line); }
 .qd__sum-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); }
@@ -1398,9 +1271,6 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 .qd__next li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); align-items: baseline; counter-increment: dopo; }
 .qd__next li::before { content: counter(dopo); color: var(--color-brand); font: 500 1.5rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
 
-/* =====================================================================
-   11. BANNER COOKIE (attivo, COOKIE_BANNER_ENABLED = true)
-   ===================================================================== */
 .cookie {
   position: fixed;
   right: 0; bottom: 0; left: 0;
@@ -1415,7 +1285,6 @@ html.fab-giu .cookie-fab:not(:focus-visible) { opacity: 0; transform: translate3
 .cookie__inner { position: relative; display: grid; gap: var(--space-16); padding-block: var(--space-24) calc(var(--space-24) + env(safe-area-inset-bottom)); }
 .cookie h2 { padding-right: 48px; font-size: var(--fs-h4); line-height: 1.3; }
 .cookie p { font-size: var(--fs-small); }
-/* Preferenze: una riga per categoria, tutta la riga è cliccabile */
 .cookie__prefs { display: grid; border-top: 1px solid var(--color-line); }
 .cookie__cat { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-16); min-height: 64px; padding-block: var(--space-12); border-bottom: 1px solid var(--color-line); }
 label.cookie__cat { cursor: pointer; }
@@ -1452,7 +1321,6 @@ label.cookie__cat { cursor: pointer; }
   background: none;
   color: var(--color-ink);
 }
-/* Telefono: Rifiuta e Accetta affiancati e uguali, Personalizza come link sotto */
 @media (max-width: 767.98px) {
   .cookie__inner { gap: var(--space-12); padding-top: var(--space-16); }
   .cookie h2 { padding-top: 10px; }
@@ -1463,10 +1331,6 @@ label.cookie__cat { cursor: pointer; }
   .cookie__more { justify-self: center; }
 }
 
-/* =====================================================================
-   12. MOVIMENTO E REDUCED MOTION
-   Nessuna animazione all'apertura della pagina: la foto dell'hero compare subito.
-   ===================================================================== */
 @view-transition { navigation: auto; }
 ::view-transition-old(root),
 ::view-transition-new(root) { animation-duration: 200ms; animation-timing-function: var(--ease); }
@@ -1481,26 +1345,17 @@ label.cookie__cat { cursor: pointer; }
     transition-duration: 1ms !important;
   }
 }
-/* Foto al passaggio del mouse (solo dove c'è un mouse): la foto si avvicina lentamente dentro il riquadro e
-   all'uscita torna indietro più in fretta. Solo transform, niente con movimento ridotto o "Ferma le animazioni". */
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   html:not(.a11y-fermo) .area:hover .area__media > *, html:not(.a11y-fermo) .work:hover .work__media > *,
   html:not(.a11y-fermo) .news__item:hover .news__media > * { transform: scale(1.06); transition: transform 1100ms var(--ease-out); }
 }
 @supports selector(:has(a)) {
-  /* Card dei progetti: foto e titolo reagiscono insieme, da qualunque dei due si passi */
   @media (hover: hover) {
     .pcard:has(.pcard__media:hover) .pcard__title a { text-decoration-line: underline; }
   }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   }
 }
-/* Movimento della pagina: apertura e comparsa allo scroll (script 12).
-   Regole comuni: solo opacità e transform, che il browser anima senza ricalcolare la pagina; l'opacità arriva
-   prima del movimento, così ogni pezzo è già leggibile mentre si assesta; sul telefono distanze e tempi più corti.
-   Regia: dentro ogni sezione i pezzi entrano in ordine di lettura (riga per riga, da sinistra) con un passo
-   regolare, che lo script mantiene anche quando entrano mentre si scorre (ritardo in --rv-d). Il filetto dei
-   titoli si disegna da sinistra subito dopo il titolo; le foto nei riquadri partono appena ingrandite e si assestano. */
 :root { --rv-y: 16px; --rv-t: 760ms; --rv-o: 520ms; --rv-zoom: 1.05; --rv-zoom-t: 1200ms; }
 @media (min-width: 1024px) { :root { --rv-y: 26px; --rv-t: 980ms; --rv-o: 640ms; --rv-zoom: 1.07; --rv-zoom-t: 1500ms; } }
 .rv { opacity: 0; transform: translate3d(0, var(--rv-y), 0); will-change: opacity, transform; }
@@ -1511,9 +1366,6 @@ label.cookie__cat { cursor: pointer; }
 .rv.rv--in :is(.area__media, .work__media, .news__media) > *, .rv.rv--in.model__media > * { transform: none; transition: transform var(--rv-zoom-t) var(--ease-out) var(--rv-d, 0ms); }
 html.a11y-fermo .rv, html.a11y-fermo .rv.attach::before { opacity: 1; transform: none; }
 html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, html.a11y-fermo .rv.model__media > *, html.a11y-fermo .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
-/* Partizioni (griglie e liste divise da filetti, come le aree prodotto e le fasi di lavoro): la tessera resta
-   ferma e la griglia emerge, i filetti passano piano da trasparenti al loro colore; il contenuto sale subito dopo,
-   come nel resto della pagina. Solo colori e opacità: nessun filetto si muove. */
 :root { --rv-l: 1000ms; --rv-l-dopo: 120ms; }
 @media (min-width: 1024px) { :root { --rv-l: 1400ms; --rv-l-dopo: 160ms; } }
 @media screen {
@@ -1523,9 +1375,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   html:not(.a11y-fermo) .rv.rv--linee > *, html:not(.a11y-fermo) .rv.rv--linee::before { opacity: 0; transform: translate3d(0, var(--rv-y), 0); }
   html:not(.a11y-fermo) .rv.rv--linee.rv--in > *, html:not(.a11y-fermo) .rv.rv--linee.rv--in::before { opacity: 1; transform: none; transition: opacity var(--rv-o) cubic-bezier(0.33, 1, 0.68, 1) calc(var(--rv-d, 0ms) + var(--rv-l-dopo)), transform var(--rv-t) var(--ease-out) calc(var(--rv-d, 0ms) + var(--rv-l-dopo)); }
 }
-/* Apertura: percorso, titolo e sottotitolo della testata (e la scritta sulla foto della home) entrano in sequenza
-   appena la pagina si apre, senza script e quindi senza lampi; la foto della testata si assesta solo con il
-   transform, così resta visibile da subito. */
 @keyframes rv-su { from { opacity: 0; transform: translate3d(0, var(--rv-y), 0); } }
 @keyframes rv-assesta { from { transform: scale(1.04); } }
 @media (prefers-reduced-motion: no-preference) {
@@ -1541,11 +1390,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .rv { opacity: 1; transform: none; }
   .rv.attach::before, .rv :is(.area__media, .work__media, .news__media, .pcard__media) > *, .rv.model__media > *, .rv:is(.seq, .pgallery > li) a > .media { transform: none; }
 }
-/* =====================================================================
-   13. PAGINE INTERNE
-   Percorso, testata di pagina, dati, elenchi a righe, persone.
-   Voce attiva del menu: data-current sulla voce di primo livello.
-   ===================================================================== */
 .breadcrumb { padding-top: clamp(16px, 3vw, 40px); color: var(--color-ardesia); font-size: var(--fs-small); }
 .breadcrumb ol { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-8); }
 .breadcrumb li { display: inline-flex; align-items: center; gap: var(--space-8); }
@@ -1568,10 +1412,8 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .page-head__media > * { aspect-ratio: 21 / 9; }
   .page-head__media--16x9 > * { aspect-ratio: 16 / 9; }
 }
-/* Copertina intera: la foto con le sue proporzioni, senza tagli (copertina.intera in progetti.json) */
 .page-head__media--intera > * { aspect-ratio: auto; }
 .areas--wide .area__media > * { aspect-ratio: 3 / 2; }
-/* Dati di attività: numeri statici in una griglia a partizioni 3x3 */
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .fact { display: grid; align-content: start; gap: var(--space-8); padding: var(--space-24) var(--space-12) var(--space-24) 0; }
 .fact:nth-child(n+4) { border-top: 1px solid var(--color-brand); }
@@ -1579,7 +1421,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .fact__num { color: var(--color-brand); font: 500 clamp(1.5rem, 1rem + 2.4vw, 3rem)/1 var(--font-display); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
 .fact__label { color: var(--color-ardesia); font-size: var(--fs-small); line-height: 1.4; }
 @media (min-width: 768px) { .fact { padding: var(--space-32) var(--space-24) var(--space-32) 0; } .fact:not(:nth-child(3n+1)) { padding-left: var(--space-24); } }
-/* Otto dati: 2 colonne sul telefono, 4 da 768px, sempre righe complete */
 .facts.facts--8 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .facts.facts--8 .fact { padding-left: 0; border-top: 0; border-left: 0; }
 .facts.facts--8 .fact:nth-child(n+3) { border-top: 1px solid var(--color-brand); }
@@ -1591,7 +1432,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .facts.facts--8 .fact:nth-child(even) { padding-left: 0; border-left: 0; }
   .facts.facts--8 .fact:not(:nth-child(4n+1)) { padding-left: var(--space-24); border-left: 1px solid var(--color-brand); }
 }
-/* Elenco a righe: titolo e descrizione affiancati da 768px */
 .rows > li { display: grid; gap: var(--space-8); padding-block: var(--space-24); border-top: 1px solid var(--color-line); }
 .rows > li:last-child { border-bottom: 1px solid var(--color-line); }
 .section--calce .rows > li { border-color: var(--color-line-calce); }
@@ -1599,7 +1439,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .rows p { color: var(--color-ardesia); }
 @media (min-width: 768px) { .rows > li { grid-template-columns: 5fr 7fr; align-items: baseline; column-gap: var(--gutter); } }
 .prose { display: grid; gap: var(--space-16); align-content: start; }
-/* Persone: ritratti rettangolari 4:5, mai ritagliati a cerchio */
 .people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-32) var(--gutter); }
 @media (min-width: 768px) { .people { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { .people { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
@@ -1607,13 +1446,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .person .media { aspect-ratio: 4 / 5; margin-bottom: var(--space-8); }
 .person__name { font-size: var(--fs-h4); line-height: 1.3; }
 .person__role { color: var(--color-ardesia); font-size: var(--fs-small); line-height: 1.4; }
-/* Loghi dei partner: griglia a partizioni, loghi a colori a pari peso visivo
-   (larghezza e altezza di ogni logo nel markup, calcolate su forma e densità del disegno).
-   18 marchi: righe complete a 2, 3 e 6 colonne. */
 .partners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--color-line); border-left: 1px solid var(--color-line); }
 .partner { display: grid; place-items: center; min-height: 88px; padding: var(--space-16); border-right: 1px solid var(--color-line); border-bottom: 1px solid var(--color-line); text-align: center; }
 .partner img { max-width: 100%; height: auto; }
-/* Loghi cliccabili: tutta la cella porta alla famiglia di prodotto del marchio */
 .partner { position: relative; }
 .partner__link::after { content: ""; position: absolute; inset: 0; }
 .partner__link:focus-visible { outline: none; }
@@ -1622,21 +1457,16 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 @media (min-width: 480px) { .partners { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { .partners { grid-template-columns: repeat(6, minmax(0, 1fr)); } .partner { min-height: 120px; } }
 .partners-block { margin-top: clamp(48px, 6vw, 88px); }
-/* Sponsorizzazioni: logo a colori pieni, centrato, prima dell'elenco delle aziende partner */
 .sponsor { display: grid; justify-items: center; gap: var(--space-16); margin-bottom: clamp(40px, 5vw, 64px); text-align: center; }
 .sponsor h3, .partners-block .sponsor h3 { margin-bottom: 0; font-size: var(--fs-h4); line-height: 1.3; }
 .sponsor img { display: block; max-width: 100%; height: auto; }
-/* Logo Bologna FC cliccabile, porta alla pagina dello sport: al passaggio del mouse si ingrandisce appena */
 .sponsor__link { display: block; transition: transform 300ms var(--ease); }
 .sponsor__link:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 6px; }
 @media (hover: hover) { .sponsor__link:hover { transform: scale(1.05); } }
 .partners-block h3 { margin-bottom: var(--space-24); font-size: var(--fs-h4); line-height: 1.3; }
-/* Marchi nella testata di pagina: loghi a colori, accanto all'etichetta */
 .brandline { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-12) var(--space-24); }
 .brandline__label { color: var(--color-ardesia); font-size: var(--fs-small); }
 .brandline img { display: block; height: auto; }
-/* Galleria di ispirazione: foto 4:5 con didascalia. Con --lead la prima foto occupa due colonne
-   e prende l'altezza della riga (cornice .gallery__frame): 5 foto chiudono righe complete a 2 e a 3 colonne. */
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-24) var(--gutter); }
 @media (min-width: 1024px) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .gallery figure { display: grid; align-content: start; gap: var(--space-8); margin: 0; }
@@ -1648,25 +1478,20 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .gallery__frame .media { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
 .gallery figcaption, .masonry figcaption { color: var(--color-ardesia); font-size: var(--fs-small); line-height: 1.4; }
 .detrazioni__note { max-width: 72ch; margin-top: var(--space-32); color: var(--color-ardesia); }
-/* Tre dati con etichette lunghe: sotto i 768px uno per riga, numero accanto all'etichetta */
 @media (max-width: 767.98px) {
   .facts--3 { grid-template-columns: 1fr; }
   .facts--3 .fact { grid-template-columns: 5.5rem minmax(0, 1fr); align-items: baseline; column-gap: var(--space-16); padding: var(--space-16) 0; }
   .facts--3 .fact:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; border-top: 1px solid var(--color-brand); }
 }
-/* Realizzazioni: galleria a colonne che rispetta il formato di ogni foto, senza ritagli */
 .masonry { columns: 2; column-gap: var(--space-16); }
 @media (min-width: 1024px) { .masonry { columns: 3; column-gap: var(--gutter); } }
 .masonry > li { break-inside: avoid; margin-bottom: var(--space-16); }
 @media (min-width: 1024px) { .masonry > li { margin-bottom: var(--gutter); } }
 .masonry .media { width: 100%; height: auto; }
 .masonry figure { display: grid; gap: var(--space-8); }
-/* Due tessere affiancate nella griglia a partizioni */
 @media (min-width: 768px) { .areas--two { grid-template-columns: repeat(2, minmax(0, 1fr)); } .areas--two .area:nth-child(-n+2) { border-top: 0; } }
-/* Foto nel modello senza ritaglio: manifesti e grafiche con testo */
 .model__media.model__media--free > * { aspect-ratio: auto; }
 .clubs { margin-top: clamp(32px, 4vw, 56px); }
-/* News: elenco con filtri per categoria (radio e :has, senza script) e pagina articolo */
 .news-filter { display: flex; flex-wrap: wrap; gap: var(--space-8); margin: 0 0 clamp(32px, 4vw, 48px); padding: 0; border: 0; }
 .news-filter legend { margin-bottom: var(--space-12); color: var(--color-ardesia); font-size: var(--fs-small); }
 .news-filter input { position: absolute; opacity: 0; pointer-events: none; }
@@ -1704,7 +1529,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .table-wrap { overflow-x: auto; }
 .table-wrap table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }
 .table-wrap td, .table-wrap th { padding: var(--space-12); border: 1px solid var(--color-line); text-align: left; vertical-align: top; }
-/* Tabelle a schede: sotto i 600px ogni riga diventa un blocco, etichette da data-label */
 @media (max-width: 599.98px) {
   .table-wrap--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .table-wrap--stack tr { display: block; border: 1px solid var(--color-line); }
@@ -1716,9 +1540,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 }
 .article__notice { padding: var(--space-16) var(--space-24); border-left: 2px solid var(--color-brand); background: var(--color-calce); }
 .article__foot { display: flex; flex-wrap: wrap; gap: var(--space-16) var(--space-32); padding-bottom: clamp(40px, 6vw, 80px); }
-/* Indice degli articoli lunghi (script 11). Sul telefono e sui tablet è un riquadro richiudibile in cima
-   all'articolo, sotto la copertina; da 1200 px sta nella fascia a destra della colonna di lettura, sempre aperto
-   e fermo sotto l'header mentre si scorre. In entrambi i casi segna la sezione che si sta leggendo. */
 .toc { max-width: 72ch; margin-top: var(--space-32); border-block: 1px solid var(--color-line); }
 .toc + .article__body { padding-top: var(--space-32); }
 .toc__title { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); min-height: 48px; color: var(--color-ink); font-size: var(--fs-small); font-weight: 600; list-style: none; cursor: pointer; }
@@ -1742,24 +1563,18 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .toc__list a { display: block; min-height: 0; }
 }
 @media print { .toc { display: none; } }
-/* Moduli nelle pagine: contatti e candidature */
 .contact-form { max-width: 560px; }
 .field__opt { color: var(--color-ardesia); font-weight: 400; }
 .split__b > .sede__info { margin-top: 0; }
-/* Due colonne nella griglia a partizioni: linee tra colonne pari e dispari e tra le righe */
 @media (min-width: 768px) {
   .areas--two .area:nth-child(odd) { border-left: 0; }
   .areas--two .area:nth-child(even) { border-left: 1px solid var(--color-brand); }
   .areas--two .area:nth-child(n+3) { border-top: 1px solid var(--color-brand); }
 }
-/* Tessere quadrate: prodotti su fondo uniforme, senza ritagli */
 .areas--square .area__media > * { aspect-ratio: 1 / 1; }
-/* Modelli di prodotto: marchio, nome e foto a sinistra, testo e caratteristiche a destra */
 .model__brand { justify-self: start; }
 .model__media { overflow: hidden; }
 .model__media > * { aspect-ratio: 4 / 3; }
-/* Schede con la foto sotto il titolo: da 1024px tag, titolo e foto diventano righe della griglia,
-   così il testo a destra si centra sull'altezza della foto e non parte più dal tag */
 @media (min-width: 1024px) {
   .split:has(> .split__a > .model__media:last-child) { row-gap: var(--space-24); }
   .split__a:has(> .model__media:last-child) { display: contents; }
@@ -1775,7 +1590,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .section--calce .model__media .media--product { mix-blend-mode: normal; }
 .feats { display: grid; column-gap: var(--gutter); }
 .feats li { padding-block: var(--space-12); border-top: 1px solid var(--color-line); }
-/* Quadratino del colore del logo davanti a ogni caratteristica */
 .feats li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 10px; vertical-align: 0.15em; background: var(--color-brand); }
 .feats li:last-child { border-bottom: 1px solid var(--color-line); }
 .section--calce .feats li { border-color: var(--color-line-calce); }
@@ -1790,14 +1604,10 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 @media (max-width: 1199.98px) {
   .js .nav__item[data-current] > .nav__link { color: var(--color-brand); }
 }
-/* 13.x Realizzazioni. Impaginazione ispirata alle pagine progetti di Viabizzuno: griglia regolare di card con
-   scheda tecnica apribile, barra dei filtri tra due filetti, pagina progetto con scheda "dettagli", testo stretto
-   accanto a una foto grande, sequenza di foto a tutta larghezza e a coppie, barra delle sezioni in basso. */
 .todo { display: inline-block; padding: 0 6px; border: 1px dashed var(--color-line-strong); border-radius: var(--radius); color: var(--color-ardesia); font-size: var(--fs-small); font-style: italic; font-weight: 400; }
 .todo--block { display: block; padding: var(--space-16); }
 .intro-cols { display: grid; gap: var(--space-16); color: var(--color-ardesia); }
 .intro-cols .lead { color: var(--color-ink); }
-/* Barra dei filtri: voci come testo, quella attiva sottolineata nel colore del logo */
 .filters { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-32); margin-bottom: clamp(32px, 4vw, 56px); border-top: 1px solid var(--color-ink); border-bottom: 1px solid var(--color-line); }
 .filters[hidden] { display: none; }
 .filters__group { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-4); }
@@ -1808,7 +1618,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .chip[aria-pressed="true"] { color: var(--color-ink); text-decoration: underline 2px var(--color-brand); }
 .chip:focus-visible { outline: 2px solid var(--color-brand); outline-offset: -2px; }
 .filters__status { display: flex; align-items: center; min-height: 48px; margin-left: auto; color: var(--color-ardesia); font-size: var(--fs-small); }
-.filters__status:only-child { margin-left: 0; } /* nessun gruppo da filtrare: resta solo il conteggio */
+.filters__status:only-child { margin-left: 0; }
 @media (max-width: 767.98px) {
   .filters { display: grid; }
   .filters__group { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(-1 * var(--container-pad)); padding-inline: var(--container-pad); border-bottom: 1px solid var(--color-line); scrollbar-width: none; }
@@ -1816,14 +1626,13 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .filters__label, .chip { flex: none; }
   .filters__status { min-height: 0; margin: 0; padding-block: var(--space-12); }
 }
-/* Griglia regolare di card: foto 4:3, titolo ed etichetta, "Dettagli" apribile */
 .pgrid { display: grid; gap: clamp(40px, 5vw, 64px) var(--gutter); }
 @media (min-width: 768px) { .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { .pgrid:not(.pgrid--two) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .pcard { display: grid; align-content: start; }
 .pcard[hidden] { display: none; }
 .pcard__media { display: block; overflow: hidden; margin-bottom: var(--space-16); background: var(--color-calce); }
-.pcard__media .media { aspect-ratio: 4 / 3; } /* foto dei progetti: mai ingrandite */
+.pcard__media .media { aspect-ratio: 4 / 3; }
 .pgrid--two .pcard__media .media { aspect-ratio: 3 / 2; }
 .pcard__head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-12); padding-bottom: var(--space-12); border-bottom: 1px solid var(--color-ink); }
 .pcard__title { font: 600 1.0625rem/1.3 var(--font-display); }
@@ -1848,11 +1657,9 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .specs a { color: var(--color-brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .projects__more { display: flex; justify-content: center; margin-top: clamp(40px, 5vw, 64px); }
 .projects__empty { display: grid; justify-items: start; gap: var(--space-16); padding: var(--space-32) 0; }
-/* Pagina progetto: titolo ed etichette, foto d'apertura 16:9 */
 .project-head__row { row-gap: var(--space-16); }
 .project-head__tags { display: flex; flex-wrap: wrap; gap: var(--space-8); }
 @media (min-width: 1024px) { .project-head__tags { grid-column: 8 / -1; align-self: end; justify-content: flex-end; } }
-/* Scheda "dettagli": tabella su due colonne tra filetti */
 .credits { row-gap: var(--space-16); }
 .credits__title { font-size: var(--fs-h3); }
 .specs--credits { margin: 0; border-bottom: 1px solid var(--color-line); font-size: var(--fs-body); }
@@ -1863,29 +1670,27 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   .specs--credits { grid-column: 5 / -1; }
   .specs--credits > div { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
 }
-/* Il progetto: testo stretto a sinistra, che resta in vista, e foto grande a destra */
 .story-intro { row-gap: var(--space-32); align-items: start; }
 .story-intro__text h2 { margin-bottom: var(--space-8); font-size: var(--fs-h3); }
 .story-intro__text h3 { margin-top: var(--space-24); color: var(--color-ardesia); font-size: var(--fs-small); font-weight: 600; letter-spacing: 0.02em; }
 .story-intro__media, .story-intro__before { display: grid; gap: var(--space-8); margin: 0; }
 .story-intro__media .media { aspect-ratio: 4 / 5; }
-.story-intro__media--wide .media { aspect-ratio: auto; } /* foto orizzontale: intera, senza ritaglio né ingrandimento */
+.story-intro__media--wide .media { aspect-ratio: auto; }
 @media (min-width: 1024px) {
   .story-intro__text { grid-column: 1 / span 4; position: sticky; top: calc(var(--header-h) + var(--space-24)); }
   .story-intro__media { grid-column: 6 / -1; }
 }
-/* Sequenza di foto: a tutta larghezza, a coppie, a metà destra. Ogni foto si apre a schermo intero. */
 .sequence { display: grid; gap: clamp(32px, 5vw, 80px); }
 .seq figure, .pgallery figure { display: grid; gap: var(--space-8); margin: 0; }
 .seq a, .pgallery a { display: block; overflow: hidden; cursor: zoom-in; }
-:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; } /* copertina e foto del testo: si aprono nel carosello */
+:is(.page-head__media, .story-intro__media) > a { display: block; overflow: hidden; cursor: zoom-in; }
 .page-head__media > a > .media { height: 100%; }
 .seq a:focus-visible, .pgallery a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
 .seq--full .media { aspect-ratio: 16 / 9; }
 .seq--pair, .seq--half { display: grid; gap: var(--gutter); }
 .seq--pair .media, .seq--half .media { aspect-ratio: 4 / 3; }
 .seq--tall .media { aspect-ratio: 4 / 5; }
-.sequence--intere .media { aspect-ratio: auto; } /* foto_intere: ogni foto con le sue proporzioni, mai tagliata in altezza */
+.sequence--intere .media { aspect-ratio: auto; }
 @media (min-width: 768px) {
   .seq--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq--half { width: calc((100% - var(--gutter)) / 2); margin-left: auto; }
@@ -1894,7 +1699,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .pgallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-24) var(--gutter); }
 @media (min-width: 1024px) { .pgallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .pgallery .media { aspect-ratio: 4 / 3; }
-/* Barra delle sezioni del progetto, fissa in basso da 768px (sotto c'è già la barra mobile) */
 .pnav { display: none; }
 @media (min-width: 768px) {
   .pnav { position: fixed; right: 0; bottom: 0; left: 0; z-index: 30; display: block; border-top: 1px solid var(--color-line); background: rgba(255, 255, 255, 0.96); transition: transform var(--dur-ui) var(--ease); }
@@ -1910,7 +1714,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   body:has(.pnav) { padding-bottom: 52px; }
 }
 @media (prefers-reduced-motion: reduce) { .pnav { transition: none; } }
-/* Confronto prima/dopo */
 .compare { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: var(--color-calce); --pos: 50%; }
 .compare > img, .compare__before > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .compare__before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
@@ -1923,27 +1726,22 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 .compare__label { position: absolute; top: var(--space-12); z-index: 1; padding: 2px 8px; border-radius: var(--radius); background: rgba(17, 46, 46, 0.8); color: #FFFFFF; font: 500 var(--fs-tag)/1.3 var(--font-text); pointer-events: none; }
 .compare__label--before { left: var(--space-12); }
 .compare__label--after { right: var(--space-12); }
-/* Risultato e testimonianza */
 @media (min-width: 1024px) { .pillars--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .result__quote { max-width: 52rem; margin-top: clamp(32px, 4vw, 56px); }
 .quote { margin: 0; padding-left: var(--space-24); border-left: 2px solid var(--color-brand); }
 .quote p { font: 400 var(--fs-h4)/1.45 var(--font-display); }
 .quote footer { margin-top: var(--space-12); color: var(--color-ardesia); font-size: var(--fs-small); }
-/* Galleria a schermo intero */
 .lightbox { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: #0E1A1A; color: #FFFFFF; }
 .lightbox[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 .lightbox::backdrop { background: #0E1A1A; }
 .lightbox__bar, .lightbox__foot { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); padding: var(--space-12) var(--space-16); }
 .lightbox__count { font-size: var(--fs-small); font-variant-numeric: tabular-nums; }
-/* flex e non grid: così max-height: 100% si misura sull'altezza disponibile e la foto intera sta nello schermo, senza scorrere */
 .lightbox__figure { display: flex; align-items: center; justify-content: center; min-height: 0; margin: 0; padding: 0 var(--space-16); overflow: hidden; }
 .lightbox__img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 .lightbox__caption { flex: 1; color: rgba(255, 255, 255, 0.85); font-size: var(--fs-small); line-height: 1.4; text-align: center; }
 .lightbox__btn { display: inline-grid; flex: none; place-items: center; width: 48px; height: 48px; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: var(--radius); background: transparent; color: #FFFFFF; cursor: pointer; }
 .lightbox__btn:hover { border-color: #FFFFFF; }
 .lightbox__btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
-/* Dentro l'Atelier: griglia a righe regolari come a Castenaso, sei foto orizzontali che finiscono dritte
-   sia a 2 colonne (telefono, tablet) sia a 3 (desktop). */
 .masonry.masonry--griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: var(--space-16); columns: auto; }
 @media (min-width: 1024px) { .masonry.masonry--griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
 .masonry--griglia > li { margin-bottom: 0; }
@@ -1957,7 +1755,7 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 <body>
 <a class="skip-link" href="#main">Vai al contenuto</a>
 
-<!-- Icone: SVG inline ricavati da Lucide (licenza ISC). Tratto 1.5 e currentColor impostati dalla classe .icon -->
+<!-- Icone: Lucide (licenza ISC) -->
 <svg class="sprite" aria-hidden="true">
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
@@ -1970,22 +1768,14 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
-  <!-- Logo ufficiale fornito dal cliente il 2026-10-09 (PNG #3B7677, ante a spigolo vivo), vettorializzato in /assets/img/logo-infissi-group.svg; colore dalla classe .logo -->
   <symbol id="logo" viewBox="0 0 1484 530"><path d="M0 0L225 56L225 474L0 530ZM250 56L475 0L475 530L250 474ZM618.2 449C606.9 446.4 596.3 441.1 589 434.4C585.7 431.3 583 428.2 583 427.5C583 426.5 595.6 420 597.5 420C597.7 420 600.1 422.2 602.7 424.8C611.9 434 623.9 438 642 438C665.7 438 680.9 430.7 685.5 417.1C687.2 412.1 687.7 379 686.1 379C685.6 379 684.2 380.5 683.1 382.4C678 390.6 664.5 398.8 652.5 401.1C642.8 402.9 624 401.7 615.1 398.6C597.4 392.4 585.4 381 579.2 364.2C575.8 355 575 338.5 577.4 327.6C582.5 304.8 599.7 287.7 622.7 282.6C637.2 279.4 655.2 281 666.2 286.6C672 289.5 681 297.6 684.1 302.7C685.2 304.5 686.6 305.8 687.1 305.4C687.6 305.1 688 299.7 688 293.4L688 282L697 282L706.1 282L705.8 349.2L705.5 416.5L703.2 422.2C697.5 436.3 682.6 446.2 661.6 449.9C651.8 451.7 627.8 451.1 618.2 449ZM1354 365.5L1354 282L1363 282L1372 282L1372 294C1372 300.6 1372.4 306 1372.9 306C1373.4 306 1374.8 304.5 1375.9 302.7C1379 297.7 1388 289.5 1393.7 286.7C1401.3 282.8 1409.7 281 1420.4 281C1451.3 281 1474.2 297.5 1481.6 325C1484 333.8 1484 352.2 1481.7 361C1477.2 378.2 1466.6 391.7 1451.7 399C1440.4 404.6 1431.3 406.3 1417.5 405.7C1399.5 404.8 1388.6 399.7 1378.9 387.6C1376 384 1373.3 381.3 1372.8 381.6C1372.4 381.9 1372 397.2 1372 415.6L1372 449L1363 449L1354 449L1354 365.5ZM980.8 405C954.1 400.2 933.8 381.1 929 356.2C927.2 347.4 928.2 331.1 930.8 323.3C938.2 302 955.8 287 978.9 282.4C991 280 1008.6 280.8 1019.5 284.4C1046.3 293 1063 315.7 1063 343.5C1063 372.2 1044.6 395.9 1016.5 403.5C1009.6 405.4 987.9 406.3 980.8 405ZM1186 404.4C1180.9 403.4 1172.4 400.8 1168.3 398.9C1161.6 395.8 1152.7 386.9 1149.6 380.1C1145.6 371 1144.9 362.1 1145.2 320.5L1145.5 282.5L1154.5 282.5L1163.5 282.5L1164.1 325C1164.4 348.4 1165 368.6 1165.5 370C1171.9 388.7 1199 397.1 1223.5 387.9C1230.3 385.4 1239 377.7 1242.1 371.3L1244.5 366.5L1245 324.5L1245.5 282.5L1254.5 282.5L1263.5 282.5L1263.5 343L1263.5 403.5L1254.8 403.8L1246 404.1L1246 393.5C1246 387.7 1245.6 383 1245.1 383C1244.7 383 1243.1 384.8 1241.6 387C1237.3 393.5 1229.2 398.7 1217 402.7C1212.5 404.1 1190.9 405.3 1186 404.4ZM796.5 402.8C796.2 402.1 796.1 374.7 796.2 342L796.5 282.5L805.2 282.2L814 281.9L814 291.5C814 296.7 814.4 301 814.9 301C815.3 301 817 299.2 818.5 297.1C820 294.9 823.5 291.5 826.3 289.6C834.6 283.9 841.8 281.8 855.3 281.3L867.1 280.8L866.8 288L866.5 295.3L858.9 295.1C840.1 294.5 825.2 301.1 818.2 312.8L815.5 317.5L815 360.5L814.5 403.5L805.7 403.8C799.3 404 796.8 403.7 796.5 402.8ZM1005 391.9C1023.3 389 1037.8 375.8 1042.6 357.5C1043.4 354.8 1044 348.4 1044 343.5C1044 327.9 1040.1 317.9 1030.1 308C1020.3 298.3 1009.7 294 995.5 294C975.9 294 959.2 304 951.7 320.4C948.2 327.8 946.9 334.2 946.9 343.4C946.9 353.5 948.2 359.7 952.1 367.6C961.3 386.2 981.8 395.6 1005 391.9ZM1427.9 391.9C1454.4 387.6 1470 360.4 1463.5 329.7C1458 303.7 1433.5 289.1 1406.2 295.5C1398 297.5 1392.8 300.2 1386.9 305.7C1377.1 314.9 1372.7 326.1 1372.7 342.5C1372.6 368.9 1385.1 386.7 1407.3 391.5C1415 393.2 1419.7 393.3 1427.9 391.9ZM654.3 387.5C670.3 384.1 681.4 373.5 685.6 357.5C687.4 350.9 687.3 333.9 685.5 327.1C682.3 314.8 674.2 304.2 664.2 299.1C646.2 289.9 621.2 293.5 607.9 307.1C590.7 324.8 590.5 359.4 607.5 376.3C618.3 387.1 636.1 391.4 654.3 387.5ZM1137 250.9C1126.1 249.9 1112.2 245.8 1104.4 241.5C1096.6 237.1 1087.8 227.7 1085.6 221.4C1084.7 218.8 1084.1 216.5 1084.3 216.4C1084.4 216.2 1091.5 215.2 1100 214C1108.5 212.9 1116.9 211.7 1118.6 211.5L1121.8 211L1124.5 215.6C1129.7 224.4 1142.1 229 1157 227.6C1166.5 226.7 1170.5 225.3 1174.5 221.6C1179.1 217.3 1179.1 213.9 1174.7 209.5C1170.7 205.5 1168.2 204.8 1146 201C1115.2 195.7 1105.6 192.4 1096.8 184.2C1085.2 173.4 1085.2 154.9 1096.6 143.7C1108 132.4 1126.3 127 1152.7 127C1184.7 127 1206 136.4 1213.9 154.1C1215 156.5 1215.8 158.6 1215.6 158.7C1215.5 158.8 1207.3 160.1 1197.5 161.5C1184.7 163.3 1179.4 163.7 1179.1 162.9C1178.3 160.3 1172.6 155 1168.4 153C1162 149.9 1149.9 149.2 1141.5 151.5C1129.3 154.8 1125.5 161.8 1132.2 168.4C1136.2 172.3 1141.5 173.8 1165 177.5C1193.2 181.9 1205.7 186.4 1213.1 194.8C1226.8 210.4 1218.9 232.2 1195.7 243C1185.8 247.6 1177.8 249.6 1164.1 251C1152.7 252.1 1149.4 252.1 1137 250.9ZM1312 250.9C1287.1 248.3 1268.2 237.8 1261.6 223C1260.1 219.6 1259 216.7 1259.2 216.5C1259.4 216.3 1266.5 215.2 1275 214C1283.5 212.9 1291.9 211.7 1293.6 211.5L1296.7 211L1299.7 215.9C1302.2 219.8 1304 221.4 1309.6 224.1L1316.5 227.5L1327 227.5C1332.8 227.4 1339.5 226.8 1341.9 226.1C1347.5 224.5 1353 219.2 1353 215.5C1353 207.5 1346.7 204.9 1316.4 200.1C1290.5 196 1279.9 192 1271.3 183.5C1265.7 177.9 1263 171.3 1263 163.5C1263 146.2 1280.8 132 1307.7 128.1C1316.8 126.7 1338.5 126.7 1347 128C1362.3 130.5 1377.2 137.6 1384 145.8C1387.2 149.6 1391.5 157.8 1390.8 158.5C1390.6 158.7 1382.3 160.1 1372.5 161.5C1359.7 163.3 1354.4 163.7 1354.1 162.9C1353.2 160.1 1347.1 154.5 1343.1 152.7C1331.2 147.4 1309.4 150.5 1305.5 158.1C1303.2 162.4 1303.7 164.9 1307.2 168.4C1311.2 172.3 1316.5 173.8 1340 177.5C1372.8 182.6 1385.9 188.4 1392.3 200.4C1395.3 206 1395.3 217.6 1392.4 224C1389.2 231 1381.7 237.6 1371.5 242.5C1361 247.5 1353.4 249.5 1339.1 251C1327.5 252.1 1324.2 252.1 1312 250.9ZM578 188.5L578 128L598.5 128L619 128L619 188.5L619 249L598.5 249L578 249L578 188.5ZM672 188.5L672 128L691.5 128L710.9 128L711.2 140.2L711.5 152.4L714.2 148.4C720.2 139.5 728.1 133.3 737.9 129.8C745.2 127.2 762.9 126.3 772.7 128C788.3 130.6 801.2 139.8 807.3 152.8L810.5 159.5L810.8 204.2L811.1 249L790.5 249L770 249L770 210.5C770 168.5 769.9 167.7 764.2 161.7C758.8 156 754.5 154.6 743 154.5L732.5 154.5L726.7 157.3C723.6 158.9 719.8 161.7 718.4 163.6C713.3 170.3 713.1 171.7 713 211.8L713 249L692.5 249L672 249L672 188.5ZM877 201L877 153L863.5 153L850 153L850 140.5L850 128L863.4 128L876.8 128L877.2 118.2C877.5 111.2 878.2 107.2 879.7 103.8C884.3 93.7 894.5 86 908.3 82.3C918.9 79.4 955.9 81 955.4 84.3C955.3 84.7 953.8 90.3 951.9 96.6L948.6 108.1L944.6 107.4C937.8 106.3 928.7 106.7 924.8 108.3C920 110.3 918 114.3 918 121.9L918 127.9L933.8 128.2L949.5 128.5L949.5 140.5L949.5 152.5L933.8 152.8L918 153.1L918 201L918 249L897.5 249L877 249L877 201ZM997 188.5L997 128L1017.2 128.2L1037.5 128.5L1037.8 188.8L1038 249L1017.5 249L997 249L997 188.5ZM1441 188.5L1441 128L1461.5 128L1482 128L1482 188.5L1482 249L1461.5 249L1441 249L1441 188.5ZM586.3 109.5C575.2 103.9 572.7 93.4 580.7 85.6C589.8 76.7 606.5 76.7 615.6 85.5C622.3 91.9 622.7 98.8 616.8 104.9C611.9 109.9 608.3 111.3 599.5 111.8C592.4 112.1 590.9 111.9 586.3 109.5ZM1004.9 109.2C991.7 102.5 991.5 88.7 1004.5 82.1C1011.2 78.6 1023.4 78.4 1029.5 81.7C1047.8 91.4 1039.3 111.9 1016.9 112C1011.7 112 1009.2 111.4 1004.9 109.2ZM1449.2 109.4C1440.2 104.9 1436.9 97.3 1440.5 89.6C1445.7 78.7 1465.9 75.4 1476.8 83.7C1486 90.6 1486.2 99.2 1477.6 106.8C1470.8 112.7 1458.2 113.9 1449.2 109.4Z"/></symbol>
   <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
   <symbol id="i-cookie" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/><path d="M11 17v.01"/><path d="M7 14v.01"/></symbol>
 </svg>
 
-<!-- ===================================================================
-     HEADER
-     Da 1200px: riga di servizio (24px) e riga principale (64px).
-     La riga di servizio si chiude durante lo scroll: l'header passa da 88 a 64px.
-     Da 1200px resta fisso dopo l'hero; sotto i 1200px si nasconde scorrendo verso il basso.
-     =================================================================== -->
 <header class="header" id="header">
   <div class="container header__bar">
-    <!-- Logo: SVG dello sprite, colore brand dalla classe logo, bianco nel footer con la variante bianca -->
     <a class="logo" href="/" aria-label="Infissi Group, home"><svg class="logo__svg" width="112" height="40" aria-hidden="true"><use href="#logo"/></svg></a>
 
     <nav class="nav" id="site-nav" aria-label="Principale">
@@ -2108,7 +1898,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
           </li>
         </ul>
 
-        <!-- Contenuti aggiuntivi del pannello mobile (sotto 1200px) -->
         <div class="nav__extra">
           <p class="lang"><a href="/contatti/casalecchio/" hreflang="it" lang="it" aria-current="true">IT<span class="sr-only"> Italiano</span></a><span aria-hidden="true">/</span><a href="/en/contact/casalecchio/" hreflang="en" lang="en">EN<span class="sr-only"> English</span></a></p>
           <a class="nav__tel" href="tel:+39051781570"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>051&nbsp;781570</a>
@@ -2200,9 +1989,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   </section>
 </main>
 
-<!-- ===================================================================
-     FOOTER
-     =================================================================== -->
 <footer class="footer on-ink">
   <div class="container">
     <div class="footer__top">
@@ -2268,16 +2054,8 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   </div>
 </footer>
 
-<!-- ===================================================================
-     PULSANTE PREFERENZE COOKIE: lo mostra lo script del banner (data-cookie-open)
-     =================================================================== -->
 <button class="cookie-fab" type="button" data-cookie-open hidden aria-label="Preferenze cookie" title="Preferenze cookie"><svg class="icon" aria-hidden="true"><use href="#i-cookie"/></svg></button>
 
-<!-- ===================================================================
-     DIALOG DEL PREVENTIVATORE
-     Modalità "quote": 5 passi, riepilogo, esito. Modalità "visit": 2 passi, riepilogo, esito.
-     data-mode indica in quali modalità compare ogni passo.
-     =================================================================== -->
 <dialog class="qd" id="qd" aria-labelledby="qd-title">
   <form class="qd__form" id="qd-form" action="/preventivo/" method="post" enctype="multipart/form-data" novalidate>
     <div class="qd__head">
@@ -2290,7 +2068,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
     </div>
 
     <div class="qd__body">
-      <!-- Preventivo, passo 1: chi sei -->
       <section class="qd__step" data-mode="quote" data-label="Chi sei">
         <h3 class="qd__step-title" tabindex="-1">Chi sei</h3>
         <fieldset id="qd-g-profilo" data-required data-sum="Profilo" data-error="Scegli un'opzione per continuare." class="field-group">
@@ -2303,7 +2080,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </fieldset>
       </section>
 
-      <!-- Preventivo, passo 2: interesse -->
       <section class="qd__step" data-mode="quote" data-label="Interesse" hidden>
         <h3 class="qd__step-title" tabindex="-1">Interesse</h3>
         <fieldset id="qd-g-categorie" data-required data-sum="Categorie" data-error="Scegli almeno una categoria per continuare." class="field-group" aria-describedby="qd-categorie-hint">
@@ -2326,7 +2102,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </fieldset>
       </section>
 
-      <!-- Preventivo, passo 3: dettagli dinamici in base a categorie e profilo -->
       <section class="qd__step" data-mode="quote" data-label="Dettagli" hidden>
         <h3 class="qd__step-title" tabindex="-1">Dettagli</h3>
         <fieldset id="qd-g-intervento" data-required data-sum="Intervento" data-error="Scegli il tipo di intervento per continuare." class="field-group">
@@ -2392,7 +2167,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </div>
       </section>
 
-      <!-- Preventivo, passo 4: servizi e sede -->
       <section class="qd__step" data-mode="quote" data-label="Servizi e sede" hidden>
         <h3 class="qd__step-title" tabindex="-1">Servizi e sede</h3>
         <fieldset class="field-group" data-sum="Servizi" aria-describedby="qd-servizi-hint">
@@ -2415,7 +2189,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </fieldset>
       </section>
 
-      <!-- Visita, passo 1: sede, giorno e fascia oraria -->
       <section class="qd__step" data-mode="visit" data-label="Sede e giorno" hidden>
         <h3 class="qd__step-title" tabindex="-1">Sede e giorno</h3>
         <fieldset id="qd-g-visita-sede" data-required data-sum="Showroom" data-error="Scegli lo showroom da visitare." class="field-group">
@@ -2439,7 +2212,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </fieldset>
       </section>
 
-      <!-- Passo comune: contatti e consensi -->
       <section class="qd__step" data-mode="quote visit" data-label="Contatti" hidden>
         <h3 class="qd__step-title" tabindex="-1">Contatti e consensi</h3>
         <div class="fields fields--2">
@@ -2476,7 +2248,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         </div>
       </section>
 
-      <!-- Riepilogo modificabile prima dell'invio -->
       <section class="qd__step" data-mode="quote visit" data-summary data-label="Riepilogo" hidden>
         <h3 class="qd__step-title" tabindex="-1">Riepilogo</h3>
         <p class="field__hint">Controlla i dati prima dell’invio. Puoi modificare ogni sezione.</p>
@@ -2484,7 +2255,6 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
         <div class="qd__alert" id="qd-alert" role="alert"></div>
       </section>
 
-      <!-- Esito -->
       <section class="qd__step" data-mode="quote visit" data-done data-label="Richiesta inviata" hidden>
         <h3 class="qd__step-title" tabindex="-1">Richiesta inviata</h3>
         <p>Ti rispondiamo entro un giorno lavorativo, all’indirizzo email o al numero di telefono che hai indicato.</p>
@@ -2509,19 +2279,11 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
   </form>
 </dialog>
 
-<!-- Messaggio di errore dell'invio, inserito nel riepilogo dallo script -->
 <template id="qd-error">
   <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
   <p>La richiesta non è stata inviata. Controlla la connessione e premi di nuovo «Invia richiesta». Se il problema continua chiamaci allo 051&nbsp;781570 o scrivi a info@infissigroup.com: i dati che hai inserito restano salvati.</p>
 </template>
 
-<!-- ===================================================================
-     BANNER COOKIE
-     Conforme alle linee guida del Garante privacy (2021): "Rifiuta" con la stessa evidenza
-     di "Accetta", X equivalente al rifiuto, categorie granulari senza caselle preselezionate.
-     Attivo: COOKIE_BANNER_ENABLED = true nello script. Le statistiche (Google Tag Manager GTM-NS6XF7HK)
-     si caricano solo dopo il consenso, con Google Consent Mode v2 impostato su "denied" di default.
-     =================================================================== -->
 <section class="cookie" id="cookie" aria-labelledby="cookie-title" hidden>
   <div class="container cookie__inner">
     <h2 id="cookie-title" tabindex="-1">Cookie e statistiche</h2>
@@ -2548,36 +2310,21 @@ html.a11y-fermo .rv :is(.area__media, .work__media, .news__media, .pcard__media)
 </section>
 
 <script>
-/* =====================================================================
-   CONFIGURAZIONE
-   ===================================================================== */
-const DEMO_MODE = true;               // true: il preventivatore simula l'invio, senza rete
-const COOKIE_BANNER_ENABLED = true;   // attivo: statistiche con Google Tag Manager, caricato solo dopo il consenso
+const DEMO_MODE = true;
+const COOKIE_BANNER_ENABLED = true;
 const FORM_ENDPOINT = "/api/preventivo.php";
 
 (() => {
   "use strict";
 
-  /* -------------------------------------------------------------------
-     0. Utilità
-     ------------------------------------------------------------------- */
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
   const root = document.documentElement;
   const desktop = matchMedia("(min-width: 1200px)");
   const icon = (name, cls = "") => `<svg class="icon ${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  root.classList.add("js"); // già aggiunta nello head, ripetuta per sicurezza
+  root.classList.add("js");
 
-  /* -------------------------------------------------------------------
-     1. Header: compatto dopo lo scroll, sempre visibile al focus da tastiera.
-        Pagine interne: resta sempre visibile e bianco.
-        Home: da 1200px si nasconde scorrendo verso il basso solo dentro l'hero
-        e ricompare, fisso, appena lo si supera; sotto i 1200px si nasconde scorrendo
-        verso il basso e torna scorrendo verso l'alto (le azioni restano nella barra in basso).
-        Nelle home (header--overlay) resta trasparente finché copre la foto dell'hero,
-        poi diventa bianco pieno (is-solid).
-     ------------------------------------------------------------------- */
   const header = $("#header");
   const heroEl = $(".hero") || $(".page-head");
   const overlayFrame = header.classList.contains("header--overlay") ? $(".hero__frame") : null;
@@ -2596,7 +2343,7 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     if (overlayFrame) header.classList.toggle("is-solid", overlayFrame.getBoundingClientRect().bottom <= header.offsetHeight);
     if (Math.abs(y - lastY) > 6) {
       const locked = root.classList.contains("menu-open") || $(".nav__item.is-open");
-      const down = !!overlayFrame && y > lastY && y > 320 && !locked; // solo in home
+      const down = !!overlayFrame && y > lastY && y > 320 && !locked;
       header.classList.toggle("is-hidden", desktopMq.matches ? down && y < heroEnd : down);
       lastY = y;
     }
@@ -2612,20 +2359,13 @@ const FORM_ENDPOINT = "/api/preventivo.php";
   header.addEventListener("focusin", () => header.classList.remove("is-hidden"));
   updateHeader();
 
-  /* -------------------------------------------------------------------
-     2. Navigazione principale
-        Da 1200px: pannelli a tendina e mega menu, apertura al clic o al
-        passaggio del mouse (ritardo 120ms in apertura, 300ms in chiusura).
-        Sotto 1200px: pannello a schermo intero con livelli sovrapposti.
-     ------------------------------------------------------------------- */
   const nav = $("#site-nav");
   const toggle = $(".menu-toggle");
   const items = [];
-  let current = null;   // voce con il pannello aperto
-  let byHover = false;  // true se il pannello aperto è stato aperto dal mouse
+  let current = null;
+  let byHover = false;
   let hoverTimer = 0;
 
-  // 2.1 Le voci con sottomenu diventano pulsanti (senza JS restano link alle panoramiche)
   $$(".nav__link[data-panel]", nav).forEach((link) => {
     const panel = document.getElementById(link.dataset.panel);
     const label = link.textContent.trim();
@@ -2663,7 +2403,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
 
   items.forEach((item) => {
     item.btn.addEventListener("click", () => {
-      // Un clic su un pannello aperto dal mouse lo fissa, un secondo clic lo chiude
       if (current === item && !(byHover && desktop.matches)) closeItem(item);
       else openItem(item);
     });
@@ -2685,7 +2424,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     });
   });
 
-  // Clic esterno ed Esc chiudono; Esc riporta il focus sulla voce
   document.addEventListener("pointerdown", (e) => {
     if (current && desktop.matches && !current.li.contains(e.target)) closeItem(current);
   });
@@ -2695,7 +2433,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     else if (current) closeItem(current, true);
   });
 
-  // 2.2 Pannello mobile: testata con "Chiudi", focus trap, blocco dello scroll
   nav.insertAdjacentHTML("afterbegin",
     `<div class="nav__top"><span class="logo" aria-hidden="true"><svg class="logo__svg" width="112" height="40"><use href="#logo"/></svg></span><button type="button" class="nav__close"><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span><span>Chiudi</span></button></div>`);
   const closeBtn = $(".nav__close", nav);
@@ -2736,11 +2473,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     if (current) closeItem(current);
   });
 
-  /* -------------------------------------------------------------------
-     3. Preventivatore: <dialog> nativo in due modalità
-        "quote" (preventivo) e "visit" (visita in showroom).
-        Dati salvati in sessionStorage (storage tecnico), invio con fetch.
-     ------------------------------------------------------------------- */
   const dlg = $("#qd");
   const form = $("#qd-form");
   if (dlg && form && typeof dlg.showModal === "function") {
@@ -2763,12 +2495,11 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     const textOf = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
     let mode = "quote";
     let idx = 0;
-    let editing = false;   // true quando si modifica un passo dal riepilogo
+    let editing = false;
     let opener = null;
     let restored = false;
     const steps = () => allSteps.filter((s) => inMode(s, mode));
 
-    // 3.1 Salvataggio e ripristino (i file non si possono salvare)
     function save() {
       const data = {};
       fieldsOf(form).forEach((el) => {
@@ -2777,11 +2508,11 @@ const FORM_ENDPOINT = "/api/preventivo.php";
           if (el.checked) (data[el.name] = data[el.name] || []).push(el.value);
         } else if (el.value) data[el.name] = el.value;
       });
-      try { sessionStorage.setItem(KEY, JSON.stringify({ mode, idx, data })); } catch (err) { /* storage non disponibile */ }
+      try { sessionStorage.setItem(KEY, JSON.stringify({ mode, idx, data })); } catch (err) {  }
     }
     function load() {
       let saved = null;
-      try { saved = JSON.parse(sessionStorage.getItem(KEY)); } catch (err) { /* ignorato */ }
+      try { saved = JSON.parse(sessionStorage.getItem(KEY)); } catch (err) {  }
       if (!saved || !saved.data) return null;
       fieldsOf(form).forEach((el) => {
         const v = saved.data[el.name];
@@ -2792,7 +2523,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       return saved;
     }
 
-    // 3.2 Modalità e campi condizionali (i campi nascosti sono disabilitati e non vengono inviati)
     function toggleBlock(block, on) {
       block.hidden = !on;
       fieldsOf(block).forEach((el) => { el.disabled = !on; });
@@ -2813,7 +2543,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       $$("[data-mode-text]", form).forEach((el) => { el.hidden = el.dataset.modeText !== m; });
     }
 
-    // 3.3 Validazione: errore sotto il campo, con icona e testo, collegato con aria-describedby
     function setError(el, box, msg) {
       const id = `${el.id}-err`;
       let err = document.getElementById(id);
@@ -2867,7 +2596,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       return !first;
     }
 
-    // 3.4 Passi, avanzamento e riepilogo
     function show(i, focus = true) {
       const list = steps();
       idx = Math.max(0, Math.min(i, list.length - 1));
@@ -2887,7 +2615,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     function buildSummary(list) {
       summary.innerHTML = list.filter((s) => !isSummary(s) && !isDone(s)).map((s, i) => {
         const rows = [];
-        // Gruppi di tessere, campi e consensi nell'ordine in cui compaiono nel passo
         $$(".field-group, .field, .check-field", s).forEach((box) => {
           if (box.classList.contains("field-group")) {
             const vals = $$("input:checked:enabled", box).map((el) => textOf($(".tile__title", el.closest("label"))));
@@ -2912,7 +2639,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       if (b) { editing = true; show(+b.dataset.goto); }
     });
 
-    // 3.5 Invio: fetch in POST a FORM_ENDPOINT, simulato con DEMO_MODE
     async function send() {
       const fd = new FormData(form);
       fd.append("modalita", mode);
@@ -2920,14 +2646,14 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       btnNext.textContent = "Invio in corso";
       alertBox.textContent = "";
       try {
-        if (!fd.get("website")) { // honeypot vuoto: richiesta di una persona
+        if (!fd.get("website")) {
           if (DEMO_MODE) await new Promise((r) => setTimeout(r, 900));
           else {
             const res = await fetch(FORM_ENDPOINT, { method: "POST", body: fd, headers: { Accept: "application/json" } });
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
           }
         }
-        try { sessionStorage.removeItem(KEY); } catch (err) { /* ignorato */ }
+        try { sessionStorage.removeItem(KEY); } catch (err) {  }
         form.reset();
         setMode(mode);
         show(steps().findIndex(isDone));
@@ -2965,7 +2691,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       save();
     });
 
-    // 3.6 Apertura e chiusura: focus sul titolo all'apertura, ritorno al pulsante alla chiusura
     function open(m, opts = {}) {
       opener = opts.opener || document.activeElement;
       if (root.classList.contains("menu-open")) { closeMenu(false); opener = toggle; }
@@ -2997,7 +2722,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       if (opener && opener.isConnected) opener.focus();
     });
 
-    // Tutti i "Richiedi preventivo" e "Fissa un appuntamento" aprono il dialog (senza JS sono link)
     $$("[data-quote], [data-visit]").forEach((el) => {
       el.setAttribute("aria-haspopup", "dialog");
       if (el.tagName === "A") {
@@ -3013,20 +2737,12 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       });
     });
 
-    // Giorno minimo della visita: domani, in ora locale
     const pad = (n) => String(n).padStart(2, "0");
     const tomorrow = new Date(Date.now() + 864e5);
     $("#qd-day").min = `${tomorrow.getFullYear()}-${pad(tomorrow.getMonth() + 1)}-${pad(tomorrow.getDate())}`;
     setMode("quote");
   }
 
-  /* -------------------------------------------------------------------
-     4. Banner cookie (Garante privacy, linee guida 2021)
-        Attivo solo con COOKIE_BANNER_ENABLED = true. Gli script non tecnici
-        vanno caricati solo dopo l'evento "ig:consent" e se la categoria è true.
-     ------------------------------------------------------------------- */
-  /* 4.0 Statistiche: Google Tag Manager del sito attuale (GTM-NS6XF7HK), solo con il consenso "statistiche".
-         Consent Mode v2: tutto negato finché non arriva il consenso; alla revoca analytics_storage torna "denied". */
   const GTM_ID = "GTM-NS6XF7HK";
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -3047,7 +2763,7 @@ const FORM_ENDPOINT = "/api/preventivo.php";
   const banner = $("#cookie");
   if (banner && COOKIE_BANNER_ENABLED) {
     const KEY = "ig-consenso-cookie";
-    const MAX_AGE = 180 * 864e5; // nuova richiesta dopo 6 mesi
+    const MAX_AGE = 180 * 864e5;
     const prefs = $("#cookie-prefs");
     const boxes = $$("input[type=checkbox]", banner);
     const read = () => {
@@ -3060,7 +2776,7 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     function decide(all) {
       const choice = { data: Date.now() };
       boxes.forEach((b) => { choice[b.name] = all === undefined ? b.checked : all; });
-      try { localStorage.setItem(KEY, JSON.stringify(choice)); } catch (err) { /* ignorato */ }
+      try { localStorage.setItem(KEY, JSON.stringify(choice)); } catch (err) {  }
       banner.hidden = true;
       notify(choice);
     }
@@ -3089,18 +2805,11 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     else banner.hidden = false;
   }
 
-  /* -------------------------------------------------------------------
-     5. Carosello dell'hero: ogni foto resta 4,5 secondi e sfuma nella successiva, senza indicatori.
-        Anche la prima parte con l'ingrandimento poco dopo essere comparsa. Con la scheda del browser
-        nascosta si ferma; al ritorno riparte quasi subito con la foto successiva. La foto successiva
-        viene caricata in anticipo, così compare già pronta. Niente movimento con "Ferma le animazioni".
-     ------------------------------------------------------------------- */
   const slides = $$(".hero__slide");
   if (slides.length) {
     const DELAY = 4500, FADE = 800, BACK = 600, root = document.documentElement;
     let cur = 0, timer = 0, started = false;
     const still = () => root.classList.contains("a11y-fermo");
-    // Due frame di attesa: il browser registra la foto ferma, poi parte l'ingrandimento
     const zoom = (img) => requestAnimationFrame(() => requestAnimationFrame(() => { if (img.classList.contains("is-active")) img.classList.add("is-zoom"); }));
     const go = (n) => {
       const prev = slides[cur];
@@ -3109,29 +2818,22 @@ const FORM_ENDPOINT = "/api/preventivo.php";
         img.classList.toggle("is-active", i === cur);
         img.setAttribute("aria-hidden", String(i !== cur));
       });
-      // La foto uscente continua a ingrandirsi mentre sfuma; ferma di nuovo solo quando è invisibile
       if (prev !== slides[cur]) setTimeout(() => { if (!prev.classList.contains("is-active")) prev.classList.remove("is-zoom"); }, FADE + 100);
       zoom(slides[cur]);
-      slides[(cur + 1) % slides.length].loading = "eager"; // precarica la prossima
+      slides[(cur + 1) % slides.length].loading = "eager";
     };
     const schedule = (wait = DELAY) => {
       clearTimeout(timer);
       if (started && slides.length > 1 && !document.hidden && !still()) timer = setTimeout(() => { go(cur + 1); schedule(); }, wait);
     };
     document.addEventListener("visibilitychange", () => { if (document.hidden) clearTimeout(timer); else schedule(BACK); });
-    // Riparte o si ferma solo quando cambia "Ferma le animazioni", non per le altre classi della pagina
     let wasStill = still();
     new MutationObserver(() => { if (still() !== wasStill) { wasStill = still(); schedule(); } }).observe(root, { attributes: true, attributeFilter: ["class"] });
-    // Partenza: appena la prima foto è pronta, con un attimo di respiro dopo la comparsa della pagina
     const first = slides[0];
     const ready = first.complete ? Promise.resolve() : new Promise((ok) => { first.addEventListener("load", ok, { once: true }); first.addEventListener("error", ok, { once: true }); });
     ready.then(() => setTimeout(() => { started = true; go(0); schedule(); }, 300));
   }
 
-  /* -------------------------------------------------------------------
-     7. Realizzazioni: filtri per tipo e prodotto e "Carica altre".
-        Senza JS i filtri restano nascosti e si vedono tutte le card.
-     ------------------------------------------------------------------- */
   $$("[data-projects]").forEach((box) => {
     const filters = $("[data-filters]", box);
     const cards = $$("[data-grid] > .pcard", box);
@@ -3168,9 +2870,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     render();
   });
 
-  /* -------------------------------------------------------------------
-     8. Confronto prima/dopo: il cursore (input range) sposta il taglio tra le due foto
-     ------------------------------------------------------------------- */
   $$(".compare").forEach((c) => {
     const range = $(".compare__range", c);
     const set = () => c.style.setProperty("--pos", `${range.value}%`);
@@ -3178,11 +2877,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     set();
   });
 
-  /* -------------------------------------------------------------------
-     9. Galleria a schermo intero: <dialog> nativo, frecce e tasti sinistra/destra.
-        Senza JS ogni foto si apre da sola nella sua dimensione più grande.
-        Alla chiusura il browser riporta il focus sulla foto da cui si è aperta.
-     ------------------------------------------------------------------- */
   const lightbox = $("#lightbox");
   if (lightbox) {
     const links = $$("[data-lightbox]");
@@ -3211,10 +2905,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     lightbox.addEventListener("click", (e) => { if (e.target === lightbox || e.target.classList.contains("lightbox__figure")) lightbox.close(); });
   }
 
-  /* -------------------------------------------------------------------
-     10. Barra delle sezioni del progetto: compare dopo la foto d'apertura
-         e sottolinea la sezione che si sta leggendo.
-     ------------------------------------------------------------------- */
   const pnav = $(".pnav");
   if (pnav && "IntersectionObserver" in window) {
     new IntersectionObserver(([e]) => {
@@ -3233,11 +2923,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     navLinks.forEach((a) => { const s = document.getElementById(a.hash.slice(1)); if (s) spy.observe(s); });
   }
 
-  /* -------------------------------------------------------------------
-     11. Indice dell'articolo: negli articoli con almeno 4 sezioni (h2) l'indice si crea qui, dai titoli;
-         il CSS lo mette in cima all'articolo (richiudibile) o, da 1200 px, nella fascia a destra. Il link della sezione che si sta leggendo (l'ultima il cui
-         titolo ha superato il terzo alto dello schermo) è segnato con aria-current.
-     ------------------------------------------------------------------- */
   const artBody = $(".article__body");
   const artHeads = artBody ? $$(":scope > h2", artBody) : [];
   if (artHeads.length >= 4) {
@@ -3263,7 +2948,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     });
     artBody.parentElement.classList.add("has-toc");
     artBody.before(toc);
-    // Da 1200 px l'indice è sempre aperto (il titolo non si clicca); sotto parte chiuso e si richiude dopo la scelta
     const wide = matchMedia("(min-width: 1200px)"), box = $(".toc__box", toc), sum = $(".toc__title", toc);
     const fit = () => { box.open = wide.matches; sum.tabIndex = wide.matches ? -1 : 0; };
     fit();
@@ -3275,7 +2959,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       const line = innerHeight / 3;
       let i = -1;
       artHeads.forEach((h, k) => { if (h.getBoundingClientRect().top <= line) i = k; });
-      // in fondo alla pagina l'ultima sezione può non arrivare al terzo alto: si segna lei
       if (innerHeight + scrollY >= root.scrollHeight - 2 && artHeads[artHeads.length - 1].getBoundingClientRect().top < innerHeight) i = artHeads.length - 1;
       if (i === current) return;
       if (current >= 0) links[current].removeAttribute("aria-current");
@@ -3287,34 +2970,18 @@ const FORM_ENDPOINT = "/api/preventivo.php";
     mark();
   }
 
-  /* -------------------------------------------------------------------
-     12. Comparsa allo scroll: quello che all'apertura è sotto lo schermo compare quando entra
-         nella vista. Nei blocchi di testo entrano uno dopo l'altro titolo, paragrafi e pulsanti;
-         card e foto entrano intere e la foto si assesta nel riquadro. I numeri delle statistiche
-         salgono da zero. Quello che si vede subito non si anima (la testata ha la sua apertura, nel CSS).
-         Regia: ogni sezione ha il suo ritmo. I pezzi entrano in ordine di lettura (riga per riga, da
-         sinistra) a un passo fisso; se il pezzo successivo arriva mentre si scorre, riprende dal punto
-         della cascata invece di ripartire da zero, così il ritmo resta uguale. Ritardo massimo breve:
-         niente resta in attesa. Sul telefono passo e soglia più corti.
-         Niente animazione se il sistema chiede meno movimento o con "Ferma le animazioni";
-         senza JavaScript o IntersectionObserver la pagina resta com'è.
-     ------------------------------------------------------------------- */
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches && !root.classList.contains("a11y-fermo")) {
     const main = $("main") || document.body;
-    // Gruppi: si animano i figli, uno per uno. Blocchi: si animano interi
     const GROUPS = ".section-head, .split__a, .split__b, .bonus__head, .sedi__head, .story-intro__text, .credits, .cta-band .container";
     const BLOCKS = [
       ".story-intro__media", ".work", ".pcard", ".news__item", ".area", ".step", ".fact", ".pillar", ".person", ".cert", ".sede", ".seq", ".quote", ".sponsor",
       ".rows > li", ".bonus__list > li", ".masonry > li", ".gallery > li", ".pgallery > li", ".cert .badges", ".partners > li",
       ".reviews", ".reviews-foot", ".cert-strip__inner", ".partners-block > h3", ".projects__more", ".detrazioni__note", ".clubs",
     ].join(", ");
-    // Fuori: testate e hero (hanno l'apertura nel CSS), le singole recensioni (scorrono in orizzontale), le finestre di dialogo
     const OFF = ".hero, .page-head, .article__head, .article__cover, .reviews > *, dialog";
     const picked = new Set($$(BLOCKS, main));
     $$(GROUPS, main).forEach((g) => Array.from(g.children).forEach((el) => picked.add(el)));
     picked.forEach((el) => { if (el.closest(OFF)) picked.delete(el); });
-    // Chi contiene altri elementi scelti lascia il posto ai propri figli: ogni pezzo si anima una volta sola.
-    // Lo stesso per chi ha display: contents, che non ha un riquadro da animare
     const outer = new Set();
     picked.forEach((el) => { for (let p = el.parentElement; p && p !== main && !outer.has(p); p = p.parentElement) outer.add(p); });
     const atoms = new Set();
@@ -3323,14 +2990,11 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       else if (!el.closest(OFF)) atoms.add(el);
     };
     picked.forEach(split);
-    // Prima tutte le letture, poi le scritture. Si nasconde solo chi è sotto lo schermo, non ha un transform suo
-    // e, a pagina scorsa fino in fondo, arriva comunque nella zona in cui compare
     const vh = innerHeight, reach = root.scrollHeight - vh * 0.1 - 40;
     const hidden = Array.from(atoms).filter((el) => {
       const top = el.getBoundingClientRect().top;
       return top > vh && top + scrollY < reach && getComputedStyle(el).transform === "none";
     });
-    // I numeri da 100 in su salgono da zero mentre il riquadro compare; lo screen reader legge sempre il valore finale
     const count = (el, delay) => {
       const text = el.textContent.trim();
       const end = /^(\d{1,3}([.,]\d{3})+|\d+)$/.test(text) ? Number(text.replace(/[.,]/g, "")) : 0;
@@ -3351,16 +3015,13 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       };
       requestAnimationFrame(tick);
     };
-    // Ritmo della regia: passo tra un pezzo e il successivo, ritardo massimo, durata della comparsa più lunga
-    // (la foto che si assesta: deve coincidere con --rv-zoom-t nel CSS, più un margine)
     const small = matchMedia("(max-width: 1023.98px)").matches;
     const STEP = small ? 65 : 90, MAX_WAIT = small ? 325 : 540, LONGEST = small ? 1350 : 1700;
-    const lane = new Map(); // sezione -> istante in cui può partire il suo prossimo pezzo
+    const lane = new Map();
     const laneOf = (el) => el.closest("section, article, aside, footer") || main;
     const show = (el, delay = 0) => {
       el.style.setProperty("--rv-d", `${delay}ms`);
       el.classList.add("rv--in");
-      // a comparsa finita si tolgono le classi: l'elemento torna alle sue transizioni (hover, ecc.) e ai suoi bordi
       setTimeout(() => {
         el.classList.remove("rv", "rv--in", "rv--linee");
         el.style.removeProperty("--rv-d");
@@ -3368,20 +3029,14 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       const num = el.matches(".fact") && $(".fact__num", el);
       if (num) count(num, delay);
     };
-    // Ordine di lettura: stessa riga (cime entro 12 px) da sinistra a destra, poi la riga sotto
     const reading = (a, b) => {
       const ra = a.boundingClientRect, rb = b.boundingClientRect;
       return Math.abs(ra.top - rb.top) < 12 ? ra.left - rb.left : ra.top - rb.top;
     };
-    // Margine enorme in alto: conta come "entrato" anche un elemento superato con un salto (tasto Fine, ancore),
-    // che compare subito senza animazione. In basso la soglia è un po' dentro lo schermo: il pezzo parte quando
-    // si vede davvero, non quando ne spunta il bordo
     const io = new IntersectionObserver((entries) => {
       const seen = entries.filter((e) => e.isIntersecting);
       seen.forEach((e) => io.unobserve(e.target));
       seen.filter((e) => e.boundingClientRect.bottom <= 0).forEach((e) => e.target.classList.remove("rv"));
-      // Per sezione: si riparte dal punto della cascata (al massimo a metà dell'attesa massima); se i pezzi
-      // sono tanti il passo si accorcia, così entrano tutti distinti entro l'attesa massima
       const now = performance.now(), byLane = new Map();
       seen.filter((e) => e.boundingClientRect.bottom > 0).sort(reading).forEach((e) => {
         const key = laneOf(e.target);
@@ -3395,9 +3050,6 @@ const FORM_ENDPOINT = "/api/preventivo.php";
         lane.set(key, start + (els.length - 1) * step + STEP);
       });
     }, { rootMargin: `9999px 0px ${small ? "-7%" : "-12%"} 0px` });
-    // Partizioni: chi ha dei filetti (bordi pieni, angoli vivi) non scivola intero; resta fermo e i filetti
-    // emergono in dissolvenza (CSS). La tessera senza filetti propri (la prima della griglia) segue le sorelle.
-    // Tutte le letture prima delle scritture
     const lined = hidden.map((el) => {
       const cs = getComputedStyle(el);
       if (el.matches("a, button") || parseFloat(cs.borderTopLeftRadius) || parseFloat(cs.borderBottomRightRadius)) return null;
@@ -3413,16 +3065,12 @@ const FORM_ENDPOINT = "/api/preventivo.php";
       el.classList.add("rv");
       io.observe(el);
     });
-    // Con la tastiera un elemento ancora nascosto compare subito al primo focus
     document.addEventListener("focusin", (e) => {
       const el = e.target.closest && e.target.closest(".rv:not(.rv--in)");
       if (el) { io.unobserve(el); show(el); }
     });
   }
 
-  /* -------------------------------------------------------------------
-     6. Anno corrente nel footer
-     ------------------------------------------------------------------- */
   $$("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
 })();
 </script>
