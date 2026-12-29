@@ -33,5 +33,8 @@ In `_sorgenti/realizzazioni/progetti.json` si scrive il nome senza larghezza ed 
 
 ## Le foto già online
 
-Prima di questo standard si usava la qualità 80. Le foto di Casa ES e della Home Design Gallery di Castenaso sono già a 90.
-Le altre restano come sono finché non si hanno gli originali: si riesportano a 90 quando si ricevono.
+Il 29 dicembre 2026 tutte le foto e i loghi JPG e PNG delle pagine sono passati a WebP: le foto a qualità 82 partendo dal JPG già online (gli originali non c'erano), i loghi PNG senza perdita. Le foto dei progetti già in WebP a 90 non sono state toccate.
+Quando arrivano gli originali si riesportano a 90 con `immagini.py`.
+
+Restano in JPG solo le copie usate per le anteprime social (`og:image`) e nei dati strutturati per Google, perché non tutte le app leggono WebP.
+Le foto che nessuna pagina usa stanno in [`immagini-non-usate`](immagini-non-usate/LEGGIMI.md).

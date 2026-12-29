@@ -1,6 +1,6 @@
 /*
   AREA RISERVATA: moduli di accesso, registrazione e password, pagina dei documenti.
-  Il server sta in /api/area/ (PHP e MySQL su Hostinger, istruzioni in _sorgenti/area-riservata/LEGGIMI.md).
+  Il server sta in /api/area/ (PHP e MySQL su Hostinger, istruzioni in _sorgenti/hostinger/GUIDA.md).
   Senza server (anteprima GitHub Pages, server locale) le API non rispondono in JSON:
   le pagine lo riconoscono e mostrano l'avviso "area non ancora attiva".
 */

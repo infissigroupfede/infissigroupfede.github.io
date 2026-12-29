@@ -1,6 +1,5 @@
 # INFISSI GROUP: regole per il server definitivo (Hostinger, Apache/LiteSpeed). GitHub Pages ignora questo file.
-# Scritto il 2026-12-22 e mai provato su un server vero: dopo la messa online controllare home, una pagina interna,
-# un indirizzo inesistente (404) e /_sorgenti/ (deve dare 403).
+# Dopo la messa online controllare home, una pagina interna, un indirizzo inesistente (404) e /api/config.php (403).
 
 Options -Indexes
 ErrorDocument 404 /404.html
@@ -8,15 +7,61 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
   # File di lavoro mai raggiungibili dal web, anche se caricati per errore
-  RewriteRule ^(_sorgenti|_privato|\.git|\.claude)(/|$) - [F,L]
-  RewriteRule ^(AVVIA-SITO\.bat|\.gitignore)$ - [F,L]
+  RewriteRule ^(_sorgenti|_privato|_pacchetto|\.git|\.claude)(/|$) - [F,L]
+  RewriteRule (^|/)\.ht - [F,L]
+  RewriteRule ^(AVVIA-SITO\.bat|AGENTS\.md|\.gitignore)$ - [F,L]
   # Sempre HTTPS
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+  # Un solo indirizzo: www porta al dominio senza www
+  RewriteCond %{HTTP_HOST} ^www\.infissigroup\.com$ [NC]
+  RewriteRule ^ https://infissigroup.com%{REQUEST_URI} [R=301,L]
+  # robots.txt blocca i motori di ricerca ovunque (anteprime, dominio temporaneo) tranne che sul dominio definitivo
+  RewriteCond %{HTTP_HOST} ^infissigroup\.com$ [NC]
+  RewriteRule ^robots\.txt$ /robots-online.txt [L]
+  # Vecchi indirizzi di questo sito: rinvii permanenti (le pagine con lo stesso nome servono solo su GitHub Pages)
+  RewriteRule ^cabine-armadio/?$ /arredo-design/cabine-armadio/ [R=301,NE,L]
+  RewriteRule ^chi-siamo/?$ /chi-siamo/azienda/ [R=301,NE,L]
+  RewriteRule ^en/about/?$ /en/about/company/ [R=301,NE,L]
+  RewriteRule ^en/blinds/?$ /en/interior-design/fabrics-curtains/ [R=301,NE,L]
+  RewriteRule ^en/blinds/curtains/?$ /en/interior-design/fabrics-curtains/ [R=301,NE,L]
+  RewriteRule ^en/blinds/technical/?$ /en/shading/technical-blinds/ [R=301,NE,L]
+  RewriteRule ^en/doors/security-doors/?$ /en/doors/#security-doors [R=301,NE,L]
+  RewriteRule ^en/outdoor/shading/?$ /en/shading/ [R=301,NE,L]
+  RewriteRule ^en/outdoor/shading/brise-soleil/?$ /en/shading/brise-soleil/ [R=301,NE,L]
+  RewriteRule ^en/outdoor/shading/shutters/?$ /en/shading/shutters/ [R=301,NE,L]
+  RewriteRule ^en/outdoor/shading/solar-screens/?$ /en/shading/solar-screens/ [R=301,NE,L]
+  RewriteRule ^en/outdoor/shading/technical-blinds/?$ /en/shading/technical-blinds/ [R=301,NE,L]
+  RewriteRule ^en/products/?$ /en/#prodotti-title [R=301,NE,L]
+  RewriteRule ^en/quote/?$ /en/contact/#scrivici-title [R=301,NE,L]
+  RewriteRule ^en/security/?$ /en/doors/#security-doors [R=301,NE,L]
+  RewriteRule ^en/security/security-doors/?$ /en/doors/#security-doors [R=301,NE,L]
+  RewriteRule ^en/shutters/?$ /en/shading/shutters/ [R=301,NE,L]
+  RewriteRule ^en/walk-in-wardrobes/?$ /en/interior-design/walk-in-wardrobes/ [R=301,NE,L]
+  RewriteRule ^outdoor/oscuramento/?$ /oscuramento/ [R=301,NE,L]
+  RewriteRule ^outdoor/oscuramento/frangisole/?$ /oscuramento/frangisole/ [R=301,NE,L]
+  RewriteRule ^outdoor/oscuramento/persiane/?$ /oscuramento/persiane-scuri/ [R=301,NE,L]
+  RewriteRule ^outdoor/oscuramento/schermature/?$ /oscuramento/schermature/ [R=301,NE,L]
+  RewriteRule ^outdoor/oscuramento/tende-tecniche/?$ /oscuramento/tende-tecniche/ [R=301,NE,L]
+  RewriteRule ^persiane/?$ /oscuramento/persiane-scuri/ [R=301,NE,L]
+  RewriteRule ^porte/blindati/?$ /porte/#blindati [R=301,NE,L]
+  RewriteRule ^preventivo/?$ /contatti/#scrivici-title [R=301,NE,L]
+  RewriteRule ^prodotti/?$ /#prodotti-title [R=301,NE,L]
+  RewriteRule ^sicurezza/?$ /porte/#blindati [R=301,NE,L]
+  RewriteRule ^sicurezza/blindati/?$ /porte/#blindati [R=301,NE,L]
+  RewriteRule ^tende/?$ /arredo-design/tessuti-tendaggi/ [R=301,NE,L]
+  RewriteRule ^tende/morbide/?$ /arredo-design/tessuti-tendaggi/ [R=301,NE,L]
+  RewriteRule ^tende/tecniche/?$ /oscuramento/tende-tecniche/ [R=301,NE,L]
+</IfModule>
+
+# Fuori dal dominio definitivo il sito non va nei risultati di ricerca
+<IfModule mod_setenvif.c>
+  SetEnvIfNoCase Host "^infissigroup\.com$" IG_ONLINE
 </IfModule>
 
 <IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow" env=!IG_ONLINE
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"

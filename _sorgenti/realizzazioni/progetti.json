@@ -3,7 +3,7 @@
     "Dati delle realizzazioni: da qui genera.py crea /realizzazioni/ e /en/projects/ con una pagina per progetto.",
     "Testi in due lingue: {\"it\": \"...\", \"en\": \"...\"}. null = dato mancante: in pagina compare un riquadro 'Da inserire'.",
     "titolo: nome breve del progetto, come negli studi di architettura (es. Casa CP), uguale nelle due lingue. sottotitolo: la riga descrittiva sotto il nome (cosa e dove), facoltativa.",
-    "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.jpg). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp). Come prepararle (WebP qualità 90, larghezze, niente ingrandimenti): _sorgenti/IMMAGINI.md e _sorgenti/immagini.py.",
+    "Foto: nome del file in assets/img/realizzazioni/ senza larghezza e estensione (es. outdoor-17 per outdoor-17-768.webp). Le foto nuove vanno in WebP in una sottocartella per progetto (es. soggiorno-scorrevole-alluminio/01 per soggiorno-scorrevole-alluminio/01-768.webp). Come prepararle (WebP qualità 90, larghezze, niente ingrandimenti): _sorgenti/IMMAGINI.md e _sorgenti/immagini.py.",
     "foto_intere: true = tutte le foto del progetto (copertina e galleria) compaiono intere, con le loro proporzioni, mai tagliate in altezza; senza, la copertina è in 16:9 e la galleria nei suoi riquadri.",
     "tipo: casa, commerciale, ristrutturazione, nuova-costruzione (anche più di uno).",
     "prodotto: finestre, porte, outdoor, oscuramento, arredo (anche più di uno).",
@@ -1165,7 +1165,7 @@
         "en": "dark-framed-glass-veranda"
       },
       "evidenza": true,
-      "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
+      "verifica": "Indicato come progetto reale il 2026-12-29 (prima era segnato come esempio). Testi e testimonianza sono quelli della bozza di dicembre: riconfermarli col cliente prima di passare al dominio definitivo.",
       "titolo": {
         "it": "Veranda vetrata con struttura scura",
         "en": "Dark-framed glass veranda"
@@ -1324,7 +1324,6 @@
           "en": "Laura and Matteo, Casalecchio di Reno"
         }
       },
-      "esempio": true,
       "linea": "outdoor"
     },
     {
@@ -1333,7 +1332,7 @@
         "en": "hillside-house-timber-windows"
       },
       "evidenza": false,
-      "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
+      "verifica": "Indicato come progetto reale il 2026-12-29 (prima era segnato come esempio). Testi e testimonianza sono quelli della bozza di dicembre: riconfermarli col cliente prima di passare al dominio definitivo.",
       "titolo": {
         "it": "Casa FT",
         "en": "Casa FT"
@@ -1511,7 +1510,6 @@
           "en": "Roberto and Anna, Sasso Marconi"
         }
       },
-      "esempio": true,
       "linea": "inliving"
     },
     {
@@ -1520,7 +1518,7 @@
         "en": "white-bioclimatic-pergola"
       },
       "evidenza": false,
-      "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
+      "verifica": "Indicato come progetto reale il 2026-12-29 (prima era segnato come esempio). Testi e testimonianza sono quelli della bozza di dicembre: riconfermarli col cliente prima di passare al dominio definitivo.",
       "titolo": {
         "it": "Pergola bioclimatica bianca con vetrate",
         "en": "White bioclimatic pergola with glass walls"
@@ -1655,7 +1653,6 @@
         },
         "autore": "Paolo, Castenaso"
       },
-      "esempio": true,
       "linea": "outdoor"
     },
     {
@@ -1664,7 +1661,7 @@
         "en": "apartment-white-french-windows"
       },
       "evidenza": false,
-      "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
+      "verifica": "Indicato come progetto reale il 2026-12-29 (prima era segnato come esempio). Testi e testimonianza sono quelli della bozza di dicembre: riconfermarli col cliente prima di passare al dominio definitivo.",
       "titolo": {
         "it": "Casa LM",
         "en": "Casa LM"
@@ -1818,7 +1815,6 @@
         },
         "autore": "Chiara, Bologna"
       },
-      "esempio": true,
       "linea": "inliving"
     },
     {
@@ -1827,7 +1823,7 @@
         "en": "attic-with-large-windows"
       },
       "evidenza": false,
-      "verifica": "ESEMPIO: luogo, anno, dati, testi e testimonianza sono INVENTATI per vedere l'impaginazione. Vanno sostituiti con quelli veri prima della pubblicazione. Anche il raggruppamento delle foto è da confermare.",
+      "verifica": "Indicato come progetto reale il 2026-12-29 (prima era segnato come esempio). Testi e testimonianza sono quelli della bozza di dicembre: riconfermarli col cliente prima di passare al dominio definitivo.",
       "titolo": {
         "it": "Casa EV",
         "en": "Casa EV"
@@ -1952,7 +1948,6 @@
           "en": "Elena and Stefano, San Lazzaro di Savena"
         }
       },
-      "esempio": true,
       "linea": "inliving"
     }
   ]

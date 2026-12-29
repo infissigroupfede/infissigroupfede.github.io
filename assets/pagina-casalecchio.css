@@ -1,0 +1,5 @@
+/* Sede di Casalecchio (IT e EN): stile solo di questa pagina, caricato dopo sito.css */
+.masonry.masonry--griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: var(--space-16); columns: auto; }
+@media (min-width: 1024px) { .masonry.masonry--griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
+.masonry--griglia > li { margin-bottom: 0; }
+.masonry--griglia .media { aspect-ratio: 3 / 2; }

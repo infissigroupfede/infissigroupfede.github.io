@@ -1,5 +1,7 @@
-# Credenziali dell'area riservata: restano solo sul server
-api/area/config.php
+# Credenziali di posta e database: restano solo sul server
+api/config.php
+# Pacchetto da caricare su Hostinger, creato da _sorgenti/hostinger/pacchetto.py
+_pacchetto/
 __pycache__/
 # Promemoria interni: restano solo sul computer
 _privato/

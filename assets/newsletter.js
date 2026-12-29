@@ -8,27 +8,25 @@
    Non compare in area riservata, privacy e cookie. Per rivederla: aggiungere ?newsletter all'indirizzo.
    Stile in /assets/newsletter.css, caricato da qui solo quando serve.
 
-   INVIO: con DEMO_MODE = true l'iscrizione è simulata. Per la messa online collegare ENDPOINT al
-   servizio scelto (Brevo, Mailchimp o simili) con doppia conferma via email; il servizio deve
-   rispondere 2xx se va a buon fine. Campi inviati: email, consenso, lingua, pagina, website (esca antispam).
+   INVIO: ENDPOINT salva l'iscrizione nel database e manda l'email di conferma (doppia conferma);
+   risponde 2xx se va a buon fine. Campi inviati: email, consenso, lingua, pagina, website (esca antispam).
    ===================================================================== */
 (() => {
   "use strict";
 
-  const DEMO_MODE = true;
   const ENDPOINT = "/api/newsletter.php";
   const KEY = "ig-newsletter";
   const AGAIN_AFTER = 180 * 864e5; // se chiusa senza iscriversi, ricompare dopo 6 mesi
   const DELAY = 12000;             // tempo sulla pagina prima di comparire
   const MIN_DELAY = 4000;          // minimo, anche se si scorre subito
   const SCROLL_SHARE = 0.4;        // quota di pagina letta che la fa comparire prima
-  const CSS = "/assets/newsletter.css?v=4";
+  const CSS = "/assets/newsletter.css?v=395099d4";
   /* Foto a rotazione nella finestra (decorative, alt vuoto): Finstral, Lualdi, Cromatica, una ogni 2 secondi.
      sizes tiene conto che sul computer la fascia è alta 480px: le foto orizzontali servono più larghe. */
   const SLIDES = [
-    { src: "/assets/img/finestre/finstral-soggiorno-1024.jpg", srcset: "/assets/img/finestre/finstral-soggiorno-768.jpg 768w, /assets/img/finestre/finstral-soggiorno-1024.jpg 1024w, /assets/img/finestre/finstral-soggiorno-1536.jpg 1536w", sizes: "(min-width: 768px) 860px, 100vw", w: 1024, h: 576 },
-    { src: "/assets/img/porte/lualdi-shoin-gallery-768.jpg", srcset: "/assets/img/porte/lualdi-shoin-gallery-768.jpg 768w", sizes: "(min-width: 768px) 700px, 100vw", w: 768, h: 531 },
-    { src: "/assets/img/superfici/cromatica-living-830.jpg", srcset: "/assets/img/superfici/cromatica-living-830.jpg 830w", sizes: "(min-width: 768px) 370px, 100vw", w: 830, h: 1173 },
+    { src: "/assets/img/finestre/finstral-soggiorno-1024.webp", srcset: "/assets/img/finestre/finstral-soggiorno-768.webp 768w, /assets/img/finestre/finstral-soggiorno-1024.webp 1024w, /assets/img/finestre/finstral-soggiorno-1536.webp 1536w", sizes: "(min-width: 768px) 860px, 100vw", w: 1024, h: 576 },
+    { src: "/assets/img/porte/lualdi-shoin-gallery-768.webp", srcset: "/assets/img/porte/lualdi-shoin-gallery-768.webp 768w", sizes: "(min-width: 768px) 700px, 100vw", w: 768, h: 531 },
+    { src: "/assets/img/superfici/cromatica-living-830.webp", srcset: "/assets/img/superfici/cromatica-living-830.webp 830w", sizes: "(min-width: 768px) 370px, 100vw", w: 830, h: 1173 },
   ];
   const SLIDE_EVERY = 2000;
 
@@ -172,11 +170,8 @@
       alertBox.textContent = "";
       try {
         if (!fd.get("website")) { // esca vuota: richiesta di una persona
-          if (DEMO_MODE) await new Promise((r) => setTimeout(r, 900));
-          else {
-            const res = await fetch(ENDPOINT, { method: "POST", body: fd, headers: { Accept: "application/json" } });
-            if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          }
+          const res = await fetch(ENDPOINT, { method: "POST", body: fd, headers: { Accept: "application/json" } });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
         }
         save("iscritto");
         form.hidden = true;

@@ -8,11 +8,10 @@ if (testo($d, "website") !== "") rispondi(200, ["ok" => true]); // campo trappol
 $nome = testo($d, "nome", 80);
 $cognome = testo($d, "cognome", 80);
 $email = mb_strtolower(testo($d, "email", 190));
-$password = (string)($d["password"] ?? "");
 
 if ($nome === "" || $cognome === "") errore(422, "nome", "Inserisci nome e cognome.");
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) errore(422, "email", "Inserisci un indirizzo email valido.");
-if (mb_strlen($password) < AREA_PASSWORD_MIN || strlen($password) > 200) errore(422, "password", "La password deve avere almeno " . AREA_PASSWORD_MIN . " caratteri.");
+$password = password_valida($d);
 if (($d["privacy"] ?? false) !== true) errore(422, "privacy", "Per registrarti accetta l'informativa privacy.");
 
 limita("registrazione", ip(), 5, 60);

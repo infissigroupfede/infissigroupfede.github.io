@@ -1,4 +1,4 @@
-# Anteprima su GitHub Pages: blocca l'indicizzazione dei motori di ricerca.
-# Da sostituire con il robots.txt definitivo quando il sito va online sul dominio vero.
+# Anteprima e dominio temporaneo: blocca l'indicizzazione dei motori di ricerca.
+# Su infissigroup.com .htaccess serve al suo posto robots-online.txt.
 User-agent: *
 Disallow: /

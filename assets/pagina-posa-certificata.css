@@ -1,0 +1,26 @@
+/* Posa certificata (IT e EN): stile solo di questa pagina, caricato dopo sito.css */
+.cert-badge { display: block; width: auto; height: calc(72px * var(--k, 1)); }
+.cert-badges { display: flex; align-items: center; gap: var(--space-24); margin-top: var(--space-16); }
+.rows .cert-badge { height: calc(88px * var(--k, 1)); margin-top: var(--space-8); }
+.rows .cert-badges .cert-badge { margin-top: 0; }
+a.zoomable { display: inline-block; cursor: zoom-in; transition: opacity var(--dur-fast) var(--ease); }
+a.zoomable:hover { opacity: 0.85; }
+a.zoomable img[src*="cribis-prime-company-attestato"] { box-shadow: 0 0 0 1px var(--color-line); }
+.lightbox.lightbox--doc { width: fit-content; height: fit-content; max-width: calc(100% - 32px); max-height: calc(100% - 32px); margin: auto; overflow: visible; background: transparent; color: var(--color-ink); cursor: zoom-out; }
+.lightbox.lightbox--doc { opacity: 0; transform: scale(0.92); transition: opacity 260ms var(--ease), transform 260ms var(--ease), overlay 260ms allow-discrete, display 260ms allow-discrete; }
+.lightbox.lightbox--doc[open] { opacity: 1; transform: none; }
+.lightbox--doc::backdrop { background: rgba(245, 244, 240, 0); cursor: zoom-out; transition: background-color 260ms var(--ease), overlay 260ms allow-discrete, display 260ms allow-discrete; }
+.lightbox--doc[open]::backdrop { background: rgba(245, 244, 240, 0.96); }
+@starting-style {
+  .lightbox.lightbox--doc[open] { opacity: 0; transform: scale(0.92); }
+  .lightbox--doc[open]::backdrop { background: rgba(245, 244, 240, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lightbox.lightbox--doc, .lightbox--doc::backdrop { transition: none; }
+}
+.lightbox--doc .lightbox__bar, .lightbox--doc .lightbox__foot { display: none; }
+.lightbox.lightbox--doc:focus, .lightbox.lightbox--doc:focus-visible { outline: none; }
+.lightbox--doc .lightbox__figure { padding: 0; overflow: visible; }
+.lightbox--doc .lightbox__img { width: auto; height: auto; max-width: calc(100vw - 48px); max-height: min(560px, calc(100dvh - 96px)); }
+.lightbox--doc .lightbox__img[src$=".svg"] { height: min(560px, calc(100dvh - 96px)); }
+.lightbox--doc .lightbox__img[src*="cribis"] { box-shadow: 0 0 0 1px var(--color-line), 0 16px 48px rgba(17, 46, 46, 0.12); }

@@ -1,50 +1,14 @@
 <?php
 /*
-  AREA RISERVATA: funzioni comuni a tutti gli endpoint di /api/area/.
-  Pensato per l'hosting condiviso Hostinger (PHP 8.1+, MySQL/MariaDB, mail() attiva).
-  Configurazione in config.php (copia di config.example.php, fuori dal repo).
-  Ogni endpoint risponde in JSON: { ok: true, ... } oppure { ok: false, errore: "codice", messaggio: "..." }.
+  AREA RISERVATA: funzioni comuni agli endpoint di /api/area/ (sessione, utente, limite dei tentativi).
+  Configurazione, database, email e risposte JSON stanno in /api/_comune.php.
 */
 declare(strict_types=1);
+require_once __DIR__ . "/../_comune.php";
 
 const AREA_SESSIONE = "ig_area";
 const AREA_PASSWORD_MIN = 10;
-
-function config(): array {
-  static $cfg = null;
-  if ($cfg === null) {
-    $file = __DIR__ . "/config.php";
-    if (!is_file($file)) rispondi(503, ["ok" => false, "errore" => "non_configurato", "messaggio" => "L'area riservata non è ancora attiva."]);
-    $cfg = require $file;
-  }
-  return $cfg;
-}
-
-function db(): PDO {
-  static $pdo = null;
-  if ($pdo === null) {
-    $c = config()["db"];
-    $pdo = new PDO("mysql:host={$c["host"]};dbname={$c["nome"]};charset=utf8mb4", $c["utente"], $c["password"], [
-      PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-      PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-      PDO::ATTR_EMULATE_PREPARES => false,
-    ]);
-  }
-  return $pdo;
-}
-
-function rispondi(int $stato, array $dati): never {
-  http_response_code($stato);
-  header("Content-Type: application/json; charset=utf-8");
-  header("Cache-Control: no-store");
-  header("X-Content-Type-Options: nosniff");
-  echo json_encode($dati, JSON_UNESCAPED_UNICODE);
-  exit;
-}
-
-function errore(int $stato, string $codice, string $messaggio): never {
-  rispondi($stato, ["ok" => false, "errore" => $codice, "messaggio" => $messaggio]);
-}
+const AREA_PASSWORD_MAX = 72; // byte: bcrypt ignora quello che viene dopo
 
 /* Sessione su cookie HttpOnly, Secure in HTTPS, SameSite=Lax */
 function avvia_sessione(): void {
@@ -53,7 +17,7 @@ function avvia_sessione(): void {
   session_set_cookie_params([
     "lifetime" => 0,
     "path" => "/",
-    "secure" => !empty($_SERVER["HTTPS"]) && $_SERVER["HTTPS"] !== "off",
+    "secure" => https(),
     "httponly" => true,
     "samesite" => "Lax",
   ]);
@@ -63,27 +27,36 @@ function avvia_sessione(): void {
 
 /* Le richieste POST arrivano solo dalle pagine del sito: stessa origine e intestazione aggiunta dallo script */
 function solo_post(): array {
-  if ($_SERVER["REQUEST_METHOD"] !== "POST") errore(405, "metodo", "Metodo non consentito.");
+  solo_stessa_origine();
   if (($_SERVER["HTTP_X_REQUESTED_WITH"] ?? "") !== "fetch") errore(403, "origine", "Richiesta non valida.");
-  $origine = $_SERVER["HTTP_ORIGIN"] ?? "";
-  if ($origine !== "" && parse_url($origine, PHP_URL_HOST) !== ($_SERVER["HTTP_HOST"] ?? "")) errore(403, "origine", "Richiesta non valida.");
   $dati = json_decode(file_get_contents("php://input") ?: "", true);
   if (!is_array($dati)) errore(400, "dati", "Dati non validi.");
   return $dati;
 }
 
-function testo(array $d, string $k, int $max = 120): string {
-  $v = trim((string)($d[$k] ?? ""));
-  return mb_substr(preg_replace('/\s+/u', " ", $v), 0, $max);
+function password_valida(array $d): string {
+  $p = is_string($d["password"] ?? null) ? $d["password"] : "";
+  if (mb_strlen($p) < AREA_PASSWORD_MIN) errore(422, "password", "La password deve avere almeno " . AREA_PASSWORD_MIN . " caratteri.");
+  if (strlen($p) > AREA_PASSWORD_MAX) errore(422, "password", "La password è troppo lunga: usa al massimo " . AREA_PASSWORD_MAX . " caratteri.");
+  return $p;
+}
+
+/* Impronta della password in sessione: quando la password cambia, gli accessi aperti altrove si chiudono */
+function impronta(string $password_hash): string {
+  return hash("sha256", $password_hash);
 }
 
 function utente_corrente(): ?array {
+  db(); // senza configurazione risponde subito "non_configurato": la pagina mostra l'avviso invece dei moduli
   avvia_sessione();
   $id = $_SESSION["utente_id"] ?? null;
   if (!$id) return null;
-  $q = db()->prepare("SELECT id, nome, cognome, email FROM area_utenti WHERE id = ?");
+  $q = db()->prepare("SELECT id, nome, cognome, email, password_hash FROM area_utenti WHERE id = ?");
   $q->execute([$id]);
-  return $q->fetch() ?: null;
+  $u = $q->fetch();
+  if (!$u || !hash_equals(impronta($u["password_hash"]), $_SESSION["impronta"] ?? "")) return null;
+  unset($u["password_hash"]);
+  return $u;
 }
 
 function richiedi_utente(): array {
@@ -95,7 +68,10 @@ function richiedi_utente(): array {
 function apri_sessione(int $id): void {
   avvia_sessione();
   session_regenerate_id(true);
+  $q = db()->prepare("SELECT password_hash FROM area_utenti WHERE id = ?");
+  $q->execute([$id]);
   $_SESSION["utente_id"] = $id;
+  $_SESSION["impronta"] = impronta((string)$q->fetchColumn());
   db()->prepare("UPDATE area_utenti SET ultimo_accesso = NOW() WHERE id = ?")->execute([$id]);
 }
 
@@ -108,19 +84,4 @@ function limita(string $tipo, string $chiave, int $max, int $minuti): void {
   $q->execute([$tipo, $h, $minuti]);
   if ((int)$q->fetchColumn() >= $max) errore(429, "troppi_tentativi", "Troppi tentativi. Riprova tra qualche minuto.");
   $pdo->prepare("INSERT INTO area_tentativi (tipo, chiave, quando) VALUES (?, ?, NOW())")->execute([$tipo, $h]);
-}
-
-function ip(): string {
-  return $_SERVER["REMOTE_ADDR"] ?? "";
-}
-
-function invia_mail(string $a, string $oggetto, string $corpo): bool {
-  $c = config()["mail"];
-  $intestazioni = [
-    "From" => "{$c["nome_mittente"]} <{$c["mittente"]}>",
-    "Reply-To" => $c["rispondi_a"] ?? $c["mittente"],
-    "Content-Type" => "text/plain; charset=utf-8",
-    "Content-Transfer-Encoding" => "8bit",
-  ];
-  return mail($a, "=?UTF-8?B?" . base64_encode($oggetto) . "?=", $corpo, $intestazioni, "-f" . $c["mittente"]);
 }

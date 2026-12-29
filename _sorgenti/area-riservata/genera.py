@@ -1,6 +1,7 @@
 """
 AREA RISERVATA: genera le tre pagine statiche dal modello privacy/index.html
-(stile, header, footer, dialog e script del sito restano identici).
+(header, footer, dialog e script del sito restano identici; lo stile delle tre pagine sta in
+/assets/pagina-area-riservata.css).
 
   /area-riservata/            accesso e registrazione
   /area-riservata/password/   recupero e nuova password
@@ -11,53 +12,13 @@ Se cambia il modello, rilanciarlo.
 """
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-MODELLO = (ROOT / "privacy" / "index.html").read_text(encoding="utf-8")
+sys.path.insert(0, str(ROOT / "_sorgenti"))
+import tipografia  # noqa: E402
 
-CSS = """
-.riservata { padding-block: 0 var(--section-space); }
-.riservata__head { display: grid; gap: var(--space-16); max-width: 46ch; margin-block: var(--space-16) clamp(32px, 4vw, 56px); }
-.riservata__head h1 { font-size: var(--fs-h1); line-height: 1.08; letter-spacing: -0.02em; }
-.riservata__grid { row-gap: var(--space-32); }
-.riservata__panel { display: grid; align-content: start; gap: var(--space-24); padding: var(--space-32) var(--space-24); border: 1px solid var(--color-line-calce); border-top: 2px solid var(--color-brand); border-radius: var(--radius); background: var(--color-bg); }
-.riservata__panel h2 { font-size: var(--fs-h3); line-height: 1.2; letter-spacing: -0.01em; }
-.riservata__panel form { display: grid; gap: var(--space-24); }
-.riservata__panel [hidden] { display: none; }
-@media (min-width: 768px) { .riservata__panel { padding: var(--space-48) 40px; } }
-@media (min-width: 1024px) {
-  .riservata__panel--a { grid-column: 1 / span 5; }
-  .riservata__panel--b { grid-column: 6 / -1; }
-  .riservata__panel--solo { grid-column: 1 / span 7; }
-}
-.riservata__benefits { display: grid; gap: var(--space-8); }
-.riservata__benefits li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: var(--space-12); color: var(--color-ardesia); }
-.riservata__benefits .icon { width: 20px; height: 20px; margin-top: 3px; color: var(--color-brand); }
-.riservata__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-8) var(--space-24); }
-.riservata-alert { display: flex; align-items: flex-start; gap: var(--space-12); padding: var(--space-16); border: 1px solid var(--color-error); border-radius: var(--radius); color: var(--color-error); font-size: var(--fs-small); }
-.riservata-alert[hidden] { display: none; }
-.riservata-off { display: grid; gap: var(--space-8); margin-bottom: var(--space-32); padding: var(--space-16) var(--space-24); border-left: 2px solid var(--color-brand); background: var(--color-bg); }
-.riservata-off[hidden] { display: none; }
-.riservata-off p:first-child { font-weight: 600; }
-.pw { position: relative; }
-.pw .input { padding-right: 96px; }
-.pw__toggle { position: absolute; top: 4px; right: 4px; min-width: 80px; min-height: 40px; padding: 0 12px; border: 0; border-radius: var(--radius); background: transparent; color: var(--color-brand); font: 500 0.9375rem var(--font-text); cursor: pointer; }
-.pw__toggle:hover { background: var(--color-calce); color: var(--color-brand-dark); }
-.riservata__user { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-16); margin-bottom: clamp(32px, 4vw, 56px); padding-block: var(--space-16); border-block: 1px solid var(--color-line-calce); }
-.riservata__user[hidden] { display: none; }
-.docs { display: grid; gap: clamp(40px, 5vw, 64px); }
-.docs__title { margin-bottom: var(--space-16); font-size: var(--fs-h3); line-height: 1.2; letter-spacing: -0.01em; }
-.docs__list { display: grid; border-top: 1px solid var(--color-line-calce); }
-.doc__link { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: var(--space-16); min-height: 72px; padding: var(--space-16) var(--space-8); border-bottom: 1px solid var(--color-line-calce); color: var(--color-ink); text-decoration: none; transition: background-color var(--dur-fast) var(--ease); }
-.doc__link:hover { background: var(--color-bg); }
-.doc__icon { width: 24px; height: 24px; color: var(--color-brand); }
-.doc__body { display: grid; gap: 2px; }
-.doc__name { font-weight: 500; overflow-wrap: anywhere; }
-.doc__meta { color: var(--color-ardesia); font-size: var(--fs-small); }
-.doc__cta { color: var(--color-brand); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.doc__link:hover .doc__cta { color: var(--color-brand-dark); }
-.docs__loading { color: var(--color-ardesia); }
-"""
+MODELLO = (ROOT / "privacy" / "index.html").read_text(encoding="utf-8")
 
 OFF = """      <div class="riservata-off" data-area-off role="status" hidden>
         <p>L'area riservata non è ancora attiva.</p>
@@ -226,9 +187,10 @@ def pagina(percorso, p):
     s = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{p["descr"]}">', s, count=1)
     s = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', s, count=1)
     s = re.sub(r'<script type="application/ld\+json">.*?</script>\n', "", s, count=1, flags=re.S)
-    s = s.replace("\n</style>", CSS + "</style>", 1)
-    s, n = re.subn(r'(<script src="/assets/accessibilita\.js[^"]*" defer></script>)', r'\1\n<script src="/assets/area-riservata.js" defer></script>', s, count=1)
-    assert n == 1, (percorso, "script accessibilità non trovato")
+    s, n = re.subn(r'(<link rel="stylesheet" href="/assets/sito\.css[^"]*">\n)', r'\1<link rel="stylesheet" href="/assets/pagina-area-riservata.css?v=1">\n', s, count=1)
+    assert n == 1, (percorso, "sito.css non trovato")
+    s, n = re.subn(r'(<script src="/assets/newsletter\.js[^"]*" defer></script>)', r'\1\n<script src="/assets/area-riservata.js?v=1" defer></script>', s, count=1)
+    assert n == 1, (percorso, "script newsletter non trovato")
     main = f'<main id="main" tabindex="-1">\n  <section class="section--calce riservata" aria-labelledby="page-title">\n    <div class="container">\n{p["main"]}\n    </div>\n  </section>\n</main>'
     s = re.sub(r'<main id="main" tabindex="-1">.*?</main>', lambda m: main, s, count=1, flags=re.S)
     s = s.replace('href="/privacy/" aria-current="page"', 'href="/privacy/"')
@@ -237,6 +199,7 @@ def pagina(percorso, p):
     s = s.replace('<a href="/en/privacy/" hreflang="en" lang="en">', '<a href="/en/" hreflang="en" lang="en">')
     for k in ("INFORMATIVA PRIVACY", "/en/privacy/", "Informativa privacy:"):
         assert k not in s.split("<main")[0], (percorso, k)
+    s = tipografia.fix_html(s, tipografia.lang_of(s))
     out = ROOT / percorso / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(s, encoding="utf-8", newline="")

@@ -3,10 +3,9 @@
 require __DIR__ . "/_lib.php";
 
 $d = solo_post();
-$token = (string)($d["token"] ?? "");
-$password = (string)($d["password"] ?? "");
+$token = testo($d, "token", 100);
 if (!preg_match('/^[a-f0-9]{64}$/', $token)) errore(400, "link", "Il link non è valido. Chiedi un nuovo link.");
-if (mb_strlen($password) < AREA_PASSWORD_MIN || strlen($password) > 200) errore(422, "password", "La password deve avere almeno " . AREA_PASSWORD_MIN . " caratteri.");
+$password = password_valida($d);
 
 limita("reset_nuova", ip(), 10, 60);
 

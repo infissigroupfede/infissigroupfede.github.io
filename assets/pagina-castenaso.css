@@ -1,0 +1,7 @@
+/* Sede di Castenaso (IT e EN): stile solo di questa pagina, caricato dopo sito.css */
+.masonry.masonry--griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: var(--space-16); columns: auto; }
+@media (min-width: 1024px) { .masonry.masonry--griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
+.masonry--griglia > li { margin-bottom: 0; }
+.masonry--griglia .media { aspect-ratio: 3 / 2; }
+.masonry--griglia > .masonry__v { position: relative; grid-row: span 2; }
+.masonry--griglia > .masonry__v .media { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }

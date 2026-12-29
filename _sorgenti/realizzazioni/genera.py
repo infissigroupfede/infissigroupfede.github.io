@@ -6,7 +6,7 @@ foto grandi in sequenza editoriale, barra delle sezioni in basso.
   /realizzazioni/<slug>/       pagina di ogni progetto
   /en/projects/ e /en/projects/<slug>/   le stesse in inglese
 Le pagine elenco attuali fanno da guscio (head, header, footer, dialog, script): si sostituiscono
-intestazione, dati strutturati e <main>. Stile e script dei componenti li aggiunge componenti.py.
+intestazione, dati strutturati e <main>. Stile e script stanno in /assets/sito.css e /assets/sito.js.
 
 Uso, dalla cartella del sito:  python _sorgenti/realizzazioni/genera.py
 """
@@ -92,8 +92,8 @@ def label(lang, key):
     return (TIPI.get(key) or PRODOTTI[key])[0 if lang == "it" else 1]
 
 # ------------------------------------------------------------------ foto
-# JPEG nella cartella principale (es. outdoor-17) oppure WebP in una sottocartella per progetto
-# (es. soggiorno-scorrevole-alluminio/01): l'estensione si ricava dai file presenti.
+# Foto WebP nella cartella principale (es. outdoor-17) o in una sottocartella per progetto
+# (es. soggiorno-scorrevole-alluminio/01). Per qualcuna resta anche il JPG, usato solo nelle anteprime social.
 def image_size(p):
     b = p.read_bytes()
     if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
@@ -121,6 +121,10 @@ def widths(name):
     return ws
 
 def src(name, w): return f"/assets/img/realizzazioni/{name}-{w}.{ext(name)}"
+def og(name, w):
+    """Anteprima social: JPG se c'è (lo leggono tutte le app), altrimenti WebP"""
+    jpg = f"{name}-{w}.jpg"
+    return f"/assets/img/realizzazioni/{jpg}" if (IMG_DIR / jpg).is_file() else src(name, w)
 def largest(name): return src(name, widths(name)[-1])
 
 def img(name, alt, sizes, min_w=768, eager=False, cls="media"):
@@ -468,7 +472,7 @@ def run():
         t = L[lang]
         cover = PROJECTS[0]["copertina"]["foto"]
         s = page(shells[lang], lang, path=t["base"], it=L["it"]["base"], en=L["en"]["base"], title=t["list_title"], desc=t["list_desc"],
-                 og=src(cover, 1024), kind="CollectionPage", nav_current=True, noindex=bool(demo),
+                 og=og(cover, 1024), kind="CollectionPage", nav_current=True, noindex=bool(demo),
                  crumbs_ld=[(t["home"], "Home"), (t["base"], t["section"])], main_html=list_page(lang))
         write(t["base"], s)
         for key in LINES:
@@ -477,7 +481,7 @@ def run():
             shell = (ROOT / c["path"].lstrip("/") / "index.html").read_bytes().decode("utf-8")
             has_demo = any(p.get("esempio") for p in PROJECTS if p["linea"] == key)
             s = page(shell, lang, path=c["path"], it=other["it"], en=other["en"], title=c["title"], desc=c["desc"],
-                     og=src(c["cover"], 1024), kind="CollectionPage", nav_current=False, noindex=has_demo,
+                     og=og(c["cover"], 1024), kind="CollectionPage", nav_current=False, noindex=has_demo,
                      crumbs_ld=[(t["home"], "Home"), (t["base"], t["section"]), (c["path"], c["crumb"])], main_html=line_page(lang, key))
             write(c["path"], s)
         for p in PROJECTS:
@@ -486,7 +490,7 @@ def run():
             where = f" a {tr(p['luogo'], lang)}" if (lang == "it" and p["luogo"]) else (f" in {tr(p['luogo'], lang)}" if p["luogo"] else "")
             s = page(shells[lang], lang, path=url(p, lang), it=url(p, "it"), en=url(p, "en"),
                      title=t["p_title"].format(t=full) if full == title else full, desc=t["p_desc"].format(t=full_title(p, lang, ", "), where=where),
-                     og=src(p["copertina"]["foto"], 1024), kind="WebPage", nav_current=False, noindex=bool(p.get("esempio")),
+                     og=og(p["copertina"]["foto"], 1024), kind="WebPage", nav_current=False, noindex=bool(p.get("esempio")),
                      crumbs_ld=[(t["home"], "Home"), (t["base"], t["section"]), (url(p, lang), title)], main_html=project_page(p, lang))
             write(url(p, lang), s)
     print(f"generate: 2 pagine elenco, 4 pagine di linea e {2 * len(PROJECTS)} pagine progetto")

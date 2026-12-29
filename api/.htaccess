@@ -1,0 +1,5 @@
+# Dal web si raggiungono solo gli endpoint: configurazione e funzioni comuni (nomi che iniziano con _) mai
+<FilesMatch "^(_.*\.php|config(\.example)?\.php)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
