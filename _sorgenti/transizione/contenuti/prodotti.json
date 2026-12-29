@@ -1,0 +1,113 @@
+{
+ "percorso": "/prodotti/",
+ "briciole": [
+  [
+   "Prodotti",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "h1_html": "Visita i nostri showroom di infissi a <a href=\"/infissi-castenaso-bologna/\">Castenaso</a> (Bologna) e a <a href=\"/infissi-casalecchio-bologna/\">Casalecchio</a> di Reno.",
+   "testi": [
+    "<strong>Infissi Group</strong> per la tua casa"
+   ],
+   "bottone": "Richiedi un preventivo",
+   "foto": {
+    "file": "/assets/img/transizione/prodotti-1",
+    "alt": "Soggiorno con grandi vetrate in legno affacciate su un bosco"
+   },
+   "marchi": [
+    [
+     "finstral",
+     "https://www.finstral.com/it/home/1-0.html"
+    ],
+    [
+     "bertolotto",
+     "https://www.bertolotto.com/"
+    ],
+    [
+     "gradhermetic",
+     "https://www.gradhermetic.com/index.php/it"
+    ],
+    [
+     "mvline",
+     "https://mvline.it/"
+    ],
+    [
+     "mottura",
+     "https://mottura.com/"
+    ],
+    [
+     "gaviota",
+     "https://www.gaviotagroup.it/"
+    ]
+   ]
+  },
+  {
+   "tipo": "aree",
+   "fondo": "unita",
+   "titolo": "Prodotti",
+   "voci": [
+    {
+     "nome": "Finestre",
+     "link": "/vendita-finestre-finstral-bologna-infissi-group/",
+     "foto": {
+      "file": "/assets/img/finestre/finstral-facciata-bianca",
+      "alt": "Facciata bianca con una finestra Finstral dal telaio scuro tra le piante di bambù"
+     }
+    },
+    {
+     "nome": "Porte",
+     "link": "/porte/",
+     "foto": {
+      "file": "/assets/img/porte/bertolotto-legno",
+      "alt": "Porta Bertolotto con telaio in legno e anta a venature orizzontali, aperta su un soggiorno"
+     }
+    },
+    {
+     "nome": "Infissi di sicurezza",
+     "link": "/sicurezza/",
+     "foto": {
+      "file": "/assets/img/porte/oikos-tekno-tabacco",
+      "alt": "Ingresso con porta blindata Oikos Tekno laccata color tabacco a filo muro, con maniglione in acciaio"
+     }
+    },
+    {
+     "nome": "Zanzariere",
+     "link": "/zanzariere/",
+     "foto": {
+      "file": "/assets/img/transizione/zanzariere-3",
+      "alt": "Zanzariera verticale su una grande apertura verso la terrazza"
+     }
+    },
+    {
+     "nome": "Outdoor",
+     "link": "/infissi-per-esterno/",
+     "foto": {
+      "file": "/assets/img/outdoor/gaviota-climatika-plus",
+      "alt": "Pergola bioclimatica Gaviota Climatika Plus bianca con lamelle orientabili, accanto a una piscina"
+     }
+    },
+    {
+     "nome": "Tapparelle e Veneziane",
+     "link": "/tapparelle-veneziane-bologna/",
+     "foto": {
+      "file": "/assets/img/transizione/veneziane-2",
+      "alt": "Bagno con vasca e veneziane in legno abbassate sulle grandi finestre"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

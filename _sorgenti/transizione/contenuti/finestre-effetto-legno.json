@@ -1,0 +1,79 @@
+{
+ "percorso": "/finestre-effetto-legno/",
+ "briciole": [
+  [
+   "Finestre",
+   "/vendita-finestre-finstral-bologna-infissi-group/"
+  ],
+  [
+   "Finestre effetto legno",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Vivi l’eleganza di una casa</strong>",
+    "Con infissi ad effetto legno: <strong>Natura &amp; Design insieme.</strong>"
+   ],
+   "marchi": [
+    [
+     "finstral",
+     "https://www.finstral.com/it/home/1-0.html"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/effetto-legno-1",
+    "alt": "Veranda con finestre effetto legno affacciate su un bosco, con divano e piante"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Finestre Effetto Legno",
+   "testi": [
+    "Tecnologia &amp; Isolamento",
+    "Finestre che durano nel tempo.",
+    "Scegli le finestre effetto legno di Infissi Group.",
+    "Vieni a scoprire i nostri showroom a Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "punti": [
+    "Estetica e Calore",
+    "Facilità di Manutenzione",
+    "Design versatile"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "finestre",
+   "foto": {
+    "file": "/assets/img/transizione/effetto-legno-2",
+    "alt": "Soggiorno al tramonto con grandi vetrate dai profili scuri, camino acceso e divani color cuoio"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Il sogno prende forma",
+   "foto": [
+    {
+     "file": "/assets/img/transizione/effetto-legno-4",
+     "alt": "Soggiorno a doppia altezza con scala in legno, soppalco e grandi finestre"
+    },
+    {
+     "file": "/assets/img/transizione/effetto-legno-3",
+     "alt": "Soggiorno con camino e vetrate a tutta altezza affacciate sul bosco, di sera"
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre"
+  }
+ ]
+}

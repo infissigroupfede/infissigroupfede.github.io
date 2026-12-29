@@ -1,0 +1,85 @@
+{
+ "percorso": "/finestre-in-legno-alluminio/",
+ "briciole": [
+  [
+   "Finestre",
+   "/vendita-finestre-finstral-bologna-infissi-group/"
+  ],
+  [
+   "Finestre in Legno Alluminio",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>L’eccellenza</strong> in versione smart."
+   ],
+   "marchi": [
+    [
+     "cosmet",
+     "https://cosmetgroup.it/azienda/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-smartwood-1",
+    "alt": "Soggiorno con finestre in legno e alluminio Cosmet SmartWood"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "titolo": "Finestre in Legno Alluminio",
+   "testi": [
+    "Le finestre in legno e alluminio combinano due materiali diversi e complementari: il calore e la naturale eleganza del legno negli ambienti interni, la praticità dell’alluminio sul lato esterno.",
+    "Il legno contribuisce a creare spazi accoglienti e valorizza l’arredamento con le sue venature e finiture naturali. All’esterno, l’alluminio protegge l’infisso dall’esposizione agli agenti atmosferici e ne facilita la manutenzione.",
+    "La combinazione dei due materiali offre inoltre un’ampia libertà progettuale: colori e finiture possono essere scelti in modo indipendente per l’interno e l’esterno, adattando la finestra sia allo stile degli ambienti sia all’architettura dell’edificio.",
+    "Infissi Group propone soluzioni in legno e alluminio capaci di interpretare progetti e stili diversi, coniugando il carattere naturale del legno con le esigenze dell’abitare contemporaneo.",
+    "Ti aspettiamo nei nostri showroom: alla <strong>Home Design Gallery</strong> di Villanova di Castenaso (Bologna) e all’<strong>Atelier Casalecchio</strong> di Casalecchio di Reno, per scoprire le nostre soluzioni e trovare la finestra in legno e alluminio più adatta al tuo progetto."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "COSMET Group",
+   "titolo": "Scopri le finestre in legno e alluminio SmartWood",
+   "testi": [
+    "Infissi Group presenta SmartWood, l’innovativa finestra in legno e alluminio di Cosmet Group, progettata per rendere l’eccellenza più accessibile.",
+    "Grazie a una configurazione intelligente dei materiali e a tecniche produttive all’avanguardia, SmartWood unisce il calore e l’eleganza del legno alla resistenza dell’alluminio, offrendo elevate prestazioni termo-acustiche, sicurezza e durata nel tempo.",
+    "Una soluzione di alta gamma dal design raffinato, pensata per chi cerca qualità, efficienza energetica e solidità, con un rapporto qualità-prezzo altamente competitivo.",
+    "La qualità dei materiali si accompagna inoltre a una particolare attenzione alla sostenibilità: Cosmet Group ha ottenuto la certificazione FSC®, che garantisce il rispetto di rigorosi standard nella gestione responsabile del legno e della filiera produttiva.",
+    "Ti aspettiamo nei nostri showroom per trovare la soluzione più adatta al tuo progetto."
+   ],
+   "punti": [
+    "Elevato isolamento termo-acustico",
+    "Legno da filiera certificata FSC®",
+    "Efficienza energetica",
+    "Resistenza e durata nel tempo"
+   ],
+   "foto": {
+    "file": "/assets/img/finestre/cosmet-smartwood-sezione",
+    "alt": "Sezione del profilo Cosmet SmartWood: rivestimento esterno in alluminio nero e legno all’interno, con doppio vetro"
+   },
+   "collegamenti": [
+    [
+     "Scarica il catalogo",
+     "https://cosmetgroup.it/smartwood/#scarica"
+    ],
+    [
+     "Scopri i prodotti",
+     "https://cosmetgroup.it/smartwood/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre"
+  }
+ ]
+}

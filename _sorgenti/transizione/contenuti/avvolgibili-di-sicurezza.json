@@ -1,0 +1,88 @@
+{
+ "percorso": "/avvolgibili-di-sicurezza/",
+ "briciole": [
+  [
+   "Sistemi oscuranti",
+   "/sistemi-oscuranti-per-finestre-bologna/"
+  ],
+  [
+   "Avvolgibili di Sicurezza",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> le schermature giuste per te."
+   ],
+   "marchi": [
+    "tekline"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/avvolgibili-2",
+    "alt": "Soggiorno moderno aperto sul giardino con schermature a lamelle sulle vetrate"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Avvolgibili di Sicurezza"
+   ],
+   "titolo": "TEKLINE",
+   "testi": [
+    "Innovazione tecnologica, ricerca progettuale e attenzione al comfort abitativo definiscono l’identità di Tekline, azienda italiana specializzata nello sviluppo di sistemi evoluti per il foro finestra.",
+    "Dalle schermature solari di sicurezza agli avvolgibili, dalle zanzariere ai sistemi di automazione, Tekline propone soluzioni che integrano funzionalità, protezione ed estetica contemporanea.",
+    "Attraverso una costante attività di ricerca e sviluppo, l’azienda realizza prodotti capaci di migliorare il controllo della luce naturale, la privacy e la sicurezza, offrendo nuove possibilità di integrazione con l’architettura."
+   ],
+   "punti": [
+    "Schermature intelligenti",
+    "Controllo di luce e privacy",
+    "Sicurezza integrata",
+    "Innovazione progettuale"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "avvolgibili",
+   "foto": {
+    "file": "/assets/img/transizione/avvolgibili-3",
+    "alt": "Avvolgibili Tekline Skerma effetto legno su due grandi portefinestre"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/transizione/avvolgibili-4",
+     "alt": "Avvolgibile Tekline Skerma 65 a lamelle chiare in un soggiorno affacciato sul bosco"
+    },
+    {
+     "file": "/assets/img/transizione/avvolgibili-5",
+     "alt": "Soggiorno con avvolgibile Tekline Skerma 65 a lamelle abbassato dietro il divano"
+    },
+    {
+     "file": "/assets/img/transizione/avvolgibili-7",
+     "alt": "Stanza con schermature a lamelle orientabili che filtrano il sole sul parquet"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri le collezioni TEKLINE",
+     "https://www.tekline.it/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "avvolgibili"
+  }
+ ]
+}

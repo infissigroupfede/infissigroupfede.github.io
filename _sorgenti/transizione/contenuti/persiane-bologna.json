@@ -1,0 +1,51 @@
+{
+ "percorso": "/persiane-bologna/",
+ "briciole": [
+  [
+   "Sistemi oscuranti",
+   "/sistemi-oscuranti-per-finestre-bologna/"
+  ],
+  [
+   "Persiane",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Regala alla tua casa il meglio."
+   ],
+   "marchi": null,
+   "foto": {
+    "file": "/assets/img/home/area-persiane",
+    "alt": "Facciata in mattoni con persiane in legno e portefinestre bianche"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Persiane",
+   "testi": [
+    "Infissi Group è specializzato nella vendita di persiane a Bologna, proponendo soluzioni innovative e di alta qualità per ogni tipo di esigenza, con un’ampia scelta di modelli e finiture.",
+    "Richiedi un appuntamento con un consulente nei nostri store di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "persiane",
+   "foto": {
+    "file": "/assets/img/transizione/persiane-2",
+    "alt": "Persiane scure aperte su una facciata in pietra, tra le piante"
+   }
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "persiane"
+  }
+ ]
+}

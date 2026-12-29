@@ -18,17 +18,16 @@
     "<strong>Infissi in PVC o in alluminio.</strong>",
     "Scegli il meglio per la tua casa."
    ],
-   "marchio": {
-    "file": "/assets/img/partner/finstral.svg",
-    "nome": "Finstral",
-    "larghezza": 127,
-    "altezza": 20,
-    "link": "https://www.finstral.com/it/home/1-0.html"
-   },
    "foto": {
     "file": "/assets/img/home/hero-finstral-villa",
     "alt": "Villa contemporanea al tramonto con grandi finestre e scorrevoli Finstral illuminati, sullo sfondo le montagne"
-   }
+   },
+   "marchi": [
+    [
+     "finstral",
+     "https://www.finstral.com/it/home/1-0.html"
+    ]
+   ]
   },
   {
    "tipo": "testo",

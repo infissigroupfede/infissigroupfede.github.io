@@ -1,0 +1,96 @@
+{
+ "percorso": "/scale-darredo/",
+ "briciole": [
+  [
+   "Prodotti",
+   "/prodotti/"
+  ],
+  [
+   "Scale d’Arredo",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> soluzioni di design per la tua casa."
+   ],
+   "marchi": [
+    "mobirolo"
+   ],
+   "foto": {
+    "file": "/assets/img/scale/mobirolo-rexal-mono-xr-1",
+    "alt": "Scala Mobirolo Rexal Mono XR con gradini in legno massello e ringhiera in vetro accanto a una vetrata sul giardino"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Scale d'Arredo"
+   ],
+   "titolo": "MOBIROLO",
+   "testi": [
+    "La scala diventa protagonista dell’architettura d’interni con Mobirolo, azienda italiana che dal 1966 coniuga esperienza manifatturiera, ricerca estetica e qualità costruttiva.",
+    "Dalle scale a giorno alle soluzioni a chiocciola, fino ai modelli sospesi e dal design minimale, ogni progetto nasce per valorizzare gli ambienti e interpretare le esigenze dello spazio contemporaneo.",
+    "Legno massello, acciaio e finiture ricercate si incontrano in realizzazioni su misura, dove solidità strutturale, comfort e cura dei dettagli trasformano un elemento funzionale in una componente distintiva dell’arredamento."
+   ],
+   "punti": [
+    "Design architettonico",
+    "Solidità strutturale",
+    "Lavorazioni su misura",
+    "Materiali selezionati"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "scale",
+   "foto": {
+    "file": "/assets/img/scale/mobirolo-akura-60-up-1",
+    "alt": "Scala Mobirolo Akura 60 UP con gradini in legno sospesi e ringhiera a bacchette verticali da terra a soffitto in un soggiorno"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/scale/mobirolo-rexal-mono-up-1",
+     "alt": "Scala Mobirolo Rexal Mono UP con gradini chiari sospesi e ringhiera verticale nera davanti a una parete verde"
+    },
+    {
+     "file": "/assets/img/scale/mobirolo-akura-60-up-2",
+     "alt": "Scala Mobirolo Akura 60 UP vista di lato, con gradini in legno scuro e ringhiera verticale illuminata dall’alto"
+    },
+    {
+     "file": "/assets/img/scale/mobirolo-rexal-mono-up-2",
+     "alt": "Scala Mobirolo Rexal Mono UP bianca con ringhiera a bacchette verticali sopra un letto di ciottoli"
+    },
+    {
+     "file": "/assets/img/scale/mobirolo-akura-60-up-3",
+     "alt": "Rampa della scala Mobirolo Akura 60 UP tra la parete e le bacchette verticali della ringhiera"
+    },
+    {
+     "file": "/assets/img/scale/mobirolo-rexal-mono-xr-2",
+     "alt": "Scala Mobirolo Rexal Mono XR vista di fronte, con struttura laterale scura e gradini in legno sospesi"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri le collezioni Mobirolo",
+     "https://www.mobirolo.com/ringhiere/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "scale"
+  }
+ ]
+}

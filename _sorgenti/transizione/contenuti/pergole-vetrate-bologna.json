@@ -1,0 +1,108 @@
+{
+ "percorso": "/pergole-vetrate-bologna/",
+ "briciole": [
+  [
+   "Infissi per esterno",
+   "/infissi-per-esterno/"
+  ],
+  [
+   "Pergole e Vetrate",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> Spazio, luce e libertà."
+   ],
+   "marchi": [
+    [
+     "gaviota",
+     "https://www.gaviotagroup.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/outdoor/gaviota-pergo-clima-s",
+    "alt": "Pergola bioclimatica Gaviota Pergo Clima S bianca su un patio con tavolo da pranzo"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Pergole e Vetrate"
+   ],
+   "titolo": "Pergole",
+   "testi": [
+    "Infissi Group è rivenditore ufficiale Gaviota per le Pergole a Bologna, offrendo soluzioni innovative e di alta qualità per ogni esigenza.",
+    "Vieni a trovarci nei nostri showroom di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "outdoor",
+   "foto": {
+    "file": "/assets/img/outdoor/gaviota-climatika-plus",
+    "alt": "Pergola bioclimatica Gaviota Climatika Plus bianca con lamelle orientabili, accanto a una piscina"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "Infissi Group",
+   "titolo": "Vendita vetrate a Bologna.",
+   "sottotitolo": "Vetrate",
+   "testi": [
+    "Infissi Group è rivenditore ufficiale Gaviota per le Vetrate a Bologna, proponendo soluzioni innovative e su misura per valorizzare e proteggere gli ambienti esterni.",
+    "Prenota un appuntamento con un nostro consulente nei punti vendita di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "outdoor",
+   "foto": {
+    "file": "/assets/img/outdoor/gaviota-vetrate",
+    "alt": "Vetrate Gaviota a tutta altezza che chiudono un porticato in legno, al tramonto"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/outdoor/gaviota-pergola-sera",
+     "alt": "Pergola Gaviota illuminata di sera a bordo piscina"
+    },
+    {
+     "file": "/assets/img/outdoor/gaviota-zoe",
+     "alt": "Pergola Gaviota Zoe con copertura vetrata e tavolo da giardino su una terrazza"
+    },
+    {
+     "file": "/assets/img/outdoor/gaviota-pergola-autoportante",
+     "alt": "Pergola autoportante Gaviota a bordo piscina, davanti a una casa con grandi vetrate"
+    },
+    {
+     "file": "/assets/img/outdoor/gaviota-pergo-classic-s",
+     "alt": "Pergola Gaviota Pergo Classic S con struttura scura su una terrazza accanto a una piscina"
+    },
+    {
+     "file": "/assets/img/outdoor/gaviota-pergo-clima-s",
+     "alt": "Pergola bioclimatica Gaviota Pergo Clima S bianca su un patio con tavolo da pranzo"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri il catalogo Gaviota",
+     "https://www.gaviotagroup.it/tende-da-sole/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "outdoor"
+  }
+ ]
+}

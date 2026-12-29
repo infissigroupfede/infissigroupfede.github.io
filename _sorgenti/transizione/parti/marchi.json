@@ -1,0 +1,134 @@
+{
+ "iso-9001-2015-120": {
+  "file": "/assets/img/partner/iso-9001-2015-120.webp",
+  "nome": "Logo ISO 9001:2015",
+  "larghezza": 120,
+  "altezza": 120
+ },
+ "ift-rosenheim": {
+  "file": "/assets/img/partner/ift-rosenheim.svg",
+  "nome": "Logo ift Rosenheim",
+  "larghezza": 94,
+  "altezza": 114
+ },
+ "finstral": {
+  "file": "/assets/img/partner/finstral.svg",
+  "nome": "Finstral",
+  "larghezza": 136,
+  "altezza": 22
+ },
+ "cosmet": {
+  "file": "/assets/img/partner/cosmet.svg",
+  "nome": "Cosmet Group",
+  "larghezza": 133,
+  "altezza": 24
+ },
+ "bertolotto": {
+  "file": "/assets/img/partner/bertolotto.webp",
+  "nome": "Bertolotto Porte",
+  "larghezza": 130,
+  "altezza": 35
+ },
+ "tecnografica": {
+  "file": "/assets/img/partner/tecnografica.webp",
+  "nome": "Tecnografica",
+  "larghezza": 137,
+  "altezza": 31
+ },
+ "cromatica-marcegaglia": {
+  "file": "/assets/img/partner/cromatica-marcegaglia.webp",
+  "nome": "Cromatica Marcegaglia",
+  "larghezza": 140,
+  "altezza": 32
+ },
+ "mottura": {
+  "file": "/assets/img/partner/mottura.svg",
+  "nome": "Mottura",
+  "larghezza": 141,
+  "altezza": 29
+ },
+ "mobirolo": {
+  "file": "/assets/img/partner/mobirolo.webp",
+  "nome": "Mobirolo",
+  "larghezza": 136,
+  "altezza": 26
+ },
+ "lualdi": {
+  "file": "/assets/img/partner/lualdi.webp",
+  "nome": "Lualdi",
+  "larghezza": 104,
+  "altezza": 38
+ },
+ "linvisibile": {
+  "file": "/assets/img/partner/linvisibile.webp",
+  "nome": "Linvisibile",
+  "larghezza": 150,
+  "altezza": 22
+ },
+ "oikos": {
+  "file": "/assets/img/partner/oikos.webp",
+  "nome": "Oikos",
+  "larghezza": 129,
+  "altezza": 25
+ },
+ "dierre": {
+  "file": "/assets/img/partner/dierre.svg",
+  "nome": "Dierre",
+  "larghezza": 102,
+  "altezza": 46
+ },
+ "gradhermetic": {
+  "file": "/assets/img/partner/gradhermetic.svg",
+  "nome": "Gradhermetic",
+  "larghezza": 135,
+  "altezza": 30
+ },
+ "tekline": {
+  "file": "/assets/img/partner/tekline.webp",
+  "nome": "Tekline",
+  "larghezza": 133,
+  "altezza": 38
+ },
+ "bologna-fc-premium-partner-320": {
+  "file": "/assets/img/partner/bologna-fc-premium-partner-320.webp",
+  "nome": "Bologna FC 1909, Premium Partner",
+  "larghezza": 240,
+  "altezza": 56
+ },
+ "gaviota": {
+  "file": "/assets/img/partner/gaviota.svg",
+  "nome": "Gaviota",
+  "larghezza": 110,
+  "altezza": 24
+ },
+ "hormann-v2": {
+  "file": "/assets/img/partner/hormann-v2.svg",
+  "nome": "Hörmann",
+  "larghezza": 140,
+  "altezza": 21
+ },
+ "ballan": {
+  "file": "/assets/img/partner/ballan.webp",
+  "nome": "Ballan",
+  "larghezza": 112,
+  "altezza": 36
+ },
+ "donelli": {
+  "file": "/assets/img/partner/donelli.webp",
+  "nome": "Donelli Avvolgibili",
+  "larghezza": 132,
+  "altezza": 35
+ },
+ "zanzar-sistem": {
+  "file": "/assets/img/partner/zanzar-sistem.webp",
+  "nome": "Zanzar Sistem",
+  "larghezza": 104,
+  "altezza": 43
+ },
+ "mvline": {
+  "file": "/assets/img/partner/mvline.webp",
+  "nome": "MV Line",
+  "larghezza": 145,
+  "altezza": 24
+ }
+}

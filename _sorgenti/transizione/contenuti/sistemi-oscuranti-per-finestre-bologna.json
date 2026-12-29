@@ -1,0 +1,61 @@
+{
+ "percorso": "/sistemi-oscuranti-per-finestre-bologna/",
+ "briciole": [
+  [
+   "Sistemi di oscuramento",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "marchi": [
+    [
+     "gradhermetic",
+     "https://www.gradhermetic.com/index.php/it"
+    ]
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "schermature",
+   "foto": {
+    "file": "/assets/img/outdoor/gradhermetic-cl35-terrazza",
+    "alt": "Terrazza su un tetto chiusa da frangisole Gradhermetic CL 35 a lamelle chiare"
+   }
+  },
+  {
+   "tipo": "aree",
+   "fondo": "unita",
+   "titolo": "Sistemi di Oscuramento",
+   "testi": [
+    "Scopri i nostri sistemi oscuranti a <a href=\"/infissi-castenaso-bologna/\">Castenaso</a> (Bologna) e a <a href=\"/infissi-casalecchio-bologna/\">Casalecchio</a> di Reno."
+   ],
+   "voci": [
+    {
+     "nome": "Frangisole",
+     "link": "/frangisole-bologna/",
+     "foto": {
+      "file": "/assets/img/outdoor/gradhermetic-frangisole-villa",
+      "alt": "Frangisole Gradhermetic in legno su una villa con piscina e camera affacciata sull’acqua"
+     }
+    },
+    {
+     "nome": "Schermature solari",
+     "link": "/schermature-solari-bologna/",
+     "foto": {
+      "file": "/assets/img/outdoor/gradhermetic-gradstor-piscina",
+      "alt": "Schermature Gradhermetic Gradstor 90 su una villa affacciata su una piscina con palme"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "schermature"
+  }
+ ]
+}

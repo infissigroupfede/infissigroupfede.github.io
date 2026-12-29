@@ -1,0 +1,86 @@
+{
+ "percorso": "/tende-da-sole/",
+ "briciole": [
+  [
+   "Infissi per esterno",
+   "/infissi-per-esterno/"
+  ],
+  [
+   "Tende da sole",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>L’ombra del benessere</strong>"
+   ],
+   "marchi": [
+    [
+     "gaviota",
+     "https://www.gaviotagroup.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/outdoor/gaviota-tenda-kyma",
+    "alt": "Tenda da sole Gaviota Kyma aperta su una terrazza affacciata sul mare, di sera"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Tende da sole"
+   ],
+   "titolo": "Tende da sole Gaviota",
+   "testi": [
+    "Protezione solare senza compromessi.",
+    "Forme moderne e ingombri ridotti per un’estrema praticità.",
+    "Infissi Group è rivenditore ufficiale Gaviota per le tende da sole a Bologna.",
+    "Prenota una consulenza nei nostri punti vendita di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "outdoor",
+   "foto": {
+    "file": "/assets/img/outdoor/gaviota-screen-universal",
+    "alt": "Tende verticali Gaviota Screen Universal abbassate sulle vetrate di un soggiorno"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/outdoor/gaviota-tenda-ares",
+     "alt": "Tenda da sole Gaviota Ares sopra il patio di una villa bianca"
+    },
+    {
+     "file": "/assets/img/outdoor/gaviota-tenda-nexus",
+     "alt": "Tenda da sole Gaviota Nexus su una casa affacciata su una piscina a sfioro"
+    },
+    {
+     "file": "/assets/img/outdoor/gaviota-tenda-nimbus",
+     "alt": "Tenda da sole Gaviota Nimbus aperta su una terrazza"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri il catalogo Gaviota",
+     "https://www.gaviotagroup.it/tende-da-sole/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "outdoor"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "percorso": "/tende-darredo/",
+ "briciole": [
+  [
+   "Prodotti",
+   "/prodotti/"
+  ],
+  [
+   "Tende d’Arredo",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Valorizza la tua casa."
+   ],
+   "marchi": [
+    [
+     "mottura",
+     "https://mottura.com/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/tende/mottura-arricciate",
+    "alt": "Soggiorno con tende arricciate Mottura color petrolio sulle portefinestre"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Tende d'Arredo"
+   ],
+   "titolo": "Mottura",
+   "testi": [
+    "Eleganza, precisione tecnica e libertà di personalizzazione caratterizzano le soluzioni indoor di Mottura, pensate per interpretare le diverse esigenze dell’abitare contemporaneo.",
+    "Dalle tende a rullo alle veneziane, dai sistemi plissettati alle tende a pannello e a pacchetto, l’azienda propone un’ampia gamma di schermature interne capaci di coniugare funzionalità e ricerca estetica.",
+    "La varietà di tessuti, finiture e colori permette di modulare la luce naturale, valorizzare gli ambienti e creare soluzioni su misura, in perfetto equilibrio tra comfort, praticità e design."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "tessuti",
+   "foto": {
+    "file": "/assets/img/tende/mottura-pacchetto",
+    "alt": "Cucina con tende a pacchetto Mottura a righe verdi e bianche sulle finestre"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/tende/mottura-morbide",
+     "alt": "Camera luminosa con tende arricciate Mottura blu ai lati delle portefinestre"
+    },
+    {
+     "file": "/assets/img/tende/mottura-pannelli",
+     "alt": "Soggiorno con tende a pannello Mottura bianche davanti a una grande vetrata"
+    },
+    {
+     "file": "/assets/img/tende/mottura-veneziane",
+     "alt": "Soggiorno con tenda veneziana Mottura a lamelle chiare abbassata sulla finestra"
+    },
+    {
+     "file": "/assets/img/tende/mottura-plisse",
+     "alt": "Studio luminoso con tende plissettate Mottura chiare sulla finestra ad arco"
+    },
+    {
+     "file": "/assets/img/tende/mottura-kuadro",
+     "alt": "Dettaglio del binario per tende Mottura Kuadro in alluminio, a sezione quadrata, con il comando a corda"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri il catalogo",
+     "https://www.mottura.com/indoor"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "tessuti"
+  }
+ ]
+}

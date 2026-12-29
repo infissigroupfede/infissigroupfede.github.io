@@ -1,0 +1,96 @@
+{
+ "percorso": "/blindati-oikos/",
+ "briciole": [
+  [
+   "Porte blindate",
+   "/blindati/"
+  ],
+  [
+   "Porte Blindate Oikos",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> apri la porta alla sicurezza della tua casa."
+   ],
+   "marchi": [
+    "oikos"
+   ],
+   "foto": {
+    "file": "/assets/img/home/hero-oikos-bilico",
+    "alt": "Porta d’ingresso Oikos a bilico in finitura bronzo aperta su un atrio con parete a doghe in legno"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Porte Blindate Oikos"
+   ],
+   "titolo": "OIKOS",
+   "testi": [
+    "Oikos ridefinisce il concetto di ingresso, trasformando la porta blindata in un elemento architettonico di grande valore estetico.",
+    "Espressione del design e dell’eccellenza manifatturiera italiana, l’azienda realizza porte di sicurezza altamente personalizzabili, capaci di coniugare innovazione tecnologica, prestazioni elevate e libertà progettuale.",
+    "Dalle porte a bilico di grandi dimensioni alle soluzioni filomuro e scorrevoli, ogni creazione è pensata per integrarsi armoniosamente nell’architettura, valorizzando l’identità di ogni spazio."
+   ],
+   "punti": [
+    "Libertà progettuale",
+    "Eccellenza artigianale",
+    "Comfort termoacustico",
+    "Sostenibilità ambientale"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "porte",
+   "foto": {
+    "file": "/assets/img/transizione/oikos-2",
+    "alt": "Porta blindata Oikos filo muro a tutta altezza, aperta tra un salotto e il giardino"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/transizione/oikos-6",
+     "alt": "Villa moderna con porta blindata Oikos Synua a tutta altezza"
+    },
+    {
+     "file": "/assets/img/transizione/oikos-3",
+     "alt": "Porta blindata Oikos Tekno aperta su un ingresso luminoso con scala"
+    },
+    {
+     "file": "/assets/img/transizione/oikos-4",
+     "alt": "Porta blindata Oikos Synua a bilico effetto marmo in cima a una scalinata bianca"
+    },
+    {
+     "file": "/assets/img/transizione/oikos-5",
+     "alt": "Porta blindata Oikos Evolution ad arco con vetri e ferro battuto"
+    },
+    {
+     "file": "/assets/img/transizione/oikos-8",
+     "alt": "Porta blindata Oikos Tekno a doppia anta, aperta su un atrio in marmo"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri le collezioni OIKOS",
+     "https://oikos.it/it/prodotti/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "porte"
+  }
+ ]
+}

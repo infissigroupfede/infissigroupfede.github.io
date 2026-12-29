@@ -59,7 +59,7 @@ def confronta(vecchia, nuova, correzioni):
 
     arrivi = {h for _, h in nuova["link"]}
     for h in dict.fromkeys(RINVII.get(h, h) for _, h in vecchia["link"]):
-        if h not in arrivi and "/wp-content/" not in h and not rinvio(h): e.append(f"link perso: {h}")
+        if h not in arrivi and "/wp-content/" not in h and not rinvio(h) and h not in correzioni.get("link_tolti", []): e.append(f"link perso: {h}")
     e += [f"link a un rinvio: {h}" for h in sorted(arrivi) if rinvio(h)]
     e += [f"foto senza testo alternativo: {s}" for s, alt in nuova["immagini"] if alt is None]
     return e

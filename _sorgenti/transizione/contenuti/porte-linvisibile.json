@@ -1,0 +1,88 @@
+{
+ "percorso": "/porte-linvisibile/",
+ "briciole": [
+  [
+   "Prodotti",
+   "/prodotti/"
+  ],
+  [
+   "Porte Linvisibile",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> le porte giuste per te."
+   ],
+   "marchi": [
+    "linvisibile"
+   ],
+   "foto": {
+    "file": "/assets/img/porte/linvisibile-marea-aperta",
+    "alt": "Sistema scorrevole Linvisibile Marea in essenza di legno, con le ante aperte su una sala riunioni vetrata"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Porte Linvisibile"
+   ],
+   "titolo": "LINVISIBILE",
+   "testi": [
+    "Linvisibile è un brand italiano fondato nel 1984, pioniere e leader nella produzione di porte e sistemi di chiusura a totale filo muro. Primo marchio in Italia a sviluppare questa tecnologia brevettata, Linvisibile ha trasformato un’esigenza estetica in un’esperienza architettonica: la porta scompare nella parete, lasciando spazio alla continuità visiva dell’ambiente.",
+    "Ogni prodotto è interamente <strong>Made in Italy</strong>, progettato con materiali di alta qualità.",
+    "La gamma si articola in quattro collezioni principali: <strong>Alba</strong> (porte a battente), <strong>Marea</strong> (porte scorrevoli), <strong>Brezza</strong> (porte a bilico/pivot), e <strong>Orizzonte</strong> (elementi di arredo coordinato). Ogni sistema è disponibile in un’ampia scelta di finiture: laccature RAL, essenze di legno, impiallacciati, laminati, vetri, tessuti, pelle, pannelli pantografati; per adattarsi a qualsiasi progetto residenziale o contract."
+   ],
+   "punti": [
+    "Design Italiano",
+    "Tecnologia brevettata",
+    "Soluzioni filo muro",
+    "Ampia scelta di finiture"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "porte",
+   "foto": {
+    "file": "/assets/img/porte/linvisibile-brezza-bilico",
+    "alt": "Porta a bilico Linvisibile Brezza in vetro trasparente con profilo color oro, in un soggiorno con pareti in legno"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/porte/linvisibile-alba-specchio",
+     "alt": "Porta a filo muro Linvisibile Alba con finitura a specchio in un ufficio con vista sulla città"
+    },
+    {
+     "file": "/assets/img/porte/linvisibile-brezza-zefiro",
+     "alt": "Porte Linvisibile Brezza Zefiro in vetro fumé con pannello decorativo forato, in un bagno"
+    },
+    {
+     "file": "/assets/img/porte/linvisibile-marea-scomparsa",
+     "alt": "Porta scorrevole a scomparsa Linvisibile Marea rivestita con la stessa carta da parati della camera"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri le collezioni LINVISIBILE",
+     "https://linvisibile.com/it/prodotti/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "porte"
+  }
+ ]
+}

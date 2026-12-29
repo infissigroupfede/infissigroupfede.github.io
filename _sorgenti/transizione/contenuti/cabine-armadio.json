@@ -1,0 +1,90 @@
+{
+ "percorso": "/cabine-armadio/",
+ "briciole": [
+  [
+   "Prodotti",
+   "/prodotti/"
+  ],
+  [
+   "Cabine Armadio",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> il design che organizza la tua casa."
+   ],
+   "marchi": [
+    [
+     "bertolotto",
+     "https://www.bertolotto.com/"
+    ],
+    "lualdi"
+   ],
+   "foto": {
+    "file": "/assets/img/cabine-armadio/bikomp-tanzania",
+    "alt": "Cabina armadio Bertolotto Bikomp con ante scorrevoli in vetro fumé e telaio nero, in una camera da letto"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Cabine Armadio su Misura",
+   "testi": [
+    "Eleganza che si mostra, funzionalità che semplifica e spazi pensati per raccontare il tuo stile di vita.",
+    "Le cabine armadio su misura trasformano ogni ambiente in una boutique personale, dove design, ordine e personalizzazione convivono in perfetto equilibrio.",
+    "Prenota un incontro con un nostro consulente nei punti vendita di Castenaso (Bologna) e Casalecchio di Reno per dare forma a uno spazio costruito intorno alle tue esigenze, ai tuoi ritmi e al tuo modo di vivere la casa."
+   ],
+   "punti": [
+    "Design contemporaneo",
+    "Finiture personalizzabili",
+    "Ottimizzazione degli spazi"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "cabine-armadio",
+   "foto": {
+    "file": "/assets/img/cabine-armadio/cabina-aperta",
+    "alt": "Cabina armadio Bertolotto aperta con ripiani, cassettiere e una chaise longue al centro"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/cabine-armadio/bikomp-camerun",
+     "alt": "Cabina armadio Bertolotto Bikomp a giorno con struttura scura, ripiani illuminati e cassetti in legno"
+    },
+    {
+     "file": "/assets/img/cabine-armadio/bikomp-etiopia",
+     "alt": "Cabina armadio Bertolotto Bikomp chiusa da ante scorrevoli in vetro satinato a riquadri"
+    },
+    {
+     "file": "/assets/img/cabine-armadio/lualdi-cabina-armadio",
+     "alt": "Cabina armadio Lualdi in legno scuro con ripiani, appendiabiti e cassetti"
+    },
+    {
+     "file": "/assets/img/cabine-armadio/lualdi-framework-vetrina",
+     "alt": "Vetrina del sistema Lualdi Framework con telaio scuro e ripiani in legno chiaro"
+    },
+    {
+     "file": "/assets/img/cabine-armadio/lualdi-framework-parete",
+     "alt": "Parete attrezzata Lualdi Framework grigia con due porte a filo e una libreria al centro"
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "cabine-armadio"
+  }
+ ]
+}

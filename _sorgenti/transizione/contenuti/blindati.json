@@ -1,0 +1,103 @@
+{
+ "percorso": "/blindati/",
+ "briciole": [
+  [
+   "Sicurezza",
+   "/sicurezza/"
+  ],
+  [
+   "Blindati",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> per una casa protetta."
+   ],
+   "marchi": [
+    [
+     "bertolotto",
+     "https://www.bertolotto.com/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/blindati-1",
+    "alt": "Porta blindata chiara con maniglione verticale all’ingresso di una casa moderna"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Infissi Blindati",
+   "sottotitolo": "Blindati",
+   "testi": [
+    "Protezione, estetica e sicurezza.",
+    "La sicurezza della tua casa e della tua famiglia è una priorità.",
+    "Con le porte blindate di Infissi Group avrai protezione e design in un’unica soluzione.",
+    "Scopri la selezione blindati presso i nostri showroom di Castenaso e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "porte",
+   "foto": {
+    "file": "/assets/img/transizione/blindati-2",
+    "alt": "Porta blindata in legno in un ingresso con parete in marmo e panca"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "titolo": "Blindati maestro: garanzia a vita.",
+   "testi": [
+    "L’acquisto della porta blindata è tra quei beni durevoli che meritano un’importante attenzione!",
+    "Nel mercato ci sono numerose offerte e la maggior parte di queste sono “entry level” che di affidabile hanno ben poco!",
+    "Acquista una porta Maestro, l’unica porta blindata coperta da garanzia a vita contro le effrazioni più check-up di controllo annuale gratuito.",
+    "La garanzia sarà valida automaticamente per 5 anni.",
+    "Dopodiché, per continuare ad usufruire della garanzia per altri 5 anni, dovrai acquistare e sostituire un nuovo cilindro europeo. Dopo 10 anni dovrai acquistare un nuovo cilindro e sostituire la serratura.",
+    "<strong>Ogni 5 anni</strong>. Dovrai fare degli aggiornamenti di sicurezza sulla tua porta perché sia sempre una valida barriera contro i ladri."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "porte"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Blindati maestro: Check-up annuale.",
+   "testi": [
+    "Ogni 5 anni concorderemo un appuntamento a titolo gratuito, per verificare l’efficienza della tua porta blindata."
+   ],
+   "punti": [
+    "Controllo soglia mobile",
+    "Verifica meccanismi",
+    "Controllo chiusura",
+    "Ispezione guarnizioni",
+    "Lubrificazione parti mobili"
+   ]
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/porte/oikos-tekno-tabacco",
+     "alt": "Ingresso con porta blindata Oikos Tekno laccata color tabacco a filo muro, con maniglione in acciaio"
+    },
+    {
+     "file": "/assets/img/transizione/blindati-3",
+     "alt": "Porta blindata grigia con videocitofono all’esterno di una casa"
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "porte"
+  }
+ ]
+}

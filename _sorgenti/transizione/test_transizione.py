@@ -111,6 +111,16 @@ class Fotografia(unittest.TestCase):
         self.assertIn("Lualdi è sinonimo", a["/porte-lualdi/"]["testo"])
         self.assertIn("Bertolotto", a["/porte/"]["titolo"])
 
+class Scambio(unittest.TestCase):
+    def test_scambio(self):
+        from scarica import estrai
+        radice = Path(__file__).resolve().parents[2]
+        def testo(p): return estrai((radice / p / "index.html").read_text(encoding="utf8"))["testo"]
+        self.assertIn("rivenditore ufficiale Bertolotto", testo("porte"))
+        self.assertNotIn("Lualdi è sinonimo", testo("porte"))
+        self.assertIn("Lualdi è sinonimo", testo("porte-lualdi"))
+        self.assertNotIn("rivenditore ufficiale Bertolotto", testo("porte-lualdi"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,90 @@
+{
+ "percorso": "/superfici-e-applicazioni/",
+ "briciole": [
+  [
+   "Prodotti",
+   "/prodotti/"
+  ],
+  [
+   "Superfici e Applicazioni",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> dona carattere alla tua casa."
+   ],
+   "marchi": [
+    "cromatica-marcegaglia"
+   ],
+   "foto": {
+    "file": "/assets/img/superfici/cromatica-living",
+    "alt": "Soggiorno a doppia altezza con parete in acciaio Cromatica a esagoni grigi e scala in ferro"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Superfici e Applicazioni"
+   ],
+   "titolo": "CROMATICA",
+   "testi": [
+    "Le superfici diventano elementi espressivi, aprendo nuove possibilità creative per l’architettura d’interni e il design.",
+    "Grazie a un’innovativa tecnologia di stampa digitale su acciaio e alluminio, pareti, boiserie, rivestimenti e complementi d’arredo acquistano un’identità estetica unica, attraverso texture, colori e grafiche completamente personalizzabili.",
+    "Dalle superfici continue ai rivestimenti tridimensionali, ogni soluzione coniuga libertà creativa, resistenza e versatilità, offrendo ad architetti e interior designer nuove opportunità per caratterizzare gli spazi residenziali e commerciali."
+   ],
+   "punti": [
+    "Creatività senza limiti",
+    "Personalizzazione sartoriale",
+    "Resistenza e durabilità",
+    "Versatilità decorativa"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "superfici",
+   "foto": {
+    "file": "/assets/img/superfici/cromatica-cucina",
+    "alt": "Cucina con isola e pensili rivestiti in acciaio Cromatica a rilievi geometrici color rame"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/superfici/cromatica-soggiorno",
+     "alt": "Soggiorno con parete in acciaio Cromatica a grandi fiori bianchi su fondo corallo"
+    },
+    {
+     "file": "/assets/img/superfici/cromatica-boutique",
+     "alt": "Negozio con pareti in acciaio Cromatica effetto tessuto blu e bancone bianco"
+    },
+    {
+     "file": "/assets/img/superfici/cromatica-cucina-isola",
+     "alt": "Cucina con parete in acciaio Cromatica a rombi dorati dietro il piano di lavoro"
+    },
+    {
+     "file": "/assets/img/superfici/cromatica-decori",
+     "alt": "Campionario di decori Cromatica: legni, marmi, geometrie, fiori e texture stampati sull’acciaio"
+    },
+    {
+     "file": "/assets/img/superfici/cromatica-facciata",
+     "alt": "Facciata di un edificio rivestita con pannelli in acciaio stampato Cromatica a motivo tridimensionale"
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "superfici"
+  }
+ ]
+}

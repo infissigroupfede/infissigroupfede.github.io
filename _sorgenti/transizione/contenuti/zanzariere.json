@@ -1,0 +1,89 @@
+{
+ "percorso": "/zanzariere/",
+ "briciole": [
+  [
+   "Prodotti",
+   "/prodotti/"
+  ],
+  [
+   "Zanzariere",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Scegli il meglio per la tua casa."
+   ],
+   "marchi": [
+    [
+     "mvline",
+     "https://mvline.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/zanzariere-1",
+    "alt": "Soggiorno con zanzariere sulle porte scorrevoli affacciate sulla terrazza"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Zanzariere",
+   "sottotitolo": "Zanzariere MV line",
+   "testi": [
+    "Protezione e benessere per la tua casa.",
+    "Infissi Group è rivenditore ufficiale MV Line per le zanzariere a Bologna.",
+    "Vieni a trovarci presso i nostri punti vendita di Castenaso (Bologna) e Casalecchio"
+   ],
+   "punti": [
+    "Design Versatile",
+    "Colori Personalizzati",
+    "Varietà di materiali",
+    "Nessuna opera muraria"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "altro",
+   "foto": {
+    "file": "/assets/img/transizione/zanzariere-3",
+    "alt": "Zanzariera verticale su una grande apertura verso la terrazza"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/transizione/zanzariere-4",
+     "alt": "Zanzariere sulle portefinestre di un soggiorno luminoso affacciato sul mare"
+    },
+    {
+     "file": "/assets/img/transizione/zanzariere-5",
+     "alt": "Zanzariera su una portafinestra vista dall’esterno, tra due piante in vaso"
+    },
+    {
+     "file": "/assets/img/transizione/zanzariere-7",
+     "alt": "Zanzariera laterale su una portafinestra che dà su un terrazzo"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri il catalogo MV Line",
+     "https://mvline.it/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "altro"
+  }
+ ]
+}

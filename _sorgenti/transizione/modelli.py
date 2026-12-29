@@ -15,7 +15,10 @@ INIZIO = (QUI / "parti" / "inizio.html").read_text(encoding="utf8")
 FINE = (QUI / "parti" / "fine.html").read_text(encoding="utf8")
 CONTATTI = "/contatti/"
 OG = "/assets/img/og/anteprima-home-quadrata.jpg"
-MISURE = {"larga": "(min-width: 1440px) 91vw, 92vw", "colonna": "(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw"}
+MISURE = {
+    "larga": "(min-width: 1440px) 91vw, 92vw", "colonna": "(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw",
+    "galleria": "(min-width: 1024px) 30vw, 46vw", "scheda": "(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 30vw",
+}
 
 
 def attr(t): return escape(t, quote=True)
@@ -35,12 +38,18 @@ def foto(f, misura, classe="media", subito=False):
             f'alt="{attr(f["alt"])}" {carica} decoding="async">')
 
 
+MARCHI = json.loads((QUI / "parti" / "marchi.json").read_text(encoding="utf8"))
+
+
 def marchio(m):
-    """m: {"file": "/assets/img/partner/…", "nome", "larghezza", "altezza", "link"?, "etichetta"?}"""
-    img = f'<img src="{m["file"]}" width="{m["larghezza"]}" height="{m["altezza"]}" alt="{attr(m["nome"])}" decoding="async">'
-    if m.get("link"): img = f'<a href="{attr(m["link"])}">{img}</a>'
-    etichetta = f'<span class="brandline__label">{m["etichetta"]}</span>' if m.get("etichetta") else ""
-    return f'<p class="brandline">{etichetta}{img}</p>'
+    """m: nome in parti/marchi.json, oppure lista di nomi; [nome, link] per il collegamento al produttore."""
+    pezzi = []
+    for x in m:
+        nome, link = (x, None) if isinstance(x, str) else x
+        f = MARCHI[nome]
+        img = f'<img src="{f["file"]}" width="{f["larghezza"]}" height="{f["altezza"]}" alt="{attr(f["nome"])}" decoding="async">'
+        pezzi.append(f'<a href="{attr(link)}">{img}</a>' if link else img)
+    return f'<p class="brandline">{"".join(pezzi)}</p>'
 
 
 def testi(b, primo_grande=True):
@@ -53,6 +62,12 @@ def bottone(b, classe):
     return f'<a class="btn {classe}" href="{b.get("link", CONTATTI)}"{"" if b.get("link") else " data-quote" + categoria}>{b["bottone"]}</a>'
 
 
+def azioni(b, classe="btn--secondary", stile=""):
+    """Bottone di preventivo ("bottone", "categoria") e collegamenti ("collegamenti": [[testo, indirizzo]])."""
+    dentro = bottone(b, classe) + "".join(f'<a class="link" href="{attr(h)}">{t}</a>' for t, h in b.get("collegamenti", []))
+    return f'<div class="actions"{stile}>{dentro}</div>' if dentro else ""
+
+
 def testata(b, d, i):
     media = f'''
     <div class="container page-head__media">
@@ -60,24 +75,29 @@ def testata(b, d, i):
     </div>''' if b.get("foto") else ""
     return f'''  <section class="page-head" aria-labelledby="page-title">
     <div class="container grid page-head__grid">
-      <h1 id="page-title">{escape(d["h1"], quote=False)}</h1>
+      <h1 id="page-title"{' style="font-size:var(--fs-h2)"' if len(d["h1"]) > 60 else ""}>{b.get("h1_html") or escape(d["h1"], quote=False)}</h1>
       <div class="page-head__lead stack">
         {testi(b)}
-        {marchio(b["marchio"]) if b.get("marchio") else ""}
+        {marchio(b["marchi"]) if b.get("marchi") else ""}
+        {azioni(b, "btn--primary")}
       </div>
     </div>{media}
   </section>'''
 
 
+SOTTO = ' style="margin-top:var(--space-32)"'
+SFONDI = {None: "section", "calce": "section section--calce", "unita": "section section--flush"}
+
+
 def testo(b, d, i):
-    """Titolo (ed eventuale foto) a sinistra, testo a destra. "fondo": "calce" per lo sfondo chiaro."""
-    sezione = {"calce": "section section--calce", "unita": "section section--flush"}.get(b.get("fondo"), "section")
-    sinistra = [f'<span class="tag model__brand">{b["etichetta"]}</span>' if b.get("etichetta") else "", f'<h2{"" if b.get("foto") or b.get("etichetta") else " class=" + chr(34) + "attach" + chr(34)} id="s{i}">{b["titolo"]}</h2>',
+    """Titolo (ed eventuale foto) a sinistra, testo a destra. "fondo": "calce" per lo sfondo chiaro.
+    "etichetta": testo o lista di testi sopra il titolo. "sottotitolo": H3 sopra il testo."""
+    etichette = [b["etichetta"]] if isinstance(b.get("etichetta"), str) else b.get("etichetta", [])
+    sinistra = [f'<p>{" ".join(f"<span class=" + chr(34) + "tag" + chr(34) + f">{e}</span>" for e in etichette)}</p>' if etichette else "", f'<h2{"" if b.get("foto") or b.get("etichetta") else " class=" + chr(34) + "attach" + chr(34)} id="s{i}">{b["titolo"]}</h2>',
                 f'<div class="model__media">{foto(b["foto"], "colonna")}</div>' if b.get("foto") else ""]
     punti = f'<ul class="feats">{"".join(f"<li>{p}</li>" for p in b["punti"])}</ul>' if b.get("punti") else ""
-    azioni = f'<div class="actions">{bottone(b, "btn--secondary")}</div>' if b.get("bottone") else ""
-    destra = "\n        ".join(x for x in (testi(b), punti, azioni) if x)
-    return f'''  <section class="{sezione}" aria-labelledby="s{i}">
+    destra = "\n        ".join(x for x in (f'<h3>{b["sottotitolo"]}</h3>' if b.get("sottotitolo") else "", testi(b), punti, azioni(b)) if x)
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
     <div class="container grid split">
       <div class="split__a stack">
         {(chr(10) + " " * 8).join(x for x in sinistra if x)}
@@ -85,6 +105,80 @@ def testo(b, d, i):
       <div class="split__b prose">
         {destra}
       </div>
+    </div>
+  </section>'''
+
+
+def galleria(b, d, i):
+    """Foto in griglia: "foto": [{"file", "alt", "didascalia"?}]. La prima è più larga."""
+    def voce(n, f):
+        img = foto(f, "galleria")
+        if n == 0 and len(b["foto"]) % 3 != 0: img = f'<div class="gallery__frame">{img}</div>'
+        return f'<li><figure>{img}{"<figcaption>" + f["didascalia"] + "</figcaption>" if f.get("didascalia") else ""}</figure></li>'
+    larga = " gallery--lead" if len(b["foto"]) % 3 != 0 else ""
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="attach" id="s{i}">{b["titolo"]}</h2>
+        {testi(b)}
+      </div>
+      <ul class="gallery{larga}">
+        {(chr(10) + " " * 8).join(voce(n, f) for n, f in enumerate(b["foto"]))}
+      </ul>
+      {azioni(b, stile=SOTTO)}
+    </div>
+  </section>'''
+
+
+def aree(b, d, i):
+    """Schede con foto che portano ad altre pagine: "voci": [{"nome", "link", "foto", "testo"?}]"""
+    n = len(b["voci"])
+    colonne = " areas--two" if n in (2, 4) and not b.get("strette") else " areas--4" if n % 4 == 0 else ""
+    larghe = " areas--wide" if colonne == " areas--two" else ""
+    misura = "colonna" if larghe else "scheda"
+    voci = "\n        ".join(f'''<li class="area">
+          <div class="area__media">{foto(v["foto"], misura)}</div>
+          <{b.get("livello", "h3")} class="area__name"><a class="area__link" href="{v["link"]}">{v["nome"]}</a></{b.get("livello", "h3")}>
+          {"<p class=" + chr(34) + "area__desc" + chr(34) + ">" + v["testo"] + "</p>" if v.get("testo") else ""}
+        </li>''' for v in b["voci"])
+    testa = f'''<div class="section-head">
+        <h2 class="attach" id="s{i}">{b["titolo"]}</h2>
+        {testi(b)}
+      </div>''' if b.get("titolo") else ""
+    etichetta = f'aria-labelledby="s{i}"' if b.get("titolo") else f'aria-label="{attr(b["nome"])}"'
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" {etichetta}>
+    <div class="container">
+      {testa}
+      <ul class="areas{larghe}{colonne}">
+        {voci}
+      </ul>
+      {azioni(b, stile=SOTTO)}
+    </div>
+  </section>'''
+
+
+STELLE = '<span class="stars">' + '<svg aria-hidden="true"><use href="#i-star"/></svg>' * 5 + "</span>"
+
+
+def recensioni(b, d, i):
+    """"voci": [[nome, testo]], "media", "nota", "link", "tutte": le recensioni già sul sito, con le stesse parole."""
+    voci = "\n        ".join(f'''<li class="review"><figure>
+          <div class="review__top">{STELLE}</div>
+          <blockquote><p>{t}</p></blockquote>
+          <figcaption><img class="g-logo" src="/assets/img/google-g.svg" width="18" height="18" alt=""><span class="review__name">{n}</span></figcaption>
+        </figure></li>''' for n, t in b["voci"])
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" id="recensioni" aria-labelledby="s{i}">
+    <div class="container">
+      <div class="section-head reviews-head">
+        <h2 class="attach" id="s{i}">{b["titolo"]}</h2>
+        <div class="rating">
+          <p class="rating__score"><span class="rating__num">{b["media"]}</span> <span class="rating__of">su 5</span></p>
+          <div class="rating__meta">{STELLE}<p class="rating__count">{b["nota"]}</p><p class="rating__count"><a class="rating__link" href="{attr(b["link"])}">{b["tutte"]}</a></p></div>
+        </div>
+      </div>
+      <ul class="reviews" id="reviews-list" tabindex="0" aria-label="Recensioni dei clienti, scorri per vederle tutte">
+        {voci}
+      </ul>
     </div>
   </section>'''
 
@@ -101,7 +195,7 @@ def invito(b, d, i):
   </section>'''
 
 
-BLOCCHI = {"testata": testata, "testo": testo, "invito": invito}
+BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito}
 
 
 def dati_strutturati(d):

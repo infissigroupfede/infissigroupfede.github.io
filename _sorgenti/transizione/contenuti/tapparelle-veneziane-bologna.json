@@ -1,0 +1,67 @@
+{
+ "percorso": "/tapparelle-veneziane-bologna/",
+ "briciole": [
+  [
+   "Sistemi oscuranti",
+   "/sistemi-oscuranti-per-finestre-bologna/"
+  ],
+  [
+   "Tapparelle e Veneziane",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Tapparelle e Veneziane"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/veneziane-1",
+    "alt": "Soggiorno con tende e veneziane alle finestre, divano ad angolo e mobile tv scuro"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Tapparelle",
+   "testi": [
+    "Tapparelle altamente personalizzabili, robuste e adatte a tutte le esigenze.",
+    "Vieni a trovarci presso lo showroom di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "avvolgibili",
+   "foto": {
+    "file": "/assets/img/transizione/tapparelle-1",
+    "alt": "Stecche di una tapparella grigia viste da vicino"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "Infissi Group",
+   "titolo": "Vendita veneziane a Bologna",
+   "sottotitolo": "Veneziane",
+   "testi": [
+    "Sistema di protezione solare che unisce estetica e funzionalità.",
+    "Fissa un appuntamento con un consulente presso i nostri punti vendita di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "schermature",
+   "foto": {
+    "file": "/assets/img/transizione/veneziane-2",
+    "alt": "Bagno con vasca e veneziane in legno abbassate sulle grandi finestre"
+   }
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "avvolgibili"
+  }
+ ]
+}

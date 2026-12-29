@@ -1,0 +1,107 @@
+{
+ "percorso": "/finestre-in-legno/",
+ "briciole": [
+  [
+   "Finestre",
+   "/vendita-finestre-finstral-bologna-infissi-group/"
+  ],
+  [
+   "Finestre in Legno",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Bellezza senza tempo.</strong>",
+    "Finestre che trasformano <strong>la tua casa in un’oasi di calore.</strong>"
+   ],
+   "marchi": [
+    [
+     "cosmet",
+     "https://cosmetgroup.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-natura-1",
+    "alt": "Soggiorno con finestra e portafinestra in legno Cosmet affacciate sul verde"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "titolo": "Finestre in Legno",
+   "testi": [
+    "Il legno è un materiale naturale, elegante e senza tempo, capace di donare agli ambienti calore e carattere. Grazie alle moderne tecnologie produttive, oggi le finestre in legno uniscono il fascino della tradizione a prestazioni elevate in termini di isolamento termico e acustico, resistenza e durata nel tempo.",
+    "La naturale capacità isolante del legno contribuisce al comfort degli spazi in ogni stagione, mentre la varietà di essenze, finiture e lavorazioni permette di adattare gli infissi a stili architettonici molto diversi, dalle abitazioni più classiche agli interni contemporanei.",
+    "Scegliere una finestra in legno significa anche privilegiare un materiale rinnovabile e riciclabile, particolarmente apprezzato nei progetti attenti alla qualità dell’abitare e alla sostenibilità. I moderni trattamenti protettivi ne preservano inoltre la bellezza e le prestazioni nel tempo, rendendolo una soluzione affidabile anche per le esigenze dell’abitare contemporaneo.",
+    "Infissi Group propone finestre in vero legno capaci di interpretare gusti ed esigenze diverse, dal design più essenziale e minimale al fascino delle linee ispirate alla tradizione.",
+    "Ti aspettiamo nei nostri showroom: la <strong>Home Design Gallery</strong> a Villanova di Castenaso (Bologna) e all’<strong>Atelier Casalecchio</strong> a Casalecchio di Reno per scoprire le nostre soluzioni e trovare la finestra in legno più adatta al tuo progetto."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "COSMET Group",
+   "titolo": "Pura: finestra in legno dal design essenziale",
+   "testi": [
+    "Pura è la finestra in legno di Cosmet Group pensata per chi ama le linee pulite, le geometrie nette e un’estetica contemporanea. Il suo design semplice, squadrato e minimale valorizza la naturale bellezza del legno, rendendola una soluzione capace di integrarsi con discrezione negli ambienti moderni.",
+    "Realizzata in legno di alta qualità, Pura coniuga la cura artigianale con le prestazioni richieste all’abitare contemporaneo. Il materiale naturale contribuisce al comfort degli spazi, mentre la struttura e le moderne tecnologie costruttive assicurano isolamento, solidità e durata nel tempo.",
+    "La scelta del legno esprime anche un’attenzione concreta alla sostenibilità: naturale, ecologico e riciclabile, è il cuore di una finestra progettata per unire estetica, qualità e rispetto per l’ambiente.",
+    "Una soluzione essenziale solo nelle forme, pensata per chi cerca il calore autentico del legno in una veste moderna e senza tempo."
+   ],
+   "punti": [
+    "Design squadrato e minimale",
+    "Estetica contemporanea",
+    "Isolamento Termico",
+    "Solidità e durata nel tempo"
+   ],
+   "foto": {
+    "file": "/assets/img/finestre/cosmet-pura-profilo",
+    "alt": "Dettaglio dell’angolo di una finestra in legno Cosmet Pura con il vetro"
+   },
+   "collegamenti": [
+    [
+     "Scopri le finiture",
+     "https://cosmetgroup.it/pura/"
+    ]
+   ]
+  },
+  {
+   "tipo": "testo",
+   "etichetta": "COSMET Group",
+   "titolo": "Natura: il fascino delle finestre di un tempo",
+   "testi": [
+    "Natura è la finestra in legno di Cosmet Group pensata per chi ama il calore e il fascino degli infissi della tradizione. Il colore naturale del legno e le sue venature uniche le conferiscono un carattere autentico e un’eleganza senza tempo, capace di arricchire gli ambienti con una presenza calda e accogliente.",
+    "Realizzata in legno massello, Natura richiama nell’estetica le finestre di una volta, integrando al tempo stesso le tecnologie e le prestazioni richieste all’abitare contemporaneo. Le sue elevate capacità termoisolanti contribuiscono a proteggere la casa dal freddo invernale e dal caldo estivo, migliorando il comfort degli spazi in ogni stagione.",
+    "Una finestra che valorizza tutta la bellezza del vero legno e trova il suo equilibrio nell’incontro tra tradizione e innovazione, per chi non vuole rinunciare al fascino del passato né all’efficienza di oggi."
+   ],
+   "punti": [
+    "Fascino tradizionale",
+    "Legno massello",
+    "Calore e venature naturali",
+    "Comfort in ogni stagione"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-natura-3",
+    "alt": "Portefinestre in legno Cosmet Natura aperte su una terrazza"
+   },
+   "collegamenti": [
+    [
+     "Scopri le finiture",
+     "https://cosmetgroup.it/natura/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Scopri le soluzioni",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre"
+  }
+ ]
+}

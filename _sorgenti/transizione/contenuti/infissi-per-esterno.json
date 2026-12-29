@@ -1,0 +1,84 @@
+{
+ "percorso": "/infissi-per-esterno/",
+ "briciole": [
+  [
+   "Outdoor",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> valorizza la tua casa"
+   ],
+   "marchi": [
+    [
+     "gaviota",
+     "https://www.gaviotagroup.it/"
+    ],
+    [
+     "gradhermetic",
+     "https://www.gradhermetic.com/index.php/it"
+    ]
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "outdoor",
+   "foto": {
+    "file": "/assets/img/outdoor/gaviota-pergo-classic-s",
+    "alt": "Pergola Gaviota Pergo Classic S con struttura scura su una terrazza accanto a una piscina"
+   }
+  },
+  {
+   "tipo": "aree",
+   "fondo": "unita",
+   "titolo": "Outdoor",
+   "testi": [
+    "Scopri i nostri prodotti per l'outdoor a <a href=\"/infissi-castenaso-bologna/\">Castenaso</a> (Bologna) e a <a href=\"/infissi-casalecchio-bologna/\">Casalecchio</a> di Reno."
+   ],
+   "voci": [
+    {
+     "nome": "Pergole e Vetrate",
+     "link": "/pergole-vetrate-bologna/",
+     "foto": {
+      "file": "/assets/img/outdoor/gaviota-climatika-plus",
+      "alt": "Pergola bioclimatica Gaviota Climatika Plus bianca con lamelle orientabili, accanto a una piscina"
+     }
+    },
+    {
+     "nome": "Tende da sole",
+     "link": "/tende-da-sole/",
+     "foto": {
+      "file": "/assets/img/outdoor/gaviota-tenda-ares",
+      "alt": "Tenda da sole Gaviota Ares sopra il patio di una villa bianca"
+     }
+    },
+    {
+     "nome": "Frangisole",
+     "link": "/frangisole-bologna/",
+     "foto": {
+      "file": "/assets/img/outdoor/gradhermetic-frangisole",
+      "alt": "Villa con frangisole Gradhermetic a lamelle in legno sulla facciata, tra gli alberi"
+     }
+    },
+    {
+     "nome": "Schermature solari",
+     "link": "/schermature-solari-bologna/",
+     "foto": {
+      "file": "/assets/img/outdoor/gradhermetic-gradstor-villa",
+      "alt": "Villa moderna con schermature solari Gradhermetic Gradstor 90 sulle vetrate"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "outdoor"
+  }
+ ]
+}

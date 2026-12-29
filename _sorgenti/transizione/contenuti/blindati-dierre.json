@@ -1,0 +1,96 @@
+{
+ "percorso": "/blindati-dierre/",
+ "briciole": [
+  [
+   "Porte blindate",
+   "/blindati/"
+  ],
+  [
+   "Porte Blindate Dierre",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> sicurezza per te e la tua casa."
+   ],
+   "marchi": [
+    "dierre"
+   ],
+   "foto": {
+    "file": "/assets/img/porte/dierre-porta-blindata",
+    "alt": "Porta blindata Dierre con pannello in legno in un ambiente con pareti in cemento"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Porte Blindate Dierre"
+   ],
+   "titolo": "DIERRE",
+   "testi": [
+    "Proteggere gli spazi abitativi senza rinunciare allo stile: è questa la filosofia che guida Dierre, punto di riferimento internazionale nel settore delle porte e dei sistemi di chiusura.",
+    "Dalle porte blindate alle porte interne e scorrevoli, fino ai portoni per garage e alle soluzioni tagliafuoco, l’azienda propone una gamma completa che combina sicurezza, comfort e design italiano.",
+    "Ricerca tecnologica, materiali selezionati e un’elevata possibilità di personalizzazione danno vita a prodotti progettati per durare nel tempo, rispondendo alle esigenze dell’abitare contemporaneo."
+   ],
+   "punti": [
+    "Protezione avanzata",
+    "Innovazione tecnologica",
+    "Comfort abitativo",
+    "Versatilità progettuale"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "porte",
+   "foto": {
+    "file": "/assets/img/transizione/dierre-11",
+    "alt": "Porta blindata Dierre bianca in un soggiorno con divano azzurro"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/transizione/dierre-6",
+     "alt": "Porta blindata Dierre con vetro sulla facciata in legno di una villa"
+    },
+    {
+     "file": "/assets/img/transizione/dierre-4",
+     "alt": "Porta blindata Dierre in legno scuro con filetti chiari, in un ingresso bianco"
+    },
+    {
+     "file": "/assets/img/transizione/dierre-8",
+     "alt": "Porta blindata Dierre bianca a pannelli su una parete esterna in legno"
+    },
+    {
+     "file": "/assets/img/transizione/dierre-3",
+     "alt": "Porta blindata Dierre blu in un soggiorno con divano in pelle"
+    },
+    {
+     "file": "/assets/img/transizione/dierre-10",
+     "alt": "Porta blindata Dierre grigia lucida con vetro laterale"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri le collezioni DIERRE",
+     "https://www.dierre.com/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "porte"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "percorso": "/schermature-solari-bologna/",
+ "briciole": [
+  [
+   "Sistemi oscuranti",
+   "/sistemi-oscuranti-per-finestre-bologna/"
+  ],
+  [
+   "Schermature Solari",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> Protezione senza rinunce."
+   ],
+   "marchi": [
+    [
+     "gradhermetic",
+     "https://www.gradhermetic.com/index.php/it"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/outdoor/gradhermetic-gradstor-villa",
+    "alt": "Villa moderna con schermature solari Gradhermetic Gradstor 90 sulle vetrate"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": "Infissi Group",
+   "titolo": "Schermature Solari",
+   "sottotitolo": "Schermature solari",
+   "testi": [
+    "Le schermature solari di Gradhermetic sono progettate per garantire un equilibrio ottimale tra funzionalità, eleganza e praticità, rendendole ideali per diverse applicazioni architettoniche.",
+    "Infissi Group è rivenditore ufficiale Gradhermetic a Bologna.",
+    "Fissa un incontro con un nostro esperto nei punti vendita di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "schermature",
+   "foto": {
+    "file": "/assets/img/outdoor/gradhermetic-dherma-casa",
+    "alt": "Patio con tavolo da pranzo e schermature Gradhermetic Dherma su una parete in legno"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/outdoor/gradhermetic-dherma-villa",
+     "alt": "Villa con schermature solari Gradhermetic Dherma e piscina in giardino"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-gradstor-cucina",
+     "alt": "Cucina con schermature Gradhermetic Gradstor 90 abbassate sulle vetrate"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-schermature-camera",
+     "alt": "Camera da letto con schermature Gradhermetic a lamelle sulle vetrate"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-gradstor-piscina",
+     "alt": "Schermature Gradhermetic Gradstor 90 su una villa affacciata su una piscina con palme"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-schermature-bagno",
+     "alt": "Bagno con schermature Gradhermetic a lamelle davanti alla finestra"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri il catalogo",
+     "https://www.gradhermetic.com/index.php/it"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "schermature"
+  }
+ ]
+}

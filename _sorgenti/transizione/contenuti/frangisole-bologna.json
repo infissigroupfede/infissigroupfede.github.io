@@ -1,0 +1,92 @@
+{
+ "percorso": "/frangisole-bologna/",
+ "briciole": [
+  [
+   "Sistemi oscuranti",
+   "/sistemi-oscuranti-per-finestre-bologna/"
+  ],
+  [
+   "Frangisole",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group Luce e Design</strong>"
+   ],
+   "marchi": [
+    [
+     "gradhermetic",
+     "https://www.gradhermetic.com/index.php/it"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/outdoor/gradhermetic-frangisole-casa-begur",
+    "alt": "Casa sulla collina con frangisole Gradhermetic in legno e piscina a sfioro"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "etichetta": [
+    "Infissi Group",
+    "Frangisole"
+   ],
+   "titolo": "Frangisole",
+   "testi": [
+    "Infissi Group è rivenditore ufficiale per le tende Frangisole Gradhermetic a Bologna.",
+    "Vieni a trovarci nei nostri showroom di Castenaso (Bologna) e Casalecchio di Reno."
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "schermature",
+   "foto": {
+    "file": "/assets/img/outdoor/gradhermetic-frangisole",
+    "alt": "Villa con frangisole Gradhermetic a lamelle in legno sulla facciata, tra gli alberi"
+   }
+  },
+  {
+   "tipo": "galleria",
+   "fondo": "calce",
+   "titolo": "Lasciati ispirare",
+   "foto": [
+    {
+     "file": "/assets/img/outdoor/gradhermetic-frangisole-villa",
+     "alt": "Frangisole Gradhermetic in legno su una villa con piscina e camera affacciata sull’acqua"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-cl35-terrazza",
+     "alt": "Terrazza su un tetto chiusa da frangisole Gradhermetic CL 35 a lamelle chiare"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-cl35-sera",
+     "alt": "Frangisole Gradhermetic CL 35 su una terrazza, al crepuscolo"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-cl35-interno",
+     "alt": "Soggiorno bianco con frangisole Gradhermetic CL 35 visti dall’interno"
+    },
+    {
+     "file": "/assets/img/outdoor/gradhermetic-cl35-terrazza-2",
+     "alt": "Frangisole Gradhermetic CL 35 a lamelle orizzontali su una terrazza con vista sulla città"
+    }
+   ],
+   "collegamenti": [
+    [
+     "Scopri il catalogo",
+     "https://www.gradhermetic.com/index.php/it"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "schermature"
+  }
+ ]
+}

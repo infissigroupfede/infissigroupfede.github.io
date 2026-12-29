@@ -1,0 +1,159 @@
+{
+ "percorso": "/finestre-in-alluminio/",
+ "briciole": [
+  [
+   "Finestre",
+   "/vendita-finestre-finstral-bologna-infissi-group/"
+  ],
+  [
+   "Finestre in Alluminio",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi tecnici e avanzati.</strong>",
+    "Finestre che trasportano <strong>la tua casa nel futuro.</strong>"
+   ],
+   "marchi": [
+    [
+     "cosmet",
+     "https://cosmetgroup.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-ai-1",
+    "alt": "Soggiorno con due portefinestre in alluminio antracite affacciate su una terrazza sul mare"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "titolo": "Finestre in Alluminio",
+   "testi": [
+    "L’<strong>alluminio</strong> è un materiale resistente, versatile e contemporaneo, particolarmente adatto alla realizzazione di finestre dalle <strong>linee sottili</strong> e dalle ampie superfici vetrate. Grazie alla solidità dei profili, permette di ridurre gli ingombri visivi e valorizzare la <strong>luce naturale</strong>, creando una maggiore continuità tra gli spazi interni e l’esterno.",
+    "Le moderne tecnologie costruttive consentono di abbinare alla leggerezza estetica elevate prestazioni in termini di <strong>isolamento termico e acustico</strong>, tenuta agli agenti atmosferici e comfort abitativo. La stabilità dell’alluminio garantisce inoltre affidabilità e <strong>durata nel tempo</strong>, anche in presenza di grandi aperture.",
+    "L’ampia scelta di <strong>colori, finiture e configurazioni</strong> permette di personalizzare ogni serramento e adattarlo a contesti architettonici diversi, dalle nuove costruzioni agli interventi di ristrutturazione. La ridotta necessità di manutenzione rende inoltre l’alluminio una soluzione pratica e funzionale per l’abitare contemporaneo.",
+    "Infissi Group propone finestre in alluminio Cosmet capaci di interpretare esigenze progettuali differenti: dai profili essenziali che lasciano più spazio alla luce alle soluzioni più ricercate, caratterizzate da <strong>ante nascoste, cerniere a scomparsa e sistemi di apertura innovativi</strong>.",
+    "Ti aspettiamo nei nostri showroom, la <strong>Home Design Gallery a Villanova di Castenaso</strong> e l’<strong>Atelier Casalecchio a Casalecchio di Reno</strong>, per scoprire le nostre soluzioni e trovare la finestra in alluminio più adatta al tuo progetto."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "COSMET Group",
+   "titolo": "Pratico: l’infisso in alluminio dal design essenziale",
+   "testi": [
+    "Pratico è l’infisso in alluminio pensato per chi cerca linee pulite, proporzioni equilibrate e prestazioni elevate. Le dimensioni contenute dei profili rendono il serramento visivamente leggero e aumentano la superficie vetrata, favorendo l’ingresso della luce naturale negli ambienti.",
+    "Il design essenziale si accompagna a un’elevata capacità di isolamento termico e acustico, contribuendo a migliorare il comfort degli spazi interni. Il telaio ha una profondità di 65 mm, mentre l’anta raggiunge i 73 mm, con un nodo asimmetrico da 108 mm.",
+    "Disponibile in diverse configurazioni di telaio, Pratico può adattarsi alle differenti esigenze progettuali e di installazione. La soglia ribassata in alluminio agevola inoltre il passaggio, offrendo una soluzione funzionale e discreta.",
+    "La ferramenta a nastro AGB con anta-ribalta di serie, nottolini antieffrazione e asta a leva sull’anta secondaria completa un infisso progettato per unire estetica, sicurezza e praticità d’uso."
+   ],
+   "punti": [
+    "Profili sottili e maggiore luminosità",
+    "Elevato isolamento termo-acustico",
+    "Diverse configurazioni di telaio",
+    "Ferramenta antieffrazione di serie"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-pratico-2",
+    "alt": "Portafinestra in alluminio Cosmet Pratico in un soggiorno luminoso con divano e piante"
+   },
+   "collegamenti": [
+    [
+     "Scopri le finiture",
+     "https://cosmetgroup.it/wp-content/uploads/2025/05/Pannello-info-dettaglio-24x60-Alwo-Pratico.pdf"
+    ]
+   ]
+  },
+  {
+   "tipo": "testo",
+   "etichetta": "COSMET Group",
+   "titolo": "Tempra: la finestra in alluminio che lascia spazio alla luce",
+   "testi": [
+    "Tempra è la finestra ALWO dal design minimale, pensata per chi cerca linee essenziali, proporzioni leggere e una maggiore luminosità negli ambienti. La struttura pulita e contemporanea valorizza la superficie vetrata, creando un equilibrio tra estetica e funzionalità.",
+    "Nata da una ricerca orientata all’impiego di materiali durevoli e performanti, Tempra integra l’ABS, materiale isolante capace di contribuire al comfort e all’efficienza del serramento.",
+    "Le elevate prestazioni si accompagnano a una particolare resistenza nel tempo. Il sistema è progettato per affrontare l’esposizione alla luce, al calore e agli sbalzi di temperatura, mantenendo stabilità e qualità estetica.",
+    "Una finestra innovativa e affidabile, capace di coniugare design essenziale, luminosità e durata in una soluzione adatta all’abitare contemporaneo."
+   ],
+   "punti": [
+    "Linee minimal ed essenziali",
+    "Maggiore superficie luminosa",
+    "Materiali durevoli e isolanti",
+    "Resistenza a luce, calore e sbalzi termici"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-tempra-1",
+    "alt": "Portefinestre in alluminio Cosmet Tempra viste dal patio di una villa"
+   },
+   "collegamenti": [
+    [
+     "Scopri le finiture",
+     "https://cosmetgroup.it/wp-content/uploads/2025/05/Pannello-info-dettaglio-24x60-Alwo-Tempra.pdf"
+    ]
+   ]
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "COSMET Group",
+   "titolo": "Energy: la finestra elegante e innovativa",
+   "testi": [
+    "Energy è la finestra della linea ALWO pensata per un’architettura moderna e ricercata. Il profilo ad anta nascosta risulta invisibile dall’esterno, mentre sul lato interno le forme sottili e l’assenza di guarnizioni, fughe e listelli fermavetro creano un’estetica pulita ed essenziale.",
+    "Il design minimale riduce gli ingombri e lascia maggiore spazio alla superficie vetrata e alla luce naturale. La struttura, con anta profonda 75,5 mm e una larghezza di soli 55 mm, garantisce al tempo stesso solidità, stabilità e durata.",
+    "Il nodo asimmetrico valorizza ulteriormente la luminosità degli ambienti, mentre le cerniere a scomparsa contribuiscono a mantenere il serramento elegante e visivamente leggero.",
+    "Una finestra di nuova generazione che unisce materiali di qualità, tecnologia e prestazioni elevate, offrendo comfort, resistenza e un design capace di integrarsi negli spazi contemporanei."
+   ],
+   "punti": [
+    "Anta nascosta e profili sottili",
+    "Maggiore superficie vetrata",
+    "Solidità e durata nel tempo",
+    "Cerniere a scomparsa"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-energy-1",
+    "alt": "Loft con finestre e portafinestra in alluminio Cosmet Energy affacciate sulla città"
+   },
+   "collegamenti": [
+    [
+     "Scarica la scheda",
+     "https://cosmetgroup.it/wp-content/uploads/2025/05/Pannello-info-dettaglio-24x60-Alwo-Energy.pdf"
+    ]
+   ]
+  },
+  {
+   "tipo": "testo",
+   "etichetta": "COSMET Group",
+   "titolo": "Prime: l’infisso in alluminio che esalta la luce",
+   "testi": [
+    "Prime è l’infisso in alluminio dal profilo ultra-sottile, progettato per ampliare la superficie vetrata e lasciare entrare più luce naturale. Le linee essenziali e raffinate riducono al minimo l’impatto visivo del serramento, valorizzando gli spazi contemporanei.",
+    "Con un profilo a vista di appena 33 mm e un nodo da 58 mm, Prime crea una maggiore continuità tra interno ed esterno, aprendo la vista e rendendo gli ambienti più luminosi e accoglienti.",
+    "L’estetica minimale si combina con elevate prestazioni di isolamento termico e acustico. Le tecnologie avanzate assicurano inoltre movimenti fluidi e silenziosi, stabilità e semplicità di utilizzo.",
+    "Progettato e realizzato interamente in Italia, Prime è disponibile nelle versioni scorrevole in linea e alzante, battente e battente rasomuro, per adattarsi alle diverse esigenze architettoniche."
+   ],
+   "punti": [
+    "Profilo ultra-sottile da 33 mm",
+    "Massima luminosità e ampiezza visiva",
+    "Elevato isolamento termo-acustico",
+    "Design e tecnologia Made in Italy"
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/cosmet-prime-1",
+    "alt": "Soggiorno con portafinestra e finestra in alluminio Cosmet Prime, con vista su un bosco innevato"
+   },
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Scopri le soluzioni",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre"
+  }
+ ]
+}
