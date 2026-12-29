@@ -17,7 +17,9 @@ INIZIO = (QUI / "parti" / "inizio.html").read_text(encoding="utf8")
 FINE = (QUI / "parti" / "fine.html").read_text(encoding="utf8")
 CONTATTI = "/contatti/"
 OG = "/assets/img/og/anteprima-home-quadrata.jpg"
+AZIENDA = json.loads((QUI / "parti" / "azienda.json").read_text(encoding="utf8"))   # dati strutturati di azienda, sito e sedi
 MISURE = {
+    "schermo": "(min-width: 768px) 100vw, 130vw",
     "larga": "(min-width: 1440px) 91vw, 92vw", "colonna": "(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw",
     "galleria": "(min-width: 1024px) 30vw, 46vw", "scheda": "(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 30vw",
     "news": "(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw", "articolo": "(min-width: 768px) 720px, 92vw",
@@ -35,7 +37,7 @@ def foto(f, misura, classe="media", subito=False):
     massima = larghezze[-1][1]
     w, h = Image.open(massima).size
     insieme = ", ".join(f"{f['file']}-{n}.webp {n}w" for n, _ in larghezze)
-    src = next((n for n, _ in larghezze if n >= (1536 if misura == "larga" else 768)), larghezze[-1][0])
+    src = next((n for n, _ in larghezze if n >= (1536 if misura in ("larga", "schermo") else 768)), larghezze[-1][0])
     carica = 'loading="eager" fetchpriority="high"' if subito else 'loading="lazy"'
     return (f'<img class="{classe}" src="{f["file"]}-{src}.webp" srcset="{insieme}" sizes="{MISURE[misura]}" width="{w}" height="{h}" '
             f'alt="{attr(f["alt"])}" {carica} decoding="async">')
@@ -88,6 +90,28 @@ def testata(b, d, i):
   </section>'''
 
 
+def apertura(b, d, i):
+    """Prima fascia della home: "foto" a rotazione con "frase" sopra (non è un titolo), poi H1, testo e bottone. Vuole pagina-home.css."""
+    foto_ = "\n        ".join(foto(f, "schermo", "media hero__slide" + (" media--up is-active" if n == 0 else ""), subito=n == 0) for n, f in enumerate(b["foto"]))
+    return f'''  <section class="hero" aria-labelledby="page-title">
+    <div class="hero__frame">
+      <div class="hero__slides" id="hero-slides" role="group" aria-roledescription="carosello" aria-label="Infissi Group in foto">
+        {foto_}
+      </div>
+      <div class="hero__over">
+        <div class="container grid"><p class="hero__claim">{b["frase"]}</p></div>
+      </div>
+    </div>
+    <div class="container grid hero__grid">
+      <h1 class="hero__title" id="page-title">{escape(d["h1"], quote=False)}</h1>
+      <div class="hero__aside">
+        {testi(b)}
+        {azioni(b, "btn--primary")}
+      </div>
+    </div>
+  </section>'''
+
+
 SOTTO = ' style="margin-top:var(--space-32)"'
 SFONDI = {None: "section", "calce": "section section--calce", "unita": "section section--flush"}
 
@@ -99,7 +123,7 @@ def testo(b, d, i):
     sinistra = [f'<p>{" ".join(f"<span class=" + chr(34) + "tag" + chr(34) + f">{e}</span>" for e in etichette)}</p>' if etichette else "", f'<h2{"" if b.get("foto") or b.get("etichetta") else " class=" + chr(34) + "attach" + chr(34)} id="s{i}">{b["titolo"]}</h2>',
                 f'<div class="model__media">{foto(b["foto"], "colonna")}</div>' if b.get("foto") else ""]
     punti = f'<ul class="feats">{"".join(f"<li>{p}</li>" for p in b["punti"])}</ul>' if b.get("punti") else ""
-    destra = "\n        ".join(x for x in (f'<h3>{b["sottotitolo"]}</h3>' if b.get("sottotitolo") else "", video(b) if b.get("video") else "", testi(b), punti, azioni(b)) if x)
+    destra = "\n        ".join(x for x in (f'<h3>{b["sottotitolo"]}</h3>' if b.get("sottotitolo") else "", video(b) if b.get("video") else "", testi(b), punti, azioni(b), marchio(b["marchi"]) if b.get("marchi") else "") if x)
     return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
     <div class="container grid split">
       <div class="split__a stack">
@@ -232,10 +256,10 @@ def scheda_articolo(d, livello, estratto, riga=True):
 
 
 def schede(b, d, i):
-    """Schede di articoli. "voci": lista di percorsi, oppure "tutte". "filtro": bottoni per categoria. "estratti": con le prime righe,
+    """Schede di articoli. "voci": lista di percorsi, "tutte", oppure quante delle più recenti. "filtro": bottoni per categoria. "estratti": con le prime righe,
     oppure la lista dei testi da usare, e allora niente data e categorie."""
     elenco = articoli()
-    scelti = list(elenco.values()) if b["voci"] == "tutte" else [elenco[p] for p in b["voci"]]
+    scelti = list(elenco.values())[:b["voci"] if isinstance(b["voci"], int) else None] if b["voci"] == "tutte" or isinstance(b["voci"], int) else [elenco[p] for p in b["voci"]]
     livello, propri = "h2" if not b.get("titolo") else "h3", b.get("estratti")
     griglia = f'''<div class="news">
         {(chr(10) + " " * 8).join(scheda_articolo(x, livello, e, riga=not isinstance(propri, list)) for x, e in zip(scelti, propri if isinstance(propri, list) else [propri] * len(scelti)))}
@@ -456,7 +480,7 @@ def sedi(b, d, i):
         {dati(v["dati"])}
         <div class="actions"><a class="btn btn--secondary" href="{v.get("link", CONTATTI)}" data-visit="{v["visita"]}">Fissa un appuntamento</a></div>
       </article>'''
-    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" id="sedi" aria-labelledby="s{i}">
     <div class="container grid sedi">
       <div class="sedi__head stack">
         <h2 class="attach" id="s{i}">{b["titolo"]}</h2>
@@ -512,7 +536,7 @@ def domande(b, d, i):
 
 
 NOMI_TAG = json.loads((QUI / "dati" / "tag.json").read_text(encoding="utf8"))
-BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito, "schede": schede, "articolo": articolo,
+BLOCCHI = {"testata": testata, "apertura": apertura, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito, "schede": schede, "articolo": articolo,
            "recenti": recenti, "numeri": numeri, "attestati": attestati, "righe": righe, "persone": persone, "muro": muro, "partner": partner, "recapiti": recapiti, "sedi": sedi, "modulo": modulo,
            "indice": indice, "domande": domande}
 
@@ -520,12 +544,17 @@ BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": are
 def dati_strutturati(d):
     url = SITO + quote(d["percorso"])
     tappe = [["Home", "/"]] + d["briciole"]
+    if d["percorso"] == "/":
+        grafo = [AZIENDA["organizzazione"], AZIENDA["sito"], *AZIENDA["sedi"].values(), {"@type": "WebPage", "@id": url + "#pagina", "url": url, "name": d["titolo"], "description": d["descrizione"],
+                 "inLanguage": "it", "isPartOf": {"@id": SITO + "/#sito"}, "about": {"@id": SITO + "/#organizzazione"}}]
+        return json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False, indent=2).replace("</", "<\\/")
     grafo = [
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": n, "name": nome, "item": SITO + quote(dove or d["percorso"])} for n, (nome, dove) in enumerate(tappe, 1)]},
         {"@type": "WebPage", "@id": url + "#pagina", "url": url, "name": d["titolo"], "description": d["descrizione"], "inLanguage": "it", "isPartOf": {"@id": SITO + "/#sito"}},
     ]
     if not d["descrizione"]: del grafo[1]["description"]
+    if d["percorso"] in AZIENDA["sedi"]: grafo.append(AZIENDA["sedi"][d["percorso"]])
     if s := d.get("scheda"):
         grafo[1] = {"@type": "BlogPosting", "@id": url + "#articolo", "url": url, "headline": d["h1"], "description": d["descrizione"], "datePublished": s["pubblicato"], "dateModified": s["modificato"],
                     "inLanguage": "it", "image": SITO + anteprima(d), "articleSection": [CATEGORIE[c] for c in s["categorie"]],
@@ -554,6 +583,11 @@ def pagina(d):
     """d: percorso, titolo, descrizione, h1, briciole [[nome, indirizzo o None]], blocchi, og?, css? [nomi in assets/]"""
     url, titolo, descrizione = SITO + quote(d["percorso"]), attr(d["titolo"]), attr(d["descrizione"])
     briciole = "".join(f'<li><a href="{dove}">{nome}</a></li>' if dove else f'<li><span aria-current="page">{nome}</span></li>' for nome, dove in [["Home", "/"]] + d["briciole"])
+    percorso = f'''  <nav class="container breadcrumb" aria-label="Percorso">
+    <ol>{briciole}</ol>
+  </nav>
+''' if d["briciole"] else ""
+    inizio = INIZIO if d["briciole"] else INIZIO.replace('<header class="header"', '<header class="header header--overlay"')
     stili = "\n".join(f'<link rel="stylesheet" href="/assets/{c}">' for c in ["sito.css", *d.get("css", []), "accessibilita.css"])
     corpo = "\n\n".join(re.sub(r"\n\s*\n", "\n", BLOCCHI[b["tipo"]](b, d, i)) for i, b in enumerate(d["blocchi"], 1))
     return re.sub(r"\n{2,}(?=<(?:meta|link))", "\n", f'''<!doctype html>
@@ -585,12 +619,9 @@ def pagina(d):
 <script src="/assets/accessibilita.js" defer></script>
 <script src="/assets/newsletter.js" defer></script>
 </head>
-{corrente(INIZIO, d["percorso"])}
+{corrente(inizio, d["percorso"])}
 <main id="main" tabindex="-1">
-  <nav class="container breadcrumb" aria-label="Percorso">
-    <ol>{briciole}</ol>
-  </nav>
-{corpo}
+{percorso}{corpo}
 </main>
 
 {corrente(FINE, d["percorso"])}''')

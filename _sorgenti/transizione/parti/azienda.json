@@ -1,0 +1,106 @@
+{
+ "organizzazione": {
+  "@type": "Organization",
+  "@id": "https://infissigroup.com/#organizzazione",
+  "name": "Infissi Group",
+  "legalName": "Infissi Group Bologna S.r.l.",
+  "vatID": "IT03577311206",
+  "url": "https://infissigroup.com/",
+  "logo": "https://infissigroup.com/assets/img/logo-infissi-group.svg",
+  "email": "info@infissigroup.com",
+  "telephone": "+39 051 781570",
+  "numberOfEmployees": {
+   "@type": "QuantitativeValue",
+   "value": 30
+  },
+  "sameAs": [
+   "https://www.instagram.com/infissi_group/",
+   "https://www.facebook.com/infissigroup/",
+   "https://www.linkedin.com/company/infissigroup/"
+  ],
+  "department": [
+   {
+    "@id": "https://infissigroup.com/infissi-castenaso-bologna/#sede"
+   },
+   {
+    "@id": "https://infissigroup.com/infissi-casalecchio-bologna/#sede"
+   }
+  ]
+ },
+ "sito": {
+  "@type": "WebSite",
+  "@id": "https://infissigroup.com/#sito",
+  "url": "https://infissigroup.com/",
+  "name": "Infissi Group",
+  "inLanguage": "it",
+  "publisher": {
+   "@id": "https://infissigroup.com/#organizzazione"
+  }
+ },
+ "sedi": {
+  "/infissi-castenaso-bologna/": {
+   "@type": "HomeAndConstructionBusiness",
+   "@id": "https://infissigroup.com/infissi-castenaso-bologna/#sede",
+   "name": "Infissi Group Home Design Gallery",
+   "parentOrganization": {
+    "@id": "https://infissigroup.com/#organizzazione"
+   },
+   "url": "https://infissigroup.com/infissi-castenaso-bologna/",
+   "image": "https://infissigroup.com/assets/img/home/sede-castenaso-1536.jpg",
+   "telephone": "+39 051 781570",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via Bruno Tosarelli, 342G",
+    "postalCode": "40055",
+    "addressLocality": "Castenaso",
+    "addressRegion": "BO",
+    "addressCountry": "IT"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.498049,
+    "longitude": 11.4277885
+   },
+   "openingHours": [
+    "Mo,We,Th 09:00-13:00",
+    "Mo,We,Th 14:00-19:00",
+    "Tu,Fr 09:00-13:00",
+    "Tu,Fr 14:00-18:00",
+    "Sa 10:00-17:00"
+   ],
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Infissi+Group+Via+Bruno+Tosarelli+342G+Villanova+di+Castenaso"
+  },
+  "/infissi-casalecchio-bologna/": {
+   "@type": "HomeAndConstructionBusiness",
+   "@id": "https://infissigroup.com/infissi-casalecchio-bologna/#sede",
+   "name": "Infissi Group Atelier",
+   "parentOrganization": {
+    "@id": "https://infissigroup.com/#organizzazione"
+   },
+   "url": "https://infissigroup.com/infissi-casalecchio-bologna/",
+   "image": "https://infissigroup.com/assets/img/contatti/casalecchio-lounge-1536.jpg",
+   "telephone": "+39 051 781570",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via del Lavoro, 53/4",
+    "postalCode": "40033",
+    "addressLocality": "Casalecchio di Reno",
+    "addressRegion": "BO",
+    "addressCountry": "IT"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.4873492,
+    "longitude": 11.2632061
+   },
+   "openingHours": [
+    "Mo,We,Th 09:00-13:00",
+    "Mo,We,Th 14:00-19:00",
+    "Tu,Fr 09:00-13:00",
+    "Tu,Fr 14:00-18:00",
+    "Sa 10:00-17:00"
+   ],
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Infissi+Group+Via+del+Lavoro+53%2F4+Casalecchio+di+Reno"
+  }
+ }
+}
