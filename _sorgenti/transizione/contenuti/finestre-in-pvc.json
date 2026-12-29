@@ -1,0 +1,104 @@
+{
+ "percorso": "/finestre-in-pvc/",
+ "briciole": [
+  [
+   "Finestre",
+   "/vendita-finestre-finstral-bologna-infissi-group/"
+  ],
+  [
+   "Finstral: PVC e alluminio",
+   null
+  ]
+ ],
+ "og": "/assets/img/home/hero-finstral-villa-1536.jpg",
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi in PVC o in alluminio.</strong>",
+    "Scegli il meglio per la tua casa."
+   ],
+   "marchio": {
+    "file": "/assets/img/partner/finstral.svg",
+    "nome": "Finstral",
+    "larghezza": 127,
+    "altezza": 20,
+    "link": "https://www.finstral.com/it/home/1-0.html"
+   },
+   "foto": {
+    "file": "/assets/img/home/hero-finstral-villa",
+    "alt": "Villa contemporanea al tramonto con grandi finestre e scorrevoli Finstral illuminati, sullo sfondo le montagne"
+   }
+  },
+  {
+   "tipo": "testo",
+   "fondo": "unita",
+   "titolo": "Finestre Finstral",
+   "testi": [
+    "Da <strong>oltre cinquant’anni</strong> Finstral progetta e realizza finestre, porte-finestre, porte d’ingresso e pareti vetrate con l’obiettivo di unire qualità estetica, funzionalità e affidabilità. Azienda altoatesina a conduzione familiare, è oggi tra i <strong>principali produttori europei</strong> di serramenti e propone una gamma ampia e modulare, capace di adattarsi a edifici, stili architettonici ed esigenze progettuali differenti.",
+    "Uno dei principali punti di forza di Finstral è il <strong>controllo diretto dell’intero processo</strong>: dallo sviluppo dei profili alla produzione dei vetri isolanti, fino alla progettazione delle soluzioni di posa. Ogni elemento viene studiato come parte di un sistema completo, permettendo di garantire continuità qualitativa, precisione costruttiva e prestazioni affidabili nel tempo.",
+    "La produzione interna consente inoltre di combinare materiali, forme e dotazioni con grande libertà, dando vita a finestre personalizzate tanto nell’estetica quanto nelle caratteristiche funzionali. Al centro di ogni soluzione Finstral si trova un nucleo isolante in PVC di alta qualità, elemento fondamentale per assicurare prestazioni elevate indipendentemente dal materiale scelto per il rivestimento.",
+    "Prodotti, componenti e sistemi di installazione vengono sottoposti a <strong>verifiche e test</strong> da parte di istituti indipendenti, secondo rigorosi standard qualitativi. Un approccio che accompagna ogni fase, dalla progettazione alla posa, e rende i serramenti Finstral una scelta pensata per durare.",
+    "Nei nostri showroom puoi scoprire da vicino le finestre in PVC e alluminio Finstral, confrontare materiali, finiture e configurazioni e trovare la soluzione più adatta al tuo progetto. Ti aspettiamo nella nostra <strong>Home Design Gallery</strong> di Villanova di Castenaso e nel nostro <strong>Atelier Casalecchio</strong>, a Casalecchio di Reno."
+   ]
+  },
+  {
+   "tipo": "testo",
+   "fondo": "calce",
+   "etichetta": "Finstral",
+   "titolo": "Infissi in PVC: efficienza e design",
+   "testi": [
+    "Le finestre e le porte-finestre in PVC Finstral uniscono elevate prestazioni, libertà progettuale e facilità di manutenzione. Grazie ai profili sottili e alle numerose possibilità di personalizzazione, si adattano sia agli ambienti contemporanei sia agli interventi di ristrutturazione.",
+    "Il PVC garantisce un ottimo isolamento termico e acustico, una buona tenuta all’aria e all’acqua e una lunga durata nel tempo. Finstral segue direttamente ogni fase della produzione, dallo sviluppo dei profili alla realizzazione dei vetri isolanti, fino agli standard di posa.",
+    "Le superfici, disponibili in diverse colorazioni e finiture, sono resistenti, facili da pulire e progettate per mantenere nel tempo un aspetto uniforme e curato.",
+    "Riciclabile e durevole, il PVC è una soluzione completa per chi cerca infissi efficienti, personalizzabili e capaci di valorizzare la luce naturale."
+   ],
+   "punti": [
+    "Profili sottili",
+    "Elevato isolamento termo-acustico",
+    "Superfici resistenti e facili da pulire",
+    "Design Versatile",
+    "Durata e ridotta manutenzione"
+   ],
+   "bottone": "Richiedi un Preventivo",
+   "categoria": "finestre",
+   "foto": {
+    "file": "/assets/img/finestre/finstral-soggiorno-giardino",
+    "alt": "Soggiorno luminoso con portafinestra e finestra a nastro Finstral aperte sul giardino"
+   }
+  },
+  {
+   "tipo": "testo",
+   "etichetta": "Finstral",
+   "titolo": "Infissi in alluminio: libertà progettuale",
+   "testi": [
+    "Le finestre e le porte-finestre in alluminio Finstral uniscono linee sottili, resistenza e un’elevata possibilità di personalizzazione. La struttura modulare consente di scegliere profili, colori e dettagli capaci di adattarsi sia agli edifici contemporanei sia agli interventi di ristrutturazione.",
+    "Il rivestimento in alluminio racchiude un nucleo in PVC ad alte prestazioni, combinando l’estetica moderna e la solidità del metallo con un eccellente isolamento termico e acustico.",
+    "L’ampia gamma di colori, finiture speciali e decori effetto legno permette di creare soluzioni coordinate con lo stile dell’edificio o caratterizzate da contrasti più decisi. L’alluminio resiste inoltre alle intemperie e mantiene nel tempo stabilità e qualità estetica.",
+    "Una soluzione versatile e durevole, pensata per chi cerca serramenti dal design essenziale, efficienti e altamente personalizzabili."
+   ],
+   "punti": [
+    "Profili sottili e linee slanciate",
+    "Elevato isolamento termo-acustico",
+    "Ampia scelta di colori e finiture",
+    "Design Versatile",
+    "Resistenza e stabilità nel tempo"
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre",
+   "foto": {
+    "file": "/assets/img/finestre/finstral-alluminio-facciata",
+    "alt": "Edificio moderno con facciata bianca e grigia e finestre Finstral in alluminio, circondato dal verde"
+   }
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Progetta con Finstral",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "finestre"
+  }
+ ]
+}

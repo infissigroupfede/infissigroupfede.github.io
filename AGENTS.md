@@ -90,9 +90,9 @@ La gradualità non è richiesta da Google: serve a capire quale modifica ha caus
 Il piano operativo, con compiti, controlli e correzioni ammesse, è in [`_sorgenti/transizione/PIANO.md`](_sorgenti/transizione/PIANO.md). In breve:
 
 - [x] Commit del lavoro e creazione di `transizione-1`
-- [ ] 1. Fotografare il sito attuale
-- [ ] 2. Scrivere il controllo automatico che confronta nuovo e vecchio
-- [ ] 3. Generatore e pagina campione, da approvare
+- [x] 1. Fotografare il sito attuale
+- [x] 2. Scrivere il controllo automatico che confronta nuovo e vecchio
+- [ ] 3. Generatore e pagina campione `/finestre-in-pvc/`: fatti, grafica da approvare
 - [ ] 4. Pagine prodotto (30)
 - [ ] 5. Azienda, servizi, showroom, eventi (22)
 - [ ] 6. Home
@@ -228,6 +228,9 @@ Serve per sapere da quale pagina della v1 prendere la grafica. Se un giorno si a
 Dalla cartella del sito:
 
 ```bash
+python3 _sorgenti/transizione/genera.py        # scrive le pagine di transizione da contenuti/*.json
+python3 _sorgenti/transizione/confronta.py     # confronta le pagine con il sito attuale (0 errori = si può pubblicare)
+python3 _sorgenti/transizione/test_transizione.py
 python3 _sorgenti/realizzazioni/genera.py      # rigenera le realizzazioni (non modificarne l'HTML a mano)
 python3 _sorgenti/area-riservata/genera.py     # rigenera le pagine dell'area riservata
 python3 _sorgenti/sitemap.py                   # aggiorna sitemap.xml

@@ -68,6 +68,33 @@ class Confronta(unittest.TestCase):
     def test_foto_senza_alt(self): self.uno("alternativo", nuova=NUOVA.replace(' alt="Porta bianca"', ""))
 
 
+class Pagina(unittest.TestCase):
+    def test_pagina(self):
+        from modelli import pagina
+        from scarica import estrai
+        dati = {"percorso": "/porte/", "titolo": "Porte d'arredo & \"design\" – Bologna", "descrizione": "Porte d'arredo a Bologna", "h1": "Vendita porte a Bologna",
+                "briciole": [["Porte", None]],
+                "blocchi": [{"tipo": "testata", "testi": ["Valorizza la tua casa."]},
+                            {"tipo": "testo", "titolo": "Sottotitolo", "testi": ["Porte <strong>interne</strong>."], "punti": ["Colori su misura"]},
+                            {"tipo": "invito", "titolo": "Progetta con noi", "bottone": "Richiedi un preventivo"}]}
+        html = pagina(dati); d = estrai(html)
+        self.assertEqual((d["titolo"], d["descrizione"], d["h1"]), (dati["titolo"], dati["descrizione"], [dati["h1"]]))
+        self.assertEqual(d["canonical"], "https://infissigroup.com/porte/")
+        self.assertEqual([t for _, t in d["titoletti"]], ["Sottotitolo", "Progetta con noi"])
+        self.assertIn(["Richiedi un preventivo", "/contatti/"], d["link"])
+        self.assertIn('<a href="/porte/" aria-current="page">Porte Bertolotto</a>', html)
+        for vietato in ("hreflang", 'href="/en/', 'href="/preventivo/"', "/contatti/professionisti/", "{{"): self.assertNotIn(vietato, html)
+        dati_strutturati = json.loads(html.split('application/ld+json">')[1].split("</script>")[0])
+        self.assertEqual([g["@type"] for g in dati_strutturati["@graph"]], ["BreadcrumbList", "WebPage"])
+
+    def test_menu_porta_a_pagine_esistenti(self):
+        import re
+        from modelli import FINE, INIZIO
+        foto = json.loads((QUI / "dati/riferimento.json").read_text(encoding="utf8"))
+        nuove = {"/privacy/", "/cookie/", "/accessibilita/", "/area-riservata/"}
+        self.assertEqual({h for h in re.findall(r'<a\b[^>]*href="(/[^"#]*)"', INIZIO + FINE)} - set(foto) - nuove, set())
+
+
 @unittest.skipUnless((QUI / "dati/riferimento.json").exists(), "manca la fotografia")
 class Fotografia(unittest.TestCase):
     @classmethod

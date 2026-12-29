@@ -6,7 +6,7 @@
 
 **Come:** si fotografa il sito attuale in un file di riferimento. Un generatore unisce quei contenuti ai componenti grafici della bozza finale. Un controllo automatico confronta ogni pagina generata con la fotografia e blocca ogni differenza non elencata in questo piano.
 
-**Strumenti:** Python 3 (solo libreria standard), HTML, CSS e JS già presenti in `assets/`, PHP già presente in `api/`.
+**Strumenti:** Python 3 con Pillow, già usato da `immagini.py`, HTML, CSS e JS già presenti in `assets/`, PHP già presente in `api/`.
 
 **Contesto:** [AGENTS.md](../../AGENTS.md).
 
@@ -92,7 +92,8 @@ Pagine senza equivalente nella bozza, da comporre con i componenti esistenti e l
 | `dati/riferimento.json` | La fotografia: non si modifica mai a mano |
 | `contenuti/*.json` | Un file per pagina: i blocchi che il generatore impagina |
 | `correzioni.json` | Le differenze ammesse |
-| `modelli.py` | Pezzi grafici: testata, menu, footer, sezioni |
+| `parti/inizio.html`, `parti/fine.html` | Testata con menu, footer, preventivatore e cookie |
+| `modelli.py` | Pezzi grafici: sezioni, foto, dati strutturati |
 | `genera.py` | Scrive le pagine HTML |
 | `confronta.py` | Confronta le pagine generate con la fotografia |
 | `test_transizione.py` | Prove automatiche degli script |
@@ -113,11 +114,10 @@ Pagine senza equivalente nella bozza, da comporre con i componenti esistenti e l
 
 **Produce:** `estrai(html: str) -> dict` con `titolo, descrizione, canonical, robots, h1: list, titoletti: list[[livello, testo]], testo, link: list[[testo, indirizzo]], immagini: list[[src, alt]], pubblicato, modificato`. `riferimento.json` è un dizionario `{percorso: estrai(...)}`.
 
-- [ ] Prova `test_estrai`: da un HTML di esempio con menu, footer, script e un blocco ripetuto, `testo` contiene il blocco una volta sola e non contiene menu e footer.
-- [ ] Scrivere `estrai` e lo scaricamento: 134 indirizzi dalle sitemap di Yoast, massimo 4 richieste insieme. Testi dal codice pubblicato, date dall'API pubblica `/wp-json/wp/v2/`. Nessun nome di autore salvato.
-- [ ] Scaricare in WebP (qualità 82, larghezze 768 e 1536) le foto delle pagine senza equivalente e quelle degli articoli mancanti, in `assets/img/transizione/`. Copiare il PDF del regolamento Celebration Days in `assets/documenti/`.
-- [ ] Controllo: `riferimento.json` ha 134 voci, nessuna con testo vuoto. `/porte/` contiene "Lualdi", `/faq/` supera 6.000 parole.
-- [ ] Commit.
+- [x] Prova `test_estrai`: da un HTML di esempio con menu, footer, script e un blocco ripetuto, `testo` contiene il blocco una volta sola e non contiene menu e footer.
+- [x] Scrivere `estrai` e lo scaricamento: 134 indirizzi dalle sitemap di Yoast, massimo 4 richieste insieme. Testi dal codice pubblicato, date dall'API pubblica `/wp-json/wp/v2/`. Nessun nome di autore salvato.
+- [x] Controllo: `riferimento.json` ha 134 voci, nessuna con testo vuoto. `/porte/` contiene "Lualdi", `/faq/` supera 6.000 parole.
+- [x] Commit.
 
 ## Compito 2: il controllo che protegge la SEO
 
@@ -136,22 +136,22 @@ Pagine senza equivalente nella bozza, da comporre con i componenti esistenti e l
 | Link interni nel testo | stesse destinazioni, nessuna passa da un rinvio |
 | Immagini | tutte con testo alternativo, tranne le decorative |
 
-- [ ] Prove: titolo cambiato, H1 doppio, paragrafo mancante, link perso e titolo corretto da `correzioni.json` danno rispettivamente errore, errore, errore, errore, nessun errore.
-- [ ] Scrivere `confronta` e compilare `correzioni.json` con le tabelle sopra. Lo scambio Lualdi e Bertolotto è la voce `scambi: [["/porte/", "/porte-lualdi/"]]`: vale per testi, titoletti e link, non per titolo e descrizione.
-- [ ] Controllo: lanciato subito, deve segnalare errori su quasi tutte le pagine. Se passa, il controllo è sbagliato.
-- [ ] Commit.
+- [x] Prove: titolo cambiato, H1 doppio, paragrafo mancante, link perso e titolo corretto da `correzioni.json` danno rispettivamente errore, errore, errore, errore, nessun errore.
+- [x] Scrivere `confronta` e compilare `correzioni.json` con le tabelle sopra. Lo scambio Lualdi e Bertolotto è la voce `scambi: [["/porte/", "/porte-lualdi/"]]`: vale per testi, titoletti e link, non per titolo e descrizione.
+- [x] Controllo: lanciato subito, deve segnalare errori su quasi tutte le pagine. Se passa, il controllo è sbagliato.
+- [x] Commit.
 
 ## Compito 3: generatore e pagina campione
 
 **File:** creare `modelli.py`, `genera.py`, `contenuti/finestre-in-pvc.json`.
 
-**Produce:** `pagina(dati: dict) -> str` in `modelli.py`. Formato di un contenuto: `{percorso, modello, briciole, blocchi}`. Tipi di blocco: `testata, testo, elenco, galleria, faq, schede, marchi, recensioni, mappa, modulo, invito`. Titolo, descrizione e H1 si leggono dal riferimento, mai dal contenuto.
+**Produce:** `pagina(dati: dict) -> str` in `modelli.py`. Formato di un contenuto: `{percorso, modello, briciole, blocchi}`. Pronti `testata, testo, invito`; gli altri si aggiungono in `modelli.py` quando servono: `testata, testo, elenco, galleria, faq, schede, marchi, recensioni, mappa, modulo, invito`. Titolo, descrizione e H1 si leggono dal riferimento, mai dal contenuto.
 
-- [ ] Ricavare da `finestre/finstral/index.html` testata, footer, preventivatore e script comuni. Sostituire il menu con le voci di oggi. Togliere il cambio lingua e `hreflang`.
-- [ ] Dati strutturati: `WebPage`, `BreadcrumbList` e l'attività con le due sedi, come nella bozza. Per gli articoli `BlogPosting` con le date originali.
-- [ ] Generare `/finestre-in-pvc/`. `confronta.py /finestre-in-pvc/` deve dare 0 errori.
-- [ ] Controllo visivo a 375, 768, 1280 e 1600 px, e senza JavaScript.
-- [ ] Commit.
+- [x] Ricavare da `finestre/finstral/index.html` testata, footer, preventivatore e script comuni. Sostituire il menu con le voci di oggi. Togliere il cambio lingua e `hreflang`.
+- [x] Dati strutturati: `WebPage`, `BreadcrumbList` e l'attività con le due sedi, come nella bozza. Per gli articoli `BlogPosting` con le date originali.
+- [x] Generare `/finestre-in-pvc/`. `confronta.py /finestre-in-pvc/` deve dare 0 errori.
+- [x] Controllo visivo a 375, 768, 1280 e 1600 px, e senza JavaScript.
+- [x] Commit.
 - [ ] **Fermarsi: mostrare la pagina e aspettare l'ok sulla grafica prima di produrre le altre.**
 
 ## Compito 4: le 30 pagine prodotto
@@ -165,6 +165,7 @@ Esterni: `/infissi-per-esterno/`, `/pergole-vetrate-bologna/`, `/tende-da-sole/`
 Arredo: `/cabine-armadio/`, `/scale-darredo/`, `/superfici-e-applicazioni/`, `/tende-darredo/`
 Riepilogo: `/prodotti/`
 
+- [ ] Scaricare in WebP (qualità 82, larghezze 768 e 1536) le foto delle pagine senza equivalente e quelle degli articoli mancanti, in `assets/img/transizione/`. Copiare il PDF del regolamento Celebration Days in `assets/documenti/`.
 - [ ] Prova `test_scambio`: il testo di `/porte/` contiene "Bertolotto" e non la presentazione di Lualdi, `/porte-lualdi/` il contrario.
 - [ ] Scrivere i contenuti un gruppo alla volta. Dopo ogni gruppo: `confronta.py` con 0 errori sulle sue pagine, poi commit.
 - [ ] Aggiungere un link in evidenza alle pagine che oggi non sono nel menu: `/zanzariere/`, `/inferriate/`, `/tapparelle-veneziane-bologna/`, `/finestre-effetto-legno/`, `/blindati/`, `/sicurezza/`, `/infissi-per-esterno/`, `/sistemi-oscuranti-per-finestre-bologna/`. Vanno nel footer, colonna "Prodotti".
