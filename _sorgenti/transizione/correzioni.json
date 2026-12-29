@@ -1,0 +1,37 @@
+{
+ "_istruzioni": "Uniche differenze ammesse rispetto al sito attuale. Ogni voce in 'pagine' vale per un indirizzo. 'scambi': coppie di pagine che si scambiano testi, titoletti e link, non titolo, descrizione e indirizzo. 'rinvii': indirizzi che nel sito nuovo rispondono con un 301.",
+ "scambi": [["/porte/", "/porte-lualdi/"]],
+ "rinvii": {
+  "/author/admin_rd/": "/news-social/",
+  "/author/analytics/": "/news-social/",
+  "/author/marco/": "/news-social/",
+  "/author/natasja/": "/news-social/",
+  "/detrazioni-fiscali-infissi-2025-2/": "/detrazioni-fiscali-infissi-2026/",
+  "/schermature-solari/": "/schermature-solari-bologna/"
+ },
+ "pagine": {
+  "/finestre-in-alluminio/": {
+   "titolo": "Vendita Infissi e Finestre in alluminio – Bologna Casalecchio Castenaso – Infissi Group",
+   "descrizione": "Infissi Group si occupa della vendita di finestre in alluminio a Bologna. Scopri gli infissi in alluminio presso i punti vendita di Castenaso e Casalecchio",
+   "motivo": "Titolo e descrizione parlavano di finestre in legno"
+  },
+  "/porte-linvisibile/": {
+   "titolo": "Porte Linvisibile – Bologna – Casalecchio di Reno – Infissi Group",
+   "descrizione": "Infissi Group propone le porte Linvisibile a Bologna: porte e sistemi di chiusura a totale filo muro. Scopri le collezioni a Casalecchio di Reno e Castenaso.",
+   "motivo": "Titolo e descrizione erano quelli di Bertolotto"
+  },
+  "/tende-darredo/": {
+   "titolo": "Tende d'arredo – Bologna – Casalecchio di Reno – Infissi Group Mottura",
+   "descrizione": "Infissi Group si occupa della vendita e installazione di tende d'arredo a Bologna. Siamo rivenditori ufficiali Mottura. Siamo a Casalecchio di Reno e Castenaso.",
+   "motivo": "Titolo e descrizione uguali a Tende tecniche"
+  },
+  "/infissi-castenaso-bologna/": {"descrizione": "Home Design Gallery di Infissi Group a Castenaso (Bologna): oltre 800 m² con una vera casa per scegliere infissi, porte e sistemi di design.", "motivo": "Descrizione mancante"},
+  "/infissi-casalecchio-bologna/": {"descrizione": "Atelier Infissi Group a Casalecchio di Reno (Bologna): uno spazio raccolto per scegliere finestre, porte e soluzioni di design con un consulente.", "motivo": "Descrizione mancante"},
+  "/realizzazioni/": {"descrizione": "Le realizzazioni di Infissi Group Bologna: i nostri lavori per interni ed esterni con infissi, porte, pergole e vetrate.", "motivo": "Descrizione mancante"},
+  "/i-nostri-plus/": {"descrizione": "Tempistiche certe, posa certificata IFT e una squadra tutta interna: perché affidarsi a Infissi Group per gli infissi a Bologna.", "motivo": "Descrizione mancante"},
+  "/il-nostro-team/": {"h1": "Il nostro team", "descrizione": "Il team di Infissi Group: reparto commerciale, amministrativo e tecnico al lavoro su infissi, serramenti e soluzioni su misura a Bologna.", "motivo": "Descrizione e H1 mancanti"},
+  "/infissi-group-per-il-sociale/": {"descrizione": "Infissi Group sostiene il sociale: i progetti con Fondazione Sant'Orsola, Ageop Ricerca e Fondazione ANT.", "motivo": "Descrizione mancante"},
+  "/infissi-group-adv/": {"h1": "Infissi Group ADV", "motivo": "H1 mancante"},
+  "/news-social/": {"h1": "News", "descrizione": "Approfondimenti, guide e novità di Infissi Group: bonus, detrazioni, finestre, porte, pergole e vita dell'azienda.", "motivo": "Descrizione mancante, 8 H1"}
+ }
+}
