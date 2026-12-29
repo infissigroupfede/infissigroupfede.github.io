@@ -182,7 +182,7 @@ def pagina(percorso, p):
     titolo = f"{p['titolo']}: Infissi Group"
     s = re.sub(r"<title>.*?</title>", f"<title>{titolo}</title>", s, count=1)
     s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{p["descr"]}">\n<meta name="robots" content="noindex, nofollow">', s, count=1)
-    s = re.sub(r'<link rel="canonical"[^>]*>\n(<link rel="alternate"[^>]*>\n)+', f'<link rel="canonical" href="{url}">\n', s, count=1)
+    s = re.sub(r'<link rel="canonical"[^>]*>\n(<link rel="alternate"[^>]*>\n)*', f'<link rel="canonical" href="{url}">\n', s, count=1)
     s = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{titolo}">', s, count=1)
     s = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{p["descr"]}">', s, count=1)
     s = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', s, count=1)
