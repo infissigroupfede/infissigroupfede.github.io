@@ -20,7 +20,7 @@ SCAMBIATI = ("testo", "titoletti", "link", "immagini", "blocchi")   # H1, titolo
 TESTO_MINIMO, AGGIUNTE_MASSIME, PAROLE_LIBERE = 0.98, 0.15, 60
 
 
-def normale(t): return unicodedata.normalize("NFKC", t)   # il WordPress scrive alcune parole con lettere matematiche
+def normale(t): return unicodedata.normalize("NFKC", t).casefold()   # il WordPress scrive alcune parole con lettere matematiche
 
 
 def pagina_su_disco(p): return RADICE / CORREZIONI["cartelle"].get(p, p.strip("/")) / "index.html"

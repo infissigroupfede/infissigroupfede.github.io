@@ -1,0 +1,158 @@
+{
+ "percorso": "/realizzazioni/",
+ "briciole": [
+  [
+   "Realizzazioni",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "foto": {
+    "file": "/assets/img/realizzazioni/inliving-57",
+    "alt": "Soggiorno con portafinestra bianca sul balcone"
+   }
+  },
+  {
+   "tipo": "aree",
+   "nome": "Interni ed esterni",
+   "livello": "p",
+   "fondo": "unita",
+   "voci": [
+    {
+     "nome": "Inliving",
+     "link": "/infissi-group-inliving/",
+     "foto": {
+      "file": "/assets/img/realizzazioni/inliving-26",
+      "alt": "Finestra bianca aperta a ribalta in un soggiorno con travi a vista"
+     }
+    },
+    {
+     "nome": "Outdoor",
+     "link": "/infissi-group-outdoor/",
+     "foto": {
+      "file": "/assets/img/realizzazioni/outdoor-19",
+      "alt": "Veranda vetrata con struttura scura, illuminata di sera"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "muro",
+   "titolo": "I nostri lavori",
+   "foto": [
+    {
+     "file": "/assets/img/realizzazioni/casa-alluminio-colori/01",
+     "alt": "La cucina, con la portafinestra a due ante in alluminio marrone"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-alluminio-colori/02",
+     "alt": "Una camera, con la finestra in alluminio verde oliva"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-alluminio-colori/03",
+     "alt": "La camera matrimoniale, con la finestra in alluminio nero"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-alluminio-colori/04",
+     "alt": "Il bagno, con la portafinestra in alluminio bianco"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-alluminio-colori/05",
+     "alt": "Un’altra camera, con la finestra in alluminio bronzo"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-pvc-filo-muro/01",
+     "alt": "La portafinestra della zona pranzo, con la vista sui tetti di San Lazzaro"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-pvc-filo-muro/02",
+     "alt": "Il soggiorno, con la luce che entra dalla portafinestra in fondo"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-pvc-filo-muro/04",
+     "alt": "La porta Bertolotto a filo muro, chiusa: resta solo un taglio sottile nella parete"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-pvc-filo-muro/05",
+     "alt": "La stessa porta aperta, con le cerniere a scomparsa"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-pvc-filo-muro/06",
+     "alt": "La cerniera a scomparsa, nascosta nello spessore della porta"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/01",
+     "alt": "Una stanza con la nicchia nella parete e la finestra"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/02",
+     "alt": "Il soggiorno: l’avvolgibile è integrato nel monoblocco, senza cassonetto a vista"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/03",
+     "alt": "Il terrazzo, con lo scorrevole alzante e l’avvolgibile verde Bologna"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/05",
+     "alt": "La stessa finestra vista dal piano di sopra"
+    },
+    {
+     "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/08",
+     "alt": "La porta d’ingresso sotto il portico"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-fornitura-completa/01",
+     "alt": "Le portefinestre sul terrazzo: alluminio nero all’esterno, in linea con la facciata del condominio"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-fornitura-completa/02",
+     "alt": "La zona giorno sotto il tetto in legno: la portafinestra sul terrazzo e, a destra, la porta della cucina con profilo nero"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-fornitura-completa/03",
+     "alt": "Lo scorrevole in alluminio nero tra intonaco e mattone a vista"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-fornitura-completa/04",
+     "alt": "La portafinestra della cucina vista dall’interno: bianca, per portare in casa più luce"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-porte-tutta-altezza/01",
+     "alt": "La zona pranzo con lo scorrevole in vetro satinato aperto sulla cucina, il gradino e la porta a tutta altezza"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-porte-tutta-altezza/02",
+     "alt": "La nuova zona pranzo, ricavata dalla vecchia cucina, con la finestra sul parco"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-porte-tutta-altezza/03",
+     "alt": "Lo scorrevole chiuso lascia passare la luce del cavedio; accanto, la porta alta 240 cm sotto il controsoffitto"
+    },
+    {
+     "file": "/assets/img/realizzazioni/appartamento-porte-tutta-altezza/06",
+     "alt": "Il profilo nero dello scorrevole, a filo con il soffitto"
+    },
+    {
+     "file": "/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/01",
+     "alt": "Il soggiorno con il nuovo scorrevole a due ante, aperto sul terrazzo e sulle colline"
+    },
+    {
+     "file": "/assets/img/realizzazioni/soggiorno-scorrevole-alluminio/02",
+     "alt": "Lo scorrevole in alluminio grigio ardesia, coordinato con il piano e il rivestimento della cucina"
+    }
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "percorso": "/infissi-group-per-il-sociale/",
+ "briciole": [
+  [
+   "Comunicazione",
+   "/comunicazione/"
+  ],
+  [
+   "Sociale",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-home.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> sostiene il <strong>Sociale</strong>. Insieme per un Futuro Migliore."
+   ],
+   "foto": {
+    "file": "/assets/img/comunicazione/santorsola-musicoterapia-reparti",
+    "alt": "Paziente che suona l’ukulele con le musicoterapeute in un reparto del Sant’Orsola"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Fondazione Sant'Orsola",
+   "testi": [
+    "Infissi Group sostiene il progetto della Fondazione Policlinico Sant’Orsola, volto a realizzare un piccolo padiglione, davanti alla pediatria, immerso nel verde e con ampie vetrate, dove i piccoli pazienti ricoverati potranno giocare, suonare e far correre la propria creatività."
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/comunicazione/santorsola-musicoterapia-alzheimer",
+    "alt": "Sessione di musicoterapia con un gruppo di anziani al Sant’Orsola"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Ageop Ricerca",
+   "testi": [
+    "<strong>Infissi Group</strong> si unisce a <strong>Ageop Ricerca</strong> per un regalo concreto ai bambini che si ammalano di tumore per migliorare la loro qualità di vita e di cura e costruire tutti insieme un futuro senza malattia."
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/comunicazione/ageop-vacanze-natura",
+    "alt": "Bambini che accarezzano gli asinelli durante una vacanza nella natura del progetto AGEOP"
+   },
+   "fondo": "calce"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Finestra Solidale",
+   "testi": [
+    "Infissi Group, leader nel settore degli infissi, e Fondazione ANT Italia ONLUS, un’organizzazione senza scopo di lucro impegnata nel supportare pazienti affetti da patologie oncologiche e le loro famiglie, si sono uniti con un unico obiettivo: offrire sostegno tangibile e aiuto concreto a chi lotta controqueste patologie."
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/transizione/finestra-solidale",
+    "alt": "Bambino seduto sul davanzale con un peluche, davanti alla finestra"
+   }
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi le News",
+   "voci": [
+    "/sostenere-lo-sport-significa-sostenere-il-futuro-la-nostra-visione-in-infissi-group/",
+    "/infissi-group-con-ageop-ha-finanziato-il-progetto-casa-vizzani/",
+    "/rigenerando-sorrisi-il-progetto-vacanze-natura/",
+    "/infissi-group-si-impegna-per-la-salute-degli-anziani-con-alzheimer-attraverso-la-musicoterapia-al-santorsola/",
+    "/infissi-group-collabora-con-il-santorsola-per-portare-la-musicoterapia-nei-reparti/",
+    "/4-mesi-infermiera-di-ricerca/"
+   ],
+   "estratti": [
+    "Nel nostro lavoro quotidiano siamo abituati a parlare di qualità, precisione, sicurezza e innovazione. Ma",
+    "Casa Vizzani è stata acquisita e ristrutturata durante il 2020 per rispondere alle esigenze pandemiche",
+    "Infissi Group, in collaborazione con AGEOP, ha reso possibile il sogno di molti bambini e",
+    "Un’iniziativa che porta sollievo e gioia alle persone affette da Alzheimer Infissi Group è lieta",
+    "Nel suo impegno costante a promuovere il benessere e il sostegno comunitario, Infissi Group si",
+    "Con AIL abbiamo finanziato 4 MESI INFERMIERA DI RICERCA. È il professionista che assicura qualità,"
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "recensioni",
+   "titolo": "Dicono di Noi",
+   "voci": [
+    [
+     "Grazia Voto",
+     "Ci siamo affidati a Infissi Group per un’installazione Vepa, e Chiara è stata estremamente attenta e disponibile a partire dalla vendita fino alla posa del prodotto, spiegandoci tutto nei minimi dettagli. Inoltre i ragazzi che hanno montato la vetrata sono stati super competenti e pulitissimi. Mi ritengo soddisfatta al 100% e consiglio vivamente questa azienda."
+    ],
+    [
+     "Alice Pirazzini",
+     "Ho acquistato gli infissi e sono rimasta molto soddisfatta del prodotto, professionalità disponibilità e attenzione alle mie esigenze. Risultato finale ottimo consiglio vivamente di affidarvi a loro. Grazie a tutti quelli che hanno collaborato per avere un risultato splendido e preciso."
+    ],
+    [
+     "Gabriella Zucchi",
+     "Personale cordiale e competente"
+    ],
+    [
+     "Club Calzature",
+     "Professionisti eccezionali e assistenza post vendita impeccabile! Ci siamo trovati veramente benissimo a partire dall'acquisto presso lo show room, passando per la professionalità dei tecnici per le misurazioni e l'installazione. Materiali e articoli molto belli e di qualità. Consigliatissimo"
+    ],
+    [
+     "giovanna iaquinta",
+     "Ottima esperienza. Ho richiesto l'installazione di nuove porte e sono rimasta pienamente soddisfatta. Il team è stato estremamente professionale, puntuale e attento a ogni dettaglio. Il montaggio è stato eseguito a regola d'arte e hanno lasciato tutto pulito e in ordine. Consiglio questa azienda a chiunque cerchi serietà e competenza."
+    ],
+    [
+     "Morena Falcone",
+     "Professionali dalle prime fasi di scelta del prodotto fino al montaggio e al post-vendita. Sempre disponibili e veloci a risolvere eventuali imprevisti, cosa che fa una grande differenza. Nel complesso, l’esperienza con Infissi Group è stata super positiva. Grazie e complimenti a tutto il team!"
+    ],
+    [
+     "Silvia Cappelli",
+     "Pienamente soddisfatta dell’acquisto di porta blindata e zanzariere. Ditta seria e personale molto competente. Ringrazio in particolar modo Chiara, per la gentilezza e la professionalità con cui mi ha indirizzata verso la scelta dei prodotti che più si addicevano alle mie esigenze e la squadra degli installatori per la precisione e l’attenzione con cui hanno svolto il lavoro. Li consiglio!"
+    ],
+    [
+     "Carlotta Cocchi",
+     "Qualità dei prodotti ma soprattutto gentilezza, disponibilità e competenza. Dalla parte commerciale seguita da Iolanda a quella tecnica con Antonio fino all’installazione curata da Davide e colleghi. Molto soddisfatta!"
+    ]
+   ],
+   "media": "4.9",
+   "nota": "Valutazione complessiva Google 4.9 su 5, in base a 292 recensioni",
+   "link": "https://g.co/kgs/KHn26xr",
+   "tutte": "Tutte le recensioni",
+   "fondo": null
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

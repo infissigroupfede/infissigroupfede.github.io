@@ -1,0 +1,197 @@
+{
+ "percorso": "/chi-siamo/",
+ "briciole": [
+  [
+   "Chi siamo",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-azienda.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> è leader nel settore Infissi a Bologna. <strong>Affidabile partner</strong> Rivenditore Autorizzato Finstral",
+    "<strong>Infissi Group</strong> una scelta d’eccellenza."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio",
+   "foto": {
+    "file": "/assets/img/chi-siamo/showroom-castenaso",
+    "alt": "Galleria della Home Design Gallery di Castenaso con prodotti esposti e area riunioni vetrata"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Professionalità al tuo servizio",
+   "testi": [
+    "Lavoriamo per offrire ai clienti la migliore esperienza possibile.",
+    "Per questo attribuiamo molta importanza a ogni fase del processo di fornitura, dalla vendita al montaggio degli infissi, senza dimenticare l’assistenza burocratica amministrativa."
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "Scopri di più",
+     "/il-nostro-team/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/chi-siamo/team-gruppo",
+    "alt": "Foto di gruppo del team Infissi Group davanti ai furgoni aziendali"
+   }
+  },
+  {
+   "tipo": "numeri",
+   "titolo": "Infissi Group: Dati del 2024.",
+   "voci": [
+    [
+     "623",
+     "Clienti serviti"
+    ],
+    [
+     "3822",
+     "Infissi Installati"
+    ],
+    [
+     "612",
+     "Porte interne"
+    ],
+    [
+     "3112",
+     "Cassonetti"
+    ],
+    [
+     "784",
+     "Clienti in Showroom"
+    ],
+    [
+     "1412",
+     "Zanzariere"
+    ],
+    [
+     "689",
+     "Rilievi"
+    ],
+    [
+     "283",
+     "Blindati"
+    ],
+    [
+     "2869",
+     "Oscuranti"
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Una squadra di specialisti.",
+   "testi": [
+    "La nostra azienda nasce dall’idea di un team di professionisti di lunga esperienza nello specifico settore degli infissi e serramenti: siamo ad oggi una realtà dinamica e intraprendente, che si impone come rivenditore ufficiale di infissi, porte, finestre e un catalogo ricco di alternative per i clienti del territorio bolognese.",
+    "Varcando le soglie di Infissi Group Bologna, avrai accesso a un ventaglio di opzioni eccezionali, che potranno essere personalizzate e modificate a tuo piacimento per entrare in perfetta armonia con i tuoi ambienti.",
+    "La crescita e il consolidamento che la nostra azienda ha vissuto in questi anni ci consentono di imporci come una tra le migliori aziende a livello nazionale nel settore degli infissi: operiamo al fianco dei clienti per garantire loro il massimo della soddisfazione."
+   ],
+   "collegamenti": [
+    [
+     "Il nostro team",
+     "/il-nostro-team/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/realizzazioni/inliving-48",
+    "alt": "Soggiorno con grande finestra ad arco sulla campagna"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Perché sceglierci",
+   "testi": [
+    "Infissi Group si distingue per la sua squadra di specialisti altamente qualificati. Dal reparto commerciale ai tecnici rilevatori, dai <a href=\"/posa-certificata/\">posatori esperti</a> ai collaudatori affidabili, dalla gestione logistica e del magazzino al personale amministrativo e burocratico, ogni membro del nostro team è un professionista interno all’azienda."
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "I nostri plus",
+     "/i-nostri-plus/"
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "attestati",
+   "titolo": "Attestati &amp; certificazioni",
+   "testi": [
+    "Eccellenza e impegno costante sono i pilastri su cui si fonda il nostro cammino verso il successo.",
+    "Scopri il nostro impegno verso l’eccellenza e la crescita sostenibile attraverso i nostri attestati e certificati di prestigio"
+   ],
+   "voci": [
+    [
+     "Certificato ISO 9001:2015",
+     "Garanzia della qualità della nostra gestione aziendale.",
+     "iso"
+    ],
+    [
+     "Campione della Crescita 2024 e 2025",
+     "Riconoscimento da La Repubblica A&amp;F e l'Istituto Tedesco ITQF per la nostra espansione economica.",
+     "crescita"
+    ],
+    [
+     "Rating 1 da CRIBIS",
+     "Testimonianza della nostra solidità finanziaria.",
+     null
+    ],
+    [
+     "Attestato SOA",
+     "Conferma della nostra affidabilità nei lavori pubblici.",
+     "soa"
+    ],
+    [
+     "CRIBIS Prime Company",
+     "Attestato di massima affidabilità commerciale",
+     "cribis"
+    ]
+   ]
+  },
+  {
+   "tipo": "partner",
+   "titolo": "Aziende Partner",
+   "fondo": "calce"
+  },
+  {
+   "tipo": "aree",
+   "titolo": "Passione &amp; Dedizione",
+   "testi": [
+    "Crea una <strong>cornice perfetta</strong> per la tua <strong>casa</strong>."
+   ],
+   "voci": [
+    {
+     "nome": "Infissi Group Castenaso",
+     "link": "/infissi-castenaso-bologna/",
+     "foto": {
+      "file": "/assets/img/contatti/castenaso-galleria-fioriera",
+      "alt": "Spazio centrale della Home Design Gallery con una fioriera, binari di faretti e opere alle pareti"
+     }
+    },
+    {
+     "nome": "Infissi Group Casalecchio di Reno",
+     "link": "/infissi-casalecchio-bologna/",
+     "foto": {
+      "file": "/assets/img/contatti/casalecchio-lounge",
+      "alt": "Area di accoglienza dell’Atelier di Casalecchio, con parete in legno e luce soffusa"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

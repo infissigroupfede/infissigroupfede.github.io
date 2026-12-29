@@ -1,0 +1,136 @@
+{
+ "percorso": "/infissi-castenaso-bologna/",
+ "briciole": [
+  [
+   "Contatti",
+   "/contatti/"
+  ],
+  [
+   "Castenaso",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-castenaso.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Home Design Gallery Castenaso",
+    "La tua visione di casa inizia da qui."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio",
+   "foto": {
+    "file": "/assets/img/chi-siamo/showroom-castenaso",
+    "alt": "Galleria della Home Design Gallery di Castenaso con prodotti esposti e area riunioni vetrata"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Molto più di uno showroom",
+   "testi": [
+    "Oltre 800 m² pensati per raccontare infissi, porte e sistemi di design all’interno di una vera casa, dove le soluzioni sono inserite in ambienti reali e vissuti.",
+    "La nostra Home Design Gallery a Castenaso non è una semplice esposizione, ma un luogo che permette di comprendere davvero materiali, prestazioni ed estetica.",
+    "Qui clienti, architetti e progettisti trovano uno spazio di confronto e progettazione, affiancati da consulenti specializzati lungo tutto il percorso, dall’idea iniziale alla realizzazione finale. Prenota un appuntamento e scopri un modo diverso di progettare l’abitare.",
+    "La Home Design Gallery nasce da un’idea precisa: superare il concetto tradizionale di showroom e creare un luogo dove progettare diventa un’esperienza concreta. Al centro dello spazio c’è una vera casa, un appartamento campione in cui infissi, porte, sistemi di design e soluzioni outdoor non sono esposti come singoli elementi, ma integrati in ambienti completi, realistici e coerenti.",
+    "Questo approccio permette di vedere, toccare e comprendere davvero il risultato finale, evitando la distanza tra ciò che si immagina e ciò che poi si vive negli spazi quotidiani. La Gallery è pensata come un hub di confronto e coprogettazione: un luogo dove clienti, architetti, progettisti e imprese possono dialogare, condividere idee e sviluppare soluzioni integrate, affiancati da un unico interlocutore tecnico lungo tutto il percorso.",
+    "Accanto alla dimensione progettuale, lo spazio accoglie eventi, workshop e momenti di incontro dedicati alla cultura del progetto, al design e alla bellezza in senso ampio. Perché per noi progettare l’abitare significa unire estetica, prestazioni, competenza tecnica e benessere reale, mettendo sempre al centro le persone e la qualità"
+   ]
+  },
+  {
+   "tipo": "muro",
+   "nome": "Foto della Home Design Gallery",
+   "griglia": true,
+   "fondo": "calce",
+   "foto": [
+    {
+     "file": "/assets/img/contatti/castenaso-galleria-fioriera",
+     "alt": "Spazio centrale della Home Design Gallery con una fioriera, binari di faretti e opere alle pareti"
+    },
+    {
+     "file": "/assets/img/news/nuovoshowroom-12",
+     "alt": "Appartamento campione della Home Design Gallery di Castenaso con salotto e pareti vetrate"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-lounge",
+     "alt": "Angolo d’attesa con due poltrone gialle davanti a una grande opera in bianco e nero"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-sale-riunioni",
+     "alt": "Due sale riunioni divise da pareti vetrate, con tavoli scuri e sedute arancioni"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-corridoio-ufficio",
+     "alt": "Corridoio con le porte esposte e un ufficio vetrato con piante"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-corridoio-porte",
+     "alt": "Corridoio della Home Design Gallery con porte e opere alle pareti"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-galleria-porte",
+     "alt": "Corridoio della Home Design Gallery con le porte esposte e l’area riunioni vetrata"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-porta-scura",
+     "alt": "Porta scura esposta accanto a un’opera con un volto classico"
+    },
+    {
+     "file": "/assets/img/news/nuovoshowroom-10",
+     "alt": "Bagno campione con vasca dietro una parete vetrata nella Home Design Gallery"
+    },
+    {
+     "file": "/assets/img/home/sede-castenaso",
+     "alt": "Soggiorno dell’appartamento campione nella Home Design Gallery di Castenaso"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-cucina",
+     "alt": "Cucina dell’appartamento campione con isola, tavolo in vetro scuro e libreria in legno"
+    },
+    {
+     "file": "/assets/img/contatti/castenaso-camera",
+     "alt": "Camera dell’appartamento campione con parquet a spina di pesce e porta vetrata con telaio nero"
+    }
+   ]
+  },
+  {
+   "tipo": "recapiti",
+   "titolo": "Vieni a trovarci",
+   "visita": "castenaso",
+   "voci": [
+    [
+     "Indirizzo",
+     "<a class=\"text-link\" href=\"https://goo.gl/maps/4nUvsgGcWwZUYTva7\">Via Bruno Tosarelli, 342G – 40055 Castenaso BO</a>"
+    ],
+    [
+     "Email",
+     "<a class=\"text-link\" href=\"mailto:info@infissigroup.com\">info@infissigroup.com</a>"
+    ],
+    [
+     "Telefono",
+     "<a class=\"text-link\" href=\"tel:+39051781570\">051 781570</a>"
+    ],
+    [
+     "Orari showroom",
+     "Lun - Merc - Giov: 09.00 - 13.00 / 14.00 - 19.00<br>Mar - Ven: 09.00 - 13.00 / 14.00 - 18.00<br>Sabato: 10.00 - 17.00<br>Domenica: Chiuso"
+    ]
+   ]
+  },
+  {
+   "tipo": "partner",
+   "titolo": "Aziende Partner",
+   "fondo": "calce"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

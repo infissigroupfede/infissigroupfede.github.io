@@ -1,0 +1,109 @@
+{
+ "percorso": "/comunicazione/",
+ "briciole": [
+  [
+   "Comunicazione",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-home.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Sosteniamo iniziative benefiche e sportive che valorizzano la nostra comunità",
+    "Perché condividere con il territorio i nostri successi aziendali è un dovere morale"
+   ],
+   "foto": {
+    "file": "/assets/img/comunicazione/bologna-fc-partita",
+    "alt": "Giocatore del Bologna FC in azione durante una partita allo stadio Dall’Ara"
+   }
+  },
+  {
+   "tipo": "aree",
+   "nome": "Sport, sociale e pubblicità",
+   "livello": "h2",
+   "fondo": "unita",
+   "voci": [
+    {
+     "nome": "Infissi Group per lo Sport",
+     "link": "/infissi-group-per-lo-sport/",
+     "foto": {
+      "file": "/assets/img/comunicazione/virtus-led-infissi-group",
+      "alt": "Giocatore della Virtus Bologna in volo verso il canestro, con i pannelli Infissi Group a bordo campo"
+     }
+    },
+    {
+     "nome": "Infissi Group per il Sociale",
+     "link": "/infissi-group-per-il-sociale/",
+     "foto": {
+      "file": "/assets/img/comunicazione/santorsola-musicoterapia-reparti",
+      "alt": "Paziente che suona l’ukulele con le musicoterapeute in un reparto del Sant’Orsola"
+     }
+    },
+    {
+     "nome": "Infissi Group ADV",
+     "link": "/infissi-group-adv/",
+     "foto": {
+      "file": "/assets/img/comunicazione/adv-finestre-regola-arte",
+      "alt": "Manifesto della campagna Finestre a regola d’arte, con una donna che guarda una finestra appesa come un quadro"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "recensioni",
+   "titolo": "Dicono di Noi",
+   "voci": [
+    [
+     "Grazia Voto",
+     "Ci siamo affidati a Infissi Group per un’installazione Vepa, e Chiara è stata estremamente attenta e disponibile a partire dalla vendita fino alla posa del prodotto, spiegandoci tutto nei minimi dettagli. Inoltre i ragazzi che hanno montato la vetrata sono stati super competenti e pulitissimi. Mi ritengo soddisfatta al 100% e consiglio vivamente questa azienda."
+    ],
+    [
+     "Alice Pirazzini",
+     "Ho acquistato gli infissi e sono rimasta molto soddisfatta del prodotto, professionalità disponibilità e attenzione alle mie esigenze. Risultato finale ottimo consiglio vivamente di affidarvi a loro. Grazie a tutti quelli che hanno collaborato per avere un risultato splendido e preciso."
+    ],
+    [
+     "Gabriella Zucchi",
+     "Personale cordiale e competente"
+    ],
+    [
+     "Club Calzature",
+     "Professionisti eccezionali e assistenza post vendita impeccabile! Ci siamo trovati veramente benissimo a partire dall'acquisto presso lo show room, passando per la professionalità dei tecnici per le misurazioni e l'installazione. Materiali e articoli molto belli e di qualità. Consigliatissimo"
+    ],
+    [
+     "giovanna iaquinta",
+     "Ottima esperienza. Ho richiesto l'installazione di nuove porte e sono rimasta pienamente soddisfatta. Il team è stato estremamente professionale, puntuale e attento a ogni dettaglio. Il montaggio è stato eseguito a regola d'arte e hanno lasciato tutto pulito e in ordine. Consiglio questa azienda a chiunque cerchi serietà e competenza."
+    ],
+    [
+     "Morena Falcone",
+     "Professionali dalle prime fasi di scelta del prodotto fino al montaggio e al post-vendita. Sempre disponibili e veloci a risolvere eventuali imprevisti, cosa che fa una grande differenza. Nel complesso, l’esperienza con Infissi Group è stata super positiva. Grazie e complimenti a tutto il team!"
+    ],
+    [
+     "Silvia Cappelli",
+     "Pienamente soddisfatta dell’acquisto di porta blindata e zanzariere. Ditta seria e personale molto competente. Ringrazio in particolar modo Chiara, per la gentilezza e la professionalità con cui mi ha indirizzata verso la scelta dei prodotti che più si addicevano alle mie esigenze e la squadra degli installatori per la precisione e l’attenzione con cui hanno svolto il lavoro. Li consiglio!"
+    ],
+    [
+     "Carlotta Cocchi",
+     "Qualità dei prodotti ma soprattutto gentilezza, disponibilità e competenza. Dalla parte commerciale seguita da Iolanda a quella tecnica con Antonio fino all’installazione curata da Davide e colleghi. Molto soddisfatta!"
+    ]
+   ],
+   "media": "4.9",
+   "nota": "Valutazione complessiva Google 4.9 su 5, in base a 292 recensioni",
+   "link": "https://g.co/kgs/KHn26xr",
+   "tutte": "Tutte le recensioni",
+   "fondo": "calce"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "percorso": "/fragilita-solidarieta-comunita/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Fragilità Solidarietà Comunità",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Venerdì 23 ottobre 2026"
+   ],
+   "foto": {
+    "file": "/assets/img/contatti/castenaso-galleria-fioriera",
+    "alt": "Spazio centrale della Home Design Gallery con una fioriera, binari di faretti e opere alle pareti"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Evento",
+   "testi": [
+    "<strong>Venerdì 23 ottobre 2026</strong>, Infissi Group ospita presso la <strong>Home Design Gallery</strong> di <strong>Castenaso</strong> l’evento <em>Fragilità, Solidarietà, Comunità – Il ruolo delle associazioni e la comunità civile</em>, una serata dedicata al valore del Terzo Settore e al contributo che associazioni, imprese e cittadini possono offrire alla costruzione di comunità più attente, inclusive e solidali.",
+    "Un’occasione di incontro e confronto nata dalla volontà di portare al centro dell’attenzione alcune realtà che, ogni giorno, operano sul territorio accanto alle persone e alle famiglie che attraversano situazioni di fragilità.",
+    "Per Infissi Group, promuovere questo appuntamento significa creare uno spazio nel quale mondi differenti possano incontrarsi e riconoscersi parte della stessa comunità. Perché il valore di un’impresa non passa soltanto attraverso ciò che realizza, ma anche attraverso la capacità di partecipare alla vita del territorio, costruire relazioni e sostenere chi ogni giorno lavora per renderlo più coeso.",
+    "La serata vedrà la partecipazione di <strong>AGEOP, AIL e Fondazione Policlinico Sant’Orsola</strong>, realtà profondamente radicate nel territorio e impegnate, in ambiti diversi, nell’assistenza, nella ricerca e nel sostegno alle persone."
+   ],
+   "etichetta": "Evento concluso"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Programma",
+   "punti": [
+    "<strong>Ore 18:00</strong> Registrazioni",
+    "<strong>Ore 18:30</strong> Intervento introduttivo del <strong>Dott. Giancarlo Tonelli</strong>, Direttore Generale, Ascom Bologna",
+    "<strong>A seguire</strong> Interventi di <strong>AGEOP, AIL e Fondazione Policlinico Sant’Orsola</strong>",
+    "<strong>Ore 19:45</strong> Aperitivo"
+   ],
+   "testi": [],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "muro",
+   "nome": "Associazioni partecipanti",
+   "foto": [
+    {
+     "file": "/assets/img/transizione/evento-3",
+     "alt": "Confcommercio Città Metropolitana di Bologna"
+    },
+    {
+     "file": "/assets/img/transizione/evento-4",
+     "alt": "Ageop Ricerca"
+    },
+    {
+     "file": "/assets/img/transizione/evento-1",
+     "alt": "AIL Bologna"
+    },
+    {
+     "file": "/assets/img/transizione/evento-2",
+     "alt": "Fondazione Policlinico Sant’Orsola"
+    }
+   ],
+   "fila": true
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Registrati per partecipare",
+   "testi": [
+    "Le registrazioni sono chiuse: l’evento si è svolto il 23 ottobre 2026.",
+    "<strong>Ti aspettiamo presso la nostra</strong> <strong>Home Design Gallery</strong> Via Bruno Tosarelli 342G, Castenaso (BO)"
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "percorso": "/infissi-group-inliving/",
+ "briciole": [
+  [
+   "Realizzazioni",
+   "/realizzazioni/"
+  ],
+  [
+   "Inliving",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "collegamenti": [
+    [
+     "Guarda anche Outdoor",
+     "/infissi-group-outdoor/"
+    ]
+   ]
+  },
+  {
+   "tipo": "muro",
+   "titolo": "I nostri lavori",
+   "foto": [
+    {
+     "file": "/assets/img/realizzazioni/inliving-00",
+     "alt": "Soggiorno mansardato con travi bianche e grandi finestre sul giardino"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-01",
+     "alt": "Soggiorno con portafinestra scorrevole"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-07",
+     "alt": "Sala da pranzo con grande finestra sulla città e soffitto in legno"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-13",
+     "alt": "Ingresso con porta bianca accanto alla scala, realizzazione Infissi Group"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-26",
+     "alt": "Finestra bianca aperta a ribalta in un soggiorno con travi a vista"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-27",
+     "alt": "Porta d’ingresso scura in una facciata di mattoni, realizzazione Infissi Group"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-30",
+     "alt": "Porta d’ingresso aperta vista dal corridoio, realizzazione Infissi Group"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-44",
+     "alt": "Casa in pietra in collina con finestre e scuri in legno, realizzazione Infissi Group"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-45",
+     "alt": "Soggiorno con camino e finestre in legno scuro"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-46",
+     "alt": "Portefinestre in legno in cucina"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-47",
+     "alt": "Bagno con finestre in legno scuro"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-48",
+     "alt": "Soggiorno con grande finestra ad arco sulla campagna"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-49",
+     "alt": "Corridoio soppalcato con finestre in legno scuro"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-55",
+     "alt": "Bagno con portafinestra bianca"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-56",
+     "alt": "Cucina con portafinestra bianca e tavolo scuro"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-57",
+     "alt": "Soggiorno con portafinestra bianca sul balcone"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-58",
+     "alt": "La portafinestra del soggiorno aperta sul balcone"
+    },
+    {
+     "file": "/assets/img/realizzazioni/inliving-59",
+     "alt": "Portafinestra bianca a due ante con cassonetto"
+    }
+   ],
+   "fondo": "unita"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

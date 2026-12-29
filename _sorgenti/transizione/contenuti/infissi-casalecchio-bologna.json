@@ -1,0 +1,121 @@
+{
+ "percorso": "/infissi-casalecchio-bologna/",
+ "briciole": [
+  [
+   "Contatti",
+   "/contatti/"
+  ],
+  [
+   "Casalecchio di Reno",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-casalecchio.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Atelier Casalecchio",
+    "Luce, Design e Innovazione per tua casa."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio",
+   "foto": {
+    "file": "/assets/img/contatti/casalecchio-lounge",
+    "alt": "Area di accoglienza dell’Atelier di Casalecchio, con parete in legno e luce soffusa"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "L’eleganza dell’abitare, cucita attorno a te",
+   "testi": [
+    "L’Atelier di Casalecchio nasce come uno spazio intimo e ricercato, dove l’esperienza progettuale assume un ritmo diverso, più lento e consapevole. È un luogo che accoglie con discrezione, fatto di luci morbide, materiali caldi e atmosfere avvolgenti, pensato per far sentire chi entra immediatamente a casa.",
+    "Qui ogni progetto prende forma come accade nei luoghi in cui la cura è un valore autentico: attraverso l’ascolto, l’attenzione alle proporzioni, la scelta attenta di finiture e dettagli che dialogano tra loro con naturale armonia. Le finestre, le porte e le soluzioni di design non sono semplici elementi tecnici, ma parti di un insieme costruito con sensibilità, equilibrio ed eleganza, per rispecchiare davvero lo stile e la personalità di chi vivrà quegli spazi.",
+    "All’interno dell’Atelier, ogni incontro diventa un momento dedicato, riservato e autentico. Clienti, architetti e progettisti trovano un ambiente raccolto in cui confrontarsi con consulenti esperti, capaci di tradurre esigenze estetiche e tecniche in soluzioni coerenti e profondamente personalizzate. Ogni scelta nasce dall’interpretazione dello spazio, della luce, delle abitudini quotidiane e delle emozioni che una casa sa generare. Nulla è lasciato al caso: materiali, prestazioni e dettagli vengono definiti con precisione per dare vita a infissi che non si limitano a completare un ambiente, ma lo valorizzano e lo rendono unico.",
+    "Perché progettare l’abitare, per noi, significa creare un equilibrio armonioso tra comfort, performance e bellezza, in una dimensione calda, elegante e autenticamente su misura."
+   ]
+  },
+  {
+   "tipo": "muro",
+   "nome": "Foto dell’Atelier di Casalecchio",
+   "griglia": true,
+   "fondo": "calce",
+   "foto": [
+    {
+     "file": "/assets/img/contatti/casalecchio-ingresso",
+     "alt": "Ingresso dell’Atelier con porta interna bianca, bancone in marmo e il corridoio dello showroom"
+    },
+    {
+     "file": "/assets/img/contatti/casalecchio-consulenza",
+     "alt": "Tavolo per le consulenze nell’Atelier di Casalecchio, con sedute arancioni, luci ad anello e i campionari esposti"
+    },
+    {
+     "file": "/assets/img/contatti/casalecchio-banco-campioni",
+     "alt": "Banco scuro con campioni di finiture e sezioni di serramento, davanti alle vetrate dello showroom"
+    },
+    {
+     "file": "/assets/img/contatti/casalecchio-finestre-esposte",
+     "alt": "Finestre e portefinestre montate su pareti espositive, con le schede tecniche accanto"
+    },
+    {
+     "file": "/assets/img/contatti/casalecchio-porta-scorrevole",
+     "alt": "Porta d’ingresso bianca e grande scorrevole vetrato con telaio in legno esposti nell’Atelier"
+    },
+    {
+     "file": "/assets/img/contatti/casalecchio-riunioni",
+     "alt": "Area riunioni dell’Atelier con lungo tavolo e sedute arancioni, vista d’insieme dello showroom"
+    }
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Home Design Gallery",
+   "testi": [
+    "La Home Design Gallery nasce da un’idea precisa: superare il concetto tradizionale di showroom e creare un luogo dove progettare diventa un’esperienza concreta. Al centro dello spazio c’è una vera casa, un appartamento campione in cui infissi, porte, sistemi di design e soluzioni outdoor non sono esposti come singoli elementi, ma integrati in ambienti completi, realistici e coerenti.",
+    "Questo approccio permette di vedere, toccare e comprendere davvero il risultato finale, evitando la distanza tra ciò che si immagina e ciò che poi si vive negli spazi quotidiani. La Gallery è pensata come un hub di confronto e coprogettazione: un luogo dove clienti, architetti, progettisti e imprese possono dialogare, condividere idee e sviluppare soluzioni integrate, affiancati da un unico interlocutore tecnico lungo tutto il percorso.",
+    "Accanto alla dimensione progettuale, lo spazio accoglie eventi, workshop e momenti di incontro dedicati alla cultura del progetto, al design e alla bellezza in senso ampio. Perché per noi progettare l’abitare significa unire estetica, prestazioni, competenza tecnica e benessere reale, mettendo sempre al centro le persone e la qualità"
+   ],
+   "collegamenti": [
+    [
+     "Showroom di Castenaso",
+     "/infissi-castenaso-bologna/"
+    ]
+   ]
+  },
+  {
+   "tipo": "recapiti",
+   "titolo": "Vieni a trovarci",
+   "visita": "casalecchio",
+   "fondo": "calce",
+   "voci": [
+    [
+     "Indirizzo",
+     "<a class=\"text-link\" href=\"https://maps.app.goo.gl/PNF54qHBojoyvH1F8\">Via del Lavoro, 53/4, 40033 Casalecchio di Reno BO</a>"
+    ],
+    [
+     "Email",
+     "<a class=\"text-link\" href=\"mailto:info@infissigroup.com\">info@infissigroup.com</a>"
+    ],
+    [
+     "Telefono",
+     "<a class=\"text-link\" href=\"tel:+39051781570\">051 781570</a>"
+    ],
+    [
+     "Orari showroom",
+     "Lun - Merc - Giov: 09.00 - 13.00 / 14.00 - 19.00<br>Mar - Ven: 09.00 - 13.00 / 14.00 - 18.00<br>Sabato: 10.00 - 17.00<br>Domenica: Chiuso"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

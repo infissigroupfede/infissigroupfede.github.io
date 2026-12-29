@@ -1,0 +1,104 @@
+{
+ "percorso": "/servizi-bonus/",
+ "briciole": [
+  [
+   "Bonus e servizi",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Realizza il Sogno</strong> di una Casa Sicura e Confortevole",
+    "<strong>Accedi alle migliori</strong> Soluzioni Finanziarie e <strong>Bonus Fiscali per i tuoi nuovi Infissi.</strong>"
+   ],
+   "foto": {
+    "file": "/assets/img/realizzazioni/inliving-26",
+    "alt": "Finestra bianca aperta a ribalta in un soggiorno con travi a vista"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Detrazioni Fiscali 50%",
+   "testi": [
+    "Con la sostituzione dei tuoi serramenti potrai usufruire di incentivi fiscali <strong>CON UNA DETRAZIONE FISCALE del 50%</strong>"
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "Scopri di più",
+     "/detrazioni-fiscali/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/assistenza-detrazioni",
+    "alt": "Persona in giacca blu che tiene tra le mani il modellino di una casa"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Finanziamenti",
+   "testi": [
+    "<strong>Infissi Group</strong> ti aiuta nell’acquisto dei tuoi nuovi infissi. <strong>Finanziamenti Agevolati</strong> per ogni esigenza.",
+    "Non aspettare oltre."
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "Scopri di più",
+     "/finanziamenti/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/realizzazioni/inliving-45",
+    "alt": "Soggiorno con camino e finestre in legno scuro"
+   },
+   "fondo": "calce"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Posa Certificata",
+   "testi": [
+    "Personale altamente specializzato con rilascio di certificato di <strong>POSA CERTIFICATA</strong> Sec Norma UNI 11673-2:2019."
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "Scopri di più",
+     "/posa-certificata/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/05",
+    "alt": "La stessa finestra vista dal piano di sopra"
+   }
+  },
+  {
+   "tipo": "schede",
+   "titolo": "News su Bonus Infissi",
+   "voci": [
+    "/nuovo-ecobonus-al-65-per-gli-infissi-facciamo-chiarezza/",
+    "/conto-termico-3-0-unopportunita-concreta-per-il-terziario-una-scelta-da-affrontare-con-competenza/",
+    "/detrazioni-fiscali-infissi-2026/",
+    "/bonus-pergole-2025/"
+   ],
+   "estratti": [
+    "Negli ultimi giorni si è tornato a parlare di Ecobonus al 65% per gli interventi",
+    "Negli ultimi anni parlare di riqualificazione energetica non è più una questione riservata agli addetti",
+    "Scopri le detrazioni infissi 2026: fino al 50% di sconto fiscale per sostituire i serramenti. Ecco regole, requisiti e scadenze da conoscere.",
+    "Bonus Pergole 2025 La Legge di Bilancio 2025 conferma importanti agevolazioni per chi desidera installare"
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

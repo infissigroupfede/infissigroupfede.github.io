@@ -1,0 +1,106 @@
+{
+ "percorso": "/celebration-days/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Celebration Days",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "28 e 29 novembre 2026 | Dalle 10.00 alle 18.00"
+   ],
+   "foto": {
+    "file": "/assets/img/chi-siamo/showroom-castenaso",
+    "alt": "Galleria della Home Design Gallery di Castenaso con prodotti esposti e area riunioni vetrata"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "CELEBRATION DAYS",
+   "testi": [
+    "Infissi Group compie 10 anni e, per festeggiare questo importante anniversario, i nostri tradizionali Open Days si trasformano nei <strong>Celebration Days</strong>: due giornate dedicate alla casa, ai progetti per il futuro e, soprattutto, alle persone che scelgono di affidarsi a noi.",
+    "Perché un compleanno è ancora più bello quando i regali sono per gli invitati!",
+    "Ti aspettiamo nella nostra <strong>Home Design Gallery di Castenaso</strong>, per incontrare i nostri consulenti, conoscere da vicino le migliori soluzioni per infissi, serramenti, porte e complementi d’arredo e trovare nuove idee per rendere la tua casa ancora più bella, confortevole e funzionale.",
+    "Che tu abbia già un progetto in mente o sia semplicemente alla ricerca di ispirazione, i Celebration Days sono l’occasione per confrontarti con i nostri specialisti, scoprire materiali, finiture e possibilità di personalizzazione e ricevere una consulenza dedicata alle tue esigenze.",
+    "E per celebrare i nostri primi dieci anni, abbiamo pensato a qualcosa di speciale."
+   ],
+   "etichetta": "Evento concluso"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Tre esperienze da scoprire. Un anniversario da festeggiare insieme.",
+   "testi": [
+    "In occasione dei Celebration Days, <strong>Infissi Group mette in palio tre esperienze esclusive</strong>, pensate per regalare momenti da ricordare:"
+   ],
+   "punti": [
+    "<strong>Bologna Calcio – Walkabout + Hospitality:</strong> un’esperienza dedicata alla passione rossoblù, con la possibilità di vivere lo stadio da una prospettiva privilegiata e assistere a una partita con hospitality.",
+    "<strong>Palazzo di Varignana – One Day Experience:</strong> un soggiorno dedicato al relax e al benessere, tra SPA, degustazioni e i piaceri dell’ospitalità.",
+    "<strong>Travel Card Agenzia Salvadori – Valore € 1.500:</strong> un’occasione per programmare il prossimo viaggio e scegliere una nuova destinazione da scoprire."
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Regolamento",
+   "testi": [
+    "<strong>Come ottenere questi regali?</strong> Vieni a trovarci durante i Celebration Days: i nostri consulenti ti illustreranno tutti i dettagli e le condizioni per accedere alle iniziative dedicate al decimo anniversario."
+   ],
+   "collegamenti": [
+    [
+     "Scarica qui il regolamento completo dell’iniziativa",
+     "/assets/documenti/regolamento-celebration-days.pdf"
+    ]
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Un anniversario tra design e arte: il vernissage di Simona Ragazzi",
+   "testi": [
+    "I festeggiamenti saranno anche l’occasione per condividere una delle iniziative culturali che animano la nostra Home Design Gallery.",
+    "<strong>Sabato 28 novembre, dalle 18.00 alle 20.00</strong>, ti invitiamo al vernissage di <strong><em>Il respiro della Materia</em></strong>, la mostra personale dell’artista bolognese <strong>Simona Ragazzi</strong>, realizzata in collaborazione con <strong>MECENATES Prestige</strong> e visitabile fino al 7 febbraio 2027.",
+    "Un percorso tra scultura, terracotta, fotografia e installazione, in cui la materia prende forma e diventa espressione di identità, memoria e trasformazione. Le opere dialogano con gli ambienti dello showroom, creando un incontro tra ricerca artistica, design e architettura.",
+    "Il vernissage, a ingresso libero, sarà un’ulteriore occasione per ritrovarci e celebrare insieme questo anniversario."
+   ],
+   "foto": {
+    "file": "/assets/img/transizione/ragazzi-6",
+    "alt": "Opera di Simona Ragazzi su una parete della Home Design Gallery"
+   },
+   "collegamenti": [
+    [
+     "Scopri la mostra Il respiro della Materia",
+     "https://mecenates.com/it/ilrespirodellamateria/"
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Ti aspettiamo ai Celebration Days!",
+   "testi": [
+    "<strong>Home Design Gallery</strong> Via Bruno Tosarelli 342/G – Villanova di Castenaso (BO)"
+   ],
+   "collegamenti": [
+    [
+     "Home Design Gallery di Castenaso",
+     "/infissi-castenaso-bologna/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

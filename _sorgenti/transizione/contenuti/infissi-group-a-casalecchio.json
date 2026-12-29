@@ -1,0 +1,102 @@
+{
+ "percorso": "/infissi-group-a-casalecchio/",
+ "briciole": [
+  [
+   "Contatti",
+   "/contatti/"
+  ],
+  [
+   "Nuovo showroom a Casalecchio",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Qualcosa di nuovo sta per arrivare",
+    "Nuova apertura Showroom"
+   ],
+   "marchi": [
+    [
+     "finstral",
+     "https://www.finstral.com/it/home/1-0.html"
+    ],
+    [
+     "mottura",
+     "https://mottura.com/"
+    ],
+    [
+     "mvline",
+     "https://mvline.it/"
+    ],
+    [
+     "bertolotto",
+     "https://www.bertolotto.com/"
+    ],
+    [
+     "gradhermetic",
+     "https://www.gradhermetic.com/index.php/it"
+    ],
+    [
+     "gaviota",
+     "https://www.gaviotagroup.it/"
+    ]
+   ],
+   "collegamenti": [
+    [
+     "Maestro Blindati",
+     "https://www.portablindata.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/contatti/casalecchio-ingresso",
+    "alt": "Ingresso dell’Atelier con porta interna bianca, bancone in marmo e il corridoio dello showroom"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Casalecchio",
+   "testi": [
+    "È con immenso piacere che annunciamo l’arrivo dello showroom a Casalecchio di Reno! Nel minor tempo possibile, sarete invitati a esplorare tutte le nostre finestre, porte, e soluzioni per la vostra casa.",
+    "Vi aspettiamo!"
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "Scopri lo showroom",
+     "/infissi-casalecchio-bologna/"
+    ]
+   ]
+  },
+  {
+   "tipo": "recapiti",
+   "titolo": "Dove siamo",
+   "visita": "casalecchio",
+   "fondo": "calce",
+   "voci": [
+    [
+     "Indirizzo",
+     "<a class=\"text-link\" href=\"https://maps.app.goo.gl/weisUSxZ1QrTEMCPA\">Via del Lavoro, 53/4, Casalecchio di Reno</a>"
+    ],
+    [
+     "Telefono",
+     "<a class=\"text-link\" href=\"tel:+39051781570\">051 781570</a>"
+    ],
+    [
+     "Email",
+     "<a class=\"text-link\" href=\"mailto:info@infissigroup.com\">info@infissigroup.com</a>"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

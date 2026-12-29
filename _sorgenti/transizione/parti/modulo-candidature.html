@@ -1,0 +1,11 @@
+<form class="fields contact-form" action="/api/candidature.php" method="post" enctype="multipart/form-data">
+        <div class="field"><label for="l-nome">Nome e cognome</label><input class="input" type="text" id="l-nome" name="nome" autocomplete="name" required></div>
+        <div class="field"><label for="l-email">Email</label><input class="input" type="email" id="l-email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="l-telefono">Telefono</label><input class="input" type="tel" id="l-telefono" name="telefono" autocomplete="tel" required></div>
+        <div class="field"><label for="l-profilo">Profilo</label><div class="select"><select class="input" id="l-profilo" name="profilo" required><option value="">Scegli un profilo</option><option>Commerciale</option><option>Tecnico rilevatore</option><option>Installatore</option><option>Collaborazione professionale (progettista, architetto, ingegnere, geometra)</option><option>Altro</option></select><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></div></div>
+        <div class="field"><label for="l-messaggio">Presentati in poche righe <span class="field__opt">(facoltativo)</span></label><textarea class="input" id="l-messaggio" name="messaggio" rows="5"></textarea></div>
+        <div class="field"><label for="l-cv">Curriculum</label><p class="field__hint" id="l-cv-hint">PDF o Word, massimo 5 MB.</p><input class="input" type="file" id="l-cv" name="cv" required aria-describedby="l-cv-hint" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></div>
+        <div class="check-field"><input type="checkbox" id="l-privacy" name="privacy" value="si" required><label for="l-privacy">Ho letto l'<a class="text-link" href="/privacy/">informativa sulla privacy</a> e acconsento al trattamento dei miei dati per ricevere una risposta.</label></div>
+        <div class="qd__hp" aria-hidden="true"><label for="l-sito">Lascia vuoto questo campo</label><input type="text" id="l-sito" name="sito" tabindex="-1" autocomplete="off"></div>
+        <div class="actions"><button class="btn btn--primary" type="submit">Invia candidatura</button></div>
+        </form>

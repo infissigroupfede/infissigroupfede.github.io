@@ -1,0 +1,10 @@
+<form class="fields contact-form" action="/api/contatti.php" method="post">
+        <div class="field"><label for="c-nome">Nome e cognome</label><input class="input" type="text" id="c-nome" name="nome" autocomplete="name" required></div>
+        <div class="field"><label for="c-email">Email</label><input class="input" type="email" id="c-email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="c-telefono">Telefono <span class="field__opt">(facoltativo)</span></label><input class="input" type="tel" id="c-telefono" name="telefono" autocomplete="tel"></div>
+        <div class="field"><label for="c-comune">Comune dell’intervento <span class="field__opt">(facoltativo)</span></label><input class="input" type="text" id="c-comune" name="comune" autocomplete="address-level2"></div>
+        <div class="field"><label for="c-messaggio">Messaggio</label><p class="field__hint" id="c-messaggio-hint">Per esempio: quali prodotti ti interessano, quante finestre o porte, se è una ristrutturazione.</p><textarea class="input" id="c-messaggio" name="messaggio" rows="5" required aria-describedby="c-messaggio-hint"></textarea></div>
+        <div class="check-field"><input type="checkbox" id="c-privacy" name="privacy" value="si" required><label for="c-privacy">Ho letto l'<a class="text-link" href="/privacy/">informativa sulla privacy</a> e acconsento al trattamento dei miei dati per ricevere una risposta.</label></div>
+        <div class="qd__hp" aria-hidden="true"><label for="c-sito">Lascia vuoto questo campo</label><input type="text" id="c-sito" name="sito" tabindex="-1" autocomplete="off"></div>
+        <div class="actions"><button class="btn btn--primary" type="submit">Invia messaggio</button></div>
+        </form>

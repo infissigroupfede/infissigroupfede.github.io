@@ -1,0 +1,108 @@
+{
+ "percorso": "/i-nostri-plus/",
+ "briciole": [
+  [
+   "Chi siamo",
+   "/chi-siamo/"
+  ],
+  [
+   "I nostri plus",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-azienda.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> una scelta d’eccellenza"
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio",
+   "foto": {
+    "file": "/assets/img/contatti/castenaso-corridoio-ufficio",
+    "alt": "Corridoio con le porte esposte e un ufficio vetrato con piante"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Tempistiche certe",
+   "testi": [
+    "Infissi Group grazie all’utilizzo di software di logistica è in grado di <strong>indicare anticipatamente</strong> al cliente la <strong>data esatta di montaggio</strong> e i nominativi dei posatori certificati che si occuperanno della lavorazione. In questo modo il cliente può organizzare i propri impegni con 2/3 mesi di anticipo."
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/transizione/tempistiche-certe",
+    "alt": "Villa moderna in cantiere con grandi vetrate"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Infissi Group: una squadra di specialisti.",
+   "testi": [
+    "Commerciali, tecnici rilevatori, tecnici posatori, collaudatori, responsabili di logistica e magazzino, personale amministrativo e burocratico <strong>è</strong> <strong>tutto personale interno all’azienda.</strong>",
+    "Quindi vendita, rilievo tecnico ed esecutivo, sviluppo del progetto di posa e di ordine al fornitore, scarico commesse dai fornitori, carico commesse cliente, consegna, posa, collaudo tutto eseguito da nostro personale e programmato col cliente al momento della stipula del contratto."
+   ],
+   "fondo": "calce",
+   "foto": {
+    "file": "/assets/img/chi-siamo/team-gruppo",
+    "alt": "Foto di gruppo del team Infissi Group davanti ai furgoni aziendali"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Scopri Come Lavoriamo: La Nostra Azienda",
+   "testi": [],
+   "video": {
+    "id": "_w9VM1yV3lU",
+    "nome": "Scopri come lavoriamo: la nostra azienda",
+    "foto": {
+     "file": "/assets/img/contatti/casalecchio-consulenza",
+     "alt": "Tavolo per le consulenze nell’Atelier di Casalecchio, con sedute arancioni, luci ad anello e i campionari esposti"
+    }
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Posa Certificata IFT",
+   "testi": [
+    "Posa a regola d’arte. Anzi Pose Certificate. La posatura di Infissi Group è Certificata Sec Norma UNI 11673-2:2019."
+   ],
+   "etichetta": "Infissi Group",
+   "marchi": [
+    "ift-rosenheim"
+   ],
+   "fondo": "calce",
+   "foto": {
+    "file": "/assets/img/realizzazioni/casa-monoblocchi-scorrevoli/05",
+    "alt": "La stessa finestra vista dal piano di sopra"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Perché affidarsi a Infissi Group",
+   "testi": [
+    "Gli installatori (come tutte le altre figure presenti in azienda) sono personale interno.",
+    "Mediamente le aziende che operano nel mercato degli infissi non si avvalgono di solo personale interno, ma si affidano ad artigiani esterni scelti volta per volta a seconda della disponibilità loro offerta e della effettiva capacità di trovare soluzioni sul mercato.",
+    "Affidarsi ad una azienda con proprio personale dipendente significa:"
+   ],
+   "punti": [
+    "Sapere chi entra in casa (Sicurezza)",
+    "Avere la consapevolezza di chi risponderà di eventuali danni (Responsabilità)",
+    "Conoscere il piano di lavoro (Tempistiche es. sul montaggio)",
+    "Sapere se gli operatori sono qualificati (Personale Specializzato)"
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

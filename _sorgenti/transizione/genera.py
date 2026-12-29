@@ -24,7 +24,8 @@ def elenchi():
         for chiave, nome in nomi.items():
             voci = [p for p, a in articoli().items() if chiave in a["scheda"][campo]]
             yield {"percorso": f"/{base}/{chiave}/", "briciole": [["News", "/news-social/"], [nome, None]], "blocchi": [
-                {"tipo": "testata", "collegamenti": [["Tutte le news", "/news-social/"]]}, {"tipo": "schede", "voci": voci, "estratti": True, "fondo": "unita"}]}
+                {"tipo": "testata", "collegamenti": [["Tutte le news", "/news-social/"]]}, {"tipo": "schede", "voci": voci, "estratti": True, "fondo": "unita"},
+                {"tipo": "recenti", "titolo": "Ultime news", "voci": 11, "fondo": "calce"}]}
 
 
 def main():

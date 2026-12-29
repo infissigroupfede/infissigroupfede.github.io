@@ -1,0 +1,863 @@
+{
+ "percorso": "/faq/",
+ "briciole": [
+  [
+   "FAQ",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-faq.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "Tutte le vostre domande, <strong>tutte le nostre risposte.</strong>"
+   ]
+  },
+  {
+   "tipo": "testo",
+   "titolo": "I professionisti della casa",
+   "testi": [
+    "Infissi Group è un’azienda bolognese specializzata nella vendita e nella posa di infissi, porte, sistemi outdoor e soluzioni per la sicurezza della casa.",
+    "È rivenditore ufficiale <strong>Finstral</strong> per le finestre in PVC e alluminio e partner ufficiale di marchi come <strong>Bertolotto</strong> (porte), <strong>Linvisibile</strong>, <strong>Lualdi</strong>, <strong>mvline</strong> (zanzariere), <strong>Dierre e Oikos</strong> (porte blindate), <strong>Gaviota</strong> e <strong>Gradhermetic</strong> (tende e schermature outdoor).",
+    "L’azienda è presente sul territorio con due showroom: la <strong>Home Design Gallery</strong> di Villanova di Castenaso (Via Bruno Tosarelli 342G) e l’<strong>Atelier</strong> di Casalecchio di Reno (Via del Lavoro 53/4). Per il quarto anno consecutivo, Infissi Group è stata inserita tra i “Campioni della Crescita” della classifica promossa da La Repubblica – Affari &amp; Finanza e dall’Istituto Tedesco Qualità e Finanza (ITQF)."
+   ],
+   "etichetta": "Infissi Group",
+   "collegamenti": [
+    [
+     "Contattaci",
+     "/contatti/"
+    ]
+   ],
+   "fondo": "unita"
+  },
+  {
+   "tipo": "indice"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Costi e preventivi",
+   "voci": [
+    [
+     "Quanto costa cambiare gli infissi a Bologna?",
+     [
+      "Il costo di una finestra varia in base al materiale, alle dimensioni, al tipo di vetro e alla complessità della posa.",
+      "A titolo indicativo, <strong>una finestra completa di sistemi di oscuramento, cassonetti, accessori ed eventuali zanzariere, comprensiva di posa e IVA, parte da circa 1.800-2.000 €</strong> per il PVC nelle configurazioni standard. I prezzi aumentano progressivamente per il PVC nelle configurazioni superiori, l’alluminio, il legno e i sistemi misti legno-alluminio.",
+      "<strong>Il preventivo definitivo può essere elaborato solo dopo aver definito con precisione le lavorazioni necessarie</strong>, poiché ogni foro finestra presenta caratteristiche specifiche.",
+      "Un primo incontro presso i nostri showroom, possibilmente accompagnato da fotografie della situazione esistente, permette di valutare la soluzione più adatta, sia nella scelta del prodotto sia nella definizione degli interventi necessari.",
+      "Questi comprendono il rilievo delle misure, la progettazione tecnica della posa, il corretto smontaggio e smaltimento dei vecchi infissi e la preparazione del foro finestra con tutti i materiali necessari a garantire un isolamento ottimale, riducendo le dispersioni termiche e acustiche.",
+      "<strong>I nostri consulenti offrono gratuitamente ascolto, consulenza e progettazione della soluzione più idonea.</strong> I nostri tecnici si occupano invece del rilievo delle misure, dell’elaborazione dell’esploso esecutivo, della posa in opera e dell’assistenza post-vendita."
+     ]
+    ],
+    [
+     "Quanto costa una finestra in PVC?",
+     [
+      "Per una finestra standard a due ante con vetrocamera, il costo indicativo, comprensivo di posa e IVA, è di circa <strong>1.000-1.200 €</strong>. Con l’aggiunta di sistemi oscuranti, cassonetti, accessori e zanzariere, il prezzo sale a circa <strong>1.800-2.000 €</strong>, a seconda delle dimensioni, del tipo di vetro (basso emissivo, acustico o di sicurezza), del colore e della ferramenta scelta.",
+      "Il PVC offre il <strong>miglior rapporto costo-prestazioni</strong> in termini di isolamento termico e acustico."
+     ]
+    ],
+    [
+     "Quanto costa una finestra in alluminio?",
+     [
+      "Una finestra in alluminio a taglio termico ha un costo indicativo di <strong>1.300-1.600 €</strong>, leggermente superiore rispetto al PVC. Con l’aggiunta di sistemi oscuranti, cassonetti, accessori e zanzariere, il prezzo sale a circa <strong>2.300-2.600 €, IVA inclusa</strong>.",
+      "Il costo maggiore dipende dal prezzo dei profili in alluminio, dalla loro lavorazione e dal <strong>taglio termico necessario a garantire l’isolamento</strong>. I prezzi aumentano ulteriormente per grandi vetrate scorrevoli e soluzioni su misura."
+     ]
+    ],
+    [
+     "Quanto costa una finestra in legno-alluminio?",
+     [
+      "Il serramento in legno-alluminio è <strong>la soluzione più costosa tra quelle standard</strong>, con prezzi indicativi a partire da <strong>1.500-1.800 €</strong>, che possono superare i 3.000 € per dimensioni importanti o finiture pregiate.",
+      "Il costo dipende dalla lavorazione artigianale del legno interno, abbinato alla protezione esterna in alluminio. Un infisso completo di sistemi oscuranti, cassonetti, accessori, posa e IVA <strong>parte da circa 2.600 €</strong>, con prezzi superiori per essenze e finiture di maggior pregio."
+     ]
+    ],
+    [
+     "Quanto costa sostituire tutti gli infissi di un appartamento?",
+     [
+      "Il costo dipende dal numero e dalle dimensioni delle aperture. Per un appartamento medio con <strong>6-8 finestre in PVC</strong>, il budget indicativo <strong>chiavi in mano è compreso tra 12.000 e 18.000 €</strong>, con prezzi superiori per serramenti in alluminio o legno-alluminio.",
+      "Per una stima precisa è necessario un incontro con i nostri consulenti commerciali, per valutare le esigenze tecniche, estetiche e di isolamento termico e acustico.",
+      "Dipende dal numero e dalle dimensioni delle aperture: per un appartamento medio con 6-8 finestre, il budget indicativo “chiavi in mano” in PVC va orientativamente da 12000 a 18.000 €, con valori più alti per l’alluminio o il legno-alluminio. Per una stima precisa è necessario un incontro immersivo con i nostri consulenti commerciali per conoscere esigenze tecniche, di design, termiche e acustiche."
+     ]
+    ],
+    [
+     "Da cosa dipende il prezzo di un infisso?",
+     [
+      "Il costo degli infissi dipende da diversi fattori: <strong>materiale del telaio, dimensioni, tipo di vetro</strong> (doppio o triplo, basso emissivo, acustico o antisfondamento), colore, finiture, ferramenta (standard o antieffrazione), design e complessità della posa. Incidono inoltre le <strong>esigenze di isolamento termico e acustico, sicurezza e luminosità</strong>.",
+      "Anche all’interno della stessa abitazione possono essere necessarie soluzioni diverse: ad esempio, un infisso con maggiore isolamento acustico nelle stanze esposte al traffico e un vetro con maggiore capacità di riflettere la luce nella zona giorno."
+     ]
+    ],
+    [
+     "Quanto costa la posa degli infissi?",
+     [
+      "Nei preventivi <strong>chiavi in mano</strong>, la posa in opera è generalmente inclusa nel prezzo finale. Se calcolata separatamente, incide indicativamente per il <strong>15-25% del costo totale dell’infisso</strong>.",
+      "Il servizio comprende il sopralluogo tecnico, la progettazione e l’elaborazione dell’esploso esecutivo di posa, lo smontaggio del vecchio serramento, l’installazione, le sigillature e l’assistenza post-vendita."
+     ]
+    ],
+    [
+     "Quanto costa smaltire i vecchi infissi?",
+     [
+      "Nei preventivi <strong>chiavi in mano di Infissi Group</strong>, lo smaltimento dei vecchi infissi è generalmente incluso nel prezzo.",
+      "Ci occupiamo direttamente dello smontaggio e dello stoccaggio dei serramenti in appositi cassoni presso i nostri magazzini. Una volta riempiti, i cassoni vengono ritirati da un’azienda specializzata, che provvede al conferimento dei rifiuti in una discarica autorizzata e ci rilascia il <strong>formulario che attesta il corretto smaltimento</strong>."
+     ]
+    ],
+    [
+     "Quanto tempo resta valido un preventivo?",
+     [
+      "Un preventivo ha generalmente una <strong>validità di circa 30 giorni</strong>, poiché i prezzi dei materiali, come PVC, alluminio e vetro, possono variare nel tempo. È sempre consigliabile verificare la <strong>data di scadenza indicata nel documento</strong>."
+     ]
+    ],
+    [
+     "È possibile finanziare l'acquisto degli infissi?",
+     [
+      "Sì, <strong>Infissi Group offre soluzioni di finanziamento dedicate</strong> per dilazionare la spesa in comode rate, anche in combinazione con le detrazioni fiscali disponibili per la sostituzione degli infissi.",
+      "Grazie alla collaborazione con aziende specializzate nel credito al consumo, è possibile accedere a <strong>condizioni agevolate</strong>, con tassi di interesse vantaggiosi e, per alcune soluzioni, anche a <strong>tasso zero</strong>."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Scelta del materiale",
+   "voci": [
+    [
+     "Meglio PVC o alluminio?",
+     [
+      "Il <strong>PVC offre un isolamento termico naturalmente elevato</strong>, non richiede manutenzione particolare e ha un costo più contenuto. L’<strong>alluminio garantisce una maggiore resistenza strutturale</strong> e permette di realizzare telai più sottili e grandi vetrate, ma necessita del taglio termico per assicurare un isolamento adeguato.",
+      "<a class=\"text-link\" href=\"/infissi-per-porte-e-finestre-quali-materiali-scegliere-per-il-massimo-comfort/\">La scelta</a> dipende dallo <strong>stile dell’abitazione, dal budget e dalle esigenze di isolamento</strong>."
+     ]
+    ],
+    [
+     "Meglio PVC o legno?",
+     [
+      "Il <strong>legno offre un’estetica naturale e calda</strong> ed è un ottimo isolante termico, ma richiede trattamenti protettivi periodici. Grazie ai moderni sistemi di verniciatura, tuttavia, <strong>gli interventi di manutenzione sono meno frequenti</strong> rispetto al passato.",
+      "Il <strong>PVC è più economico, non richiede manutenzione particolare</strong> e garantisce prestazioni di isolamento termico altrettanto elevate, ma presenta un’estetica meno calda rispetto al legno."
+     ]
+    ],
+    [
+     "Meglio alluminio o legno-alluminio?",
+     [
+      "Il <strong>legno-alluminio combina il calore estetico del legno all’interno con la resistenza dell’alluminio all’esterno</strong>, garantendo isolamento e comfort superiori, ma a un costo più elevato.",
+      "L’<strong>alluminio</strong> offre invece un’estetica più moderna ed essenziale, a un prezzo generalmente più contenuto."
+     ]
+    ],
+    [
+     "Quale materiale dura di più?",
+     [
+      "Gli infissi in <strong>PVC e alluminio possono durare oltre 30-40 anni</strong>, se correttamente installati, e richiedono una manutenzione minima. Anche gli <strong>infissi in legno possono raggiungere una durata equivalente</strong>, ma necessitano di interventi di manutenzione regolari e periodici."
+     ]
+    ],
+    [
+     "Quale materiale richiede meno manutenzione?",
+     [
+      "Gli infissi in <strong>PVC non richiedono trattamenti protettivi</strong>: è sufficiente una pulizia periodica. Anche l’<strong>alluminio necessita di una manutenzione minima</strong>. Il <strong>legno richiede invece maggiore cura</strong>, con trattamenti protettivi da ripetere ogni due o tre anni."
+     ]
+    ],
+    [
+     "Quale materiale isola meglio dal freddo?",
+     [
+      "L’<strong>isolamento termico di una finestra</strong> dipende soprattutto dalla qualità del vetro e dalla corretta posa in opera, oltre che dal materiale del telaio. A parità di spessore e tipologia di vetro, <strong>PVC e legno hanno una conducibilità termica naturalmente più bassa</strong>, mentre l’<strong>alluminio necessita del taglio termico</strong> per raggiungere prestazioni equivalenti."
+     ]
+    ],
+    [
+     "Quale materiale isola meglio dal rumore?",
+     [
+      "L’<strong>isolamento acustico di una finestra</strong> dipende soprattutto dal tipo di vetro utilizzato (stratificato o acustico) e dalla tenuta delle guarnizioni. A parità di vetro, <strong>PVC e legno offrono generalmente una capacità di smorzamento delle vibrazioni leggermente superiore</strong> rispetto all’alluminio."
+     ]
+    ],
+    [
+     "Quale materiale scegliere per una casa al mare?",
+     [
+      "Per le abitazioni in zone costiere, sono consigliati <strong>infissi in alluminio o PVC con guarnizioni di qualità</strong>, resistenti alla salsedine, ai raggi UV e all’umidità. Il <strong>legno richiede invece una manutenzione più intensa e frequente</strong>, poiché maggiormente esposto al rischio di deformazioni e deterioramento in ambiente marino."
+     ]
+    ],
+    [
+     "Quale materiale scegliere in città?",
+     [
+      "Per le abitazioni in città, sono consigliati <strong>infissi in PVC o alluminio</strong>, pratici, resistenti allo smog e agli effetti del traffico, con esigenze di manutenzione minime. Chi preferisce l’estetica del legno può scegliere <strong>serramenti in legno-alluminio</strong>, che combinano il calore naturale del legno all’interno con una protezione esterna più resistente."
+     ]
+    ],
+    [
+     "Quale materiale scegliere per una villetta?",
+     [
+      "La scelta dipende dallo <strong>stile architettonico dell’abitazione</strong>: l’<strong>alluminio</strong> è ideale per un’estetica contemporanea e per realizzare grandi vetrate, mentre il <strong>legno e il legno-alluminio</strong> si adattano a contesti più caldi e tradizionali. Queste soluzioni sono spesso abbinate a schermature solari per migliorare il comfort estivo."
+     ]
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Infissi e risparmio energetico",
+   "voci": [
+    [
+     "Gli infissi fanno davvero risparmiare sulla bolletta?",
+     [
+      "Sì, <strong>sostituire infissi obsoleti con serramenti ad alta efficienza energetica</strong> può contribuire a ridurre le bollette fino al <strong>25%</strong>, con un risparmio medio stimato di circa <strong>800 € all’anno per famiglia</strong>.",
+      "Secondo i dati ENEA, nel 2023 la sostituzione dei serramenti ha generato, a livello nazionale, un <strong>risparmio energetico complessivo di 74,9 GWh/anno</strong>, grazie a oltre 49.000 interventi residenziali."
+     ]
+    ],
+    [
+     "Quanto si può risparmiare cambiando gli infissi?",
+     [
+      "La sostituzione dei vecchi infissi può consentire un <strong>risparmio fino al 25% sui costi di riscaldamento e raffrescamento</strong>, pari a circa <strong>800 € all’anno per una famiglia tipo</strong>.",
+      "Il risparmio effettivo dipende dalle condizioni dei serramenti precedenti, dalla superficie vetrata e dalla zona climatica dell’abitazione."
+     ]
+    ],
+    [
+     "Gli infissi migliorano la classe energetica?",
+     [
+      "Sì, <strong>sostituire i vecchi infissi con serramenti ad alta efficienza energetica</strong> riduce le dispersioni termiche e può contribuire a <strong>migliorare la classe energetica dell’abitazione</strong>, certificata dall’Attestato di Prestazione Energetica (APE). Una maggiore efficienza energetica può incidere positivamente anche sul <strong>valore di mercato dell’immobile</strong>."
+     ]
+    ],
+    [
+     "Quanto influisce il vetro sull'isolamento?",
+     [
+      "Il <strong>vetro incide in modo significativo sull’isolamento di una finestra</strong>, poiché rappresenta spesso circa il 70% della sua superficie. Un <strong>vetro basso emissivo di qualità</strong> riduce sensibilmente le dispersioni termiche e può contribuire anche a migliorare l’isolamento acustico."
+     ]
+    ],
+    [
+     "Cosa significa trasmittanza termica?",
+     [
+      "La <a class=\"text-link\" href=\"/cose-la-trasmittanza-termica-e-perche-e-importante-per-i-tuoi-infissi/\"><strong>trasmittanza termica</strong></a> indica la quantità di calore che attraversa un materiale o un infisso: <strong>più basso è il valore, migliore è l’isolamento termico</strong>.",
+      "Un valore inferiore a <strong>1,3 W/m²K</strong> indica un infisso con buone prestazioni isolanti, mentre valori superiori a <strong>2,0 W/m²K</strong> segnalano un isolamento termico più limitato."
+     ]
+    ],
+    [
+     "Cosa significa valore Uw?",
+     [
+      "Il valore <strong>Uw indica la trasmittanza termica dell’intera finestra</strong>, considerando sia il telaio sia il vetro. Si distingue da <strong>Uf</strong>, che si riferisce al solo telaio, e da <strong>Ug</strong>, relativo al solo vetro.",
+      "A Bologna, per accedere alle detrazioni fiscali dell’Ecobonus per la sostituzione degli infissi, è richiesto un <strong>valore Uw non superiore a 1,3 W/m²K</strong>."
+     ]
+    ],
+    [
+     "Come scegliere un infisso efficiente?",
+     [
+      "Per <a class=\"text-link\" href=\"/infissi-porte-e-finestre-a-bologna-i-migliori-consigli-degli-esperti/\">valutare l’efficienza energetica</a> di una finestra, è importante verificare nella scheda tecnica il <strong>valore di trasmittanza termica Uw</strong>, il tipo di vetro (basso emissivo, doppio o triplo) e le <strong>classi di tenuta all’aria, all’acqua e al vento</strong>.",
+      "Altrettanto importante è affidarsi a una <strong>posa in opera certificata</strong>, determinante quanto la qualità del serramento per garantirne le prestazioni effettive."
+     ]
+    ],
+    [
+     "Gli infissi aiutano a contrastare il caldo estivo?",
+     [
+      "Sì, <strong>un infisso ad alte prestazioni con vetro basso emissivo</strong> può contribuire a ridurre fino al <strong>70% l’ingresso del calore esterno</strong>, limitando il surriscaldamento degli ambienti e la necessità di ricorrere al condizionamento."
+     ]
+    ],
+    [
+     "Gli infissi aiutano contro l'umidità?",
+     [
+      "Una <strong>buona tenuta all’aria e una corretta posa in opera degli infissi</strong> contribuiscono a ridurre le infiltrazioni di aria umida dall’esterno. Tuttavia, <strong>non sono sufficienti a risolvere problemi di umidità di risalita</strong> o dovuti a difetti strutturali dell’edificio."
+     ]
+    ],
+    [
+     "Gli infissi aiutano a ridurre la condensa?",
+     [
+      "Sì, <strong>infissi con una bassa <a class=\"text-link\" href=\"/infissi-e-trasmittanza-termica-come-risparmiare-sulle-bollette-energetiche/\">trasmittanza termica</a> e una corretta posa in opera</strong>, che eviti i ponti termici, contribuiscono a <strong>ridurre il rischio di condensa su vetri e telai</strong>. Questo fenomeno è particolarmente frequente nei vecchi serramenti in alluminio senza taglio termico o con vetro singolo."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Isolamento acustico",
+   "voci": [
+    [
+     "Gli infissi possono ridurre il rumore del traffico?",
+     [
+      "Sì, <strong>infissi con vetri stratificati o acustici, intercapedini specifiche e guarnizioni ad alte prestazioni</strong> possono <strong>ridurre significativamente i rumori provenienti dall’esterno</strong>, migliorando il comfort acustico dell’abitazione."
+     ]
+    ],
+    [
+     "Quanto rumore può eliminare una finestra?",
+     [
+      "L’<strong>isolamento acustico di una finestra</strong> dipende dallo spessore del vetro, dall’ampiezza dell’intercapedine, dal tipo di gas presente al suo interno e dalla tenuta del telaio. Le <strong>soluzioni acustiche più avanzate</strong> possono raggiungere un <strong>abbattimento del rumore esterno fino a 45 dB</strong>."
+     ]
+    ],
+    [
+     "Come scegliere gli infissi per una strada trafficata?",
+     [
+      "Per ottenere un buon isolamento acustico, è consigliabile scegliere <strong>infissi con vetro stratificato o acustico, intercapedine asimmetrica, guarnizioni multiple e telaio ad alta tenuta</strong>. È inoltre importante verificare nella scheda tecnica il <strong>potere fonoisolante Rw</strong>, espresso in decibel (dB)."
+     ]
+    ],
+    [
+     "I vetri acustici funzionano davvero?",
+     [
+      "Sì, ma <strong>l’isolamento acustico dipende dalle prestazioni dell’intero sistema finestra</strong>. Anche un vetro acustico di alta qualità, se abbinato a un telaio con guarnizioni poco performanti o a una posa in opera non accurata, può offrire <strong>prestazioni significativamente inferiori a quelle dichiarate nella scheda tecnica</strong>."
+     ]
+    ],
+    [
+     "È meglio cambiare i vetri o l'intero infisso?",
+     [
+      "Se il telaio è recente, in buone condizioni e compatibile con il nuovo vetrocamera, è possibile valutare <strong>la sostituzione del solo vetro</strong>. Se invece il telaio è datato, deformato o poco performante, è consigliabile <strong>sostituire l’intero infisso</strong> per garantire le prestazioni di isolamento dichiarate."
+     ]
+    ],
+    [
+     "Come migliorare l'isolamento acustico di casa?",
+     [
+      "Per migliorare l’isolamento acustico è importante scegliere <strong>infissi ad alte prestazioni, con guarnizioni in buono stato</strong> e, quando necessario, prevedere anche <strong>l’isolamento dei cassonetti delle tapparelle</strong>. La finestra rappresenta infatti spesso uno dei principali punti deboli dell’involucro edilizio dal punto di vista acustico."
+     ]
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Posa certificata",
+   "voci": [
+    [
+     "Cos'è la posa certificata?",
+     [
+      "La <a class=\"text-link\" href=\"/posa-certificata/\"><strong>posa certificata degli infissi</strong></a> è un’installazione eseguita secondo protocolli tecnici riconosciuti, come quelli dell’<strong>istituto IFT Rosenheim</strong>, adottati da Infissi Group per la propria squadra di posatori interni. Questi standard assicurano la <strong>tenuta all’aria e all’acqua, l’isolamento termico e acustico e la sicurezza</strong> del serramento una volta installato."
+     ]
+    ],
+    [
+     "Perché la posa è importante?",
+     [
+      "Perché <strong>anche un infisso di alta qualità, se installato scorrettamente, può perdere gran parte delle prestazioni dichiarate</strong>. Problemi come dispersioni termiche, infiltrazioni, ponti termici e condensa sono spesso causati da una <strong>posa in opera non adeguata</strong>, anziché da difetti del serramento stesso."
+     ]
+    ],
+    [
+     "Una finestra costosa può funzionare male?",
+     [
+      "Sì, <strong>una posa in opera scorretta può compromettere le prestazioni anche di un infisso di alta qualità</strong>. Sigillature assenti, fissaggi insufficienti o un isolamento inadeguato dei giunti possono ridurne significativamente l’efficienza rispetto a quanto dichiarato nella scheda tecnica."
+     ]
+    ],
+    [
+     "Cosa succede se un infisso viene montato male?",
+     [
+      "Una <strong>posa in opera scorretta degli infissi</strong> può causare infiltrazioni d’aria e d’acqua, dispersioni termiche, condensa e rumori. Può inoltre provocare un <strong>deterioramento più rapido delle guarnizioni e della ferramenta</strong>, compromettendo le prestazioni di isolamento acustico dichiarate."
+     ]
+    ],
+    [
+     "Quanto incide la posa sulle prestazioni?",
+     [
+      "Secondo le stime degli esperti del settore, <strong>la qualità della posa in opera incide sulle prestazioni effettive di un infisso quanto, e spesso più, della qualità del serramento stesso</strong>."
+     ]
+    ],
+    [
+     "Chi esegue la posa degli infissi?",
+     [
+      "In Infissi Group, <strong>la posa in opera è affidata a una squadra di installatori interni</strong>, formati secondo i <strong>protocolli CasaClima e gli standard di certificazione IFT Rosenheim</strong>. Questo permette di mantenere un controllo diretto sulla qualità dell’installazione, senza ricorrere a subappaltatori esterni non controllati."
+     ]
+    ],
+    [
+     "Quanto dura l'installazione?",
+     [
+      "La <strong>sostituzione di una singola finestra richiede generalmente poche ore</strong>. Per un appartamento di medie dimensioni, l’installazione completa degli infissi richiede in genere <strong>da 1 a 3 giorni lavorativi</strong>, a seconda del numero di serramenti da sostituire."
+     ]
+    ],
+    [
+     "È necessario rompere muri o intonaco?",
+     [
+      "Nella maggior parte dei casi, <strong>la sostituzione degli infissi non richiede interventi murari importanti</strong>. Infissi Group privilegia una <strong>posa certificata con rimozione completa del vecchio serramento</strong>, evitando l’installazione in sormonto sul telaio esistente, più rapida e meno invasiva.",
+      "Questa soluzione permette di <strong>sfruttare al meglio il vano finestra, recuperare luminosità e integrare il nuovo infisso nella muratura</strong> senza sporgenze antiestetiche. Inoltre, evita di mantenere vecchi telai in ferro o alluminio, che potrebbero creare ponti termici, o strutture in legno deteriorate, che comprometterebbero l’isolamento termico e acustico.",
+      "In questi casi, la posa può richiedere più tempo e piccoli interventi murari, <strong>di cui Infissi Group si fa carico senza costi aggiuntivi</strong>."
+     ]
+    ],
+    [
+     "La casa rimane abitabile durante i lavori?",
+     [
+      "<strong>Assolutamente sì.</strong> Durante la sostituzione degli infissi è generalmente possibile <strong>continuare a vivere in casa</strong>. I serramenti vengono sostituiti uno alla volta, stanza per stanza, per <strong>ridurre al minimo i disagi</strong>."
+     ]
+    ],
+    [
+     "Come viene protetta l'abitazione durante il cantiere?",
+     [
+      "Durante la sostituzione degli infissi, <strong>pavimenti e arredi vengono protetti con appositi teli</strong> e le aree di lavoro vengono delimitate. È inoltre prevista la <strong>pulizia al termine di ogni giornata e a fine cantiere</strong>, per ridurre al minimo polvere e disagi per chi vive nell’abitazione."
+     ]
+    ],
+    [
+     "La corretta posa da chi viene certificata ?",
+     [
+      "La <strong>qualità della posa in opera</strong> viene verificata attraverso il controllo della tenuta all’aria e all’acqua, delle sigillature interne ed esterne e un <strong>collaudo finale insieme al cliente</strong>. Infissi Group dispone di <strong>personale interno dedicato</strong> a queste verifiche."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Bonus e detrazioni",
+   "voci": [
+    [
+     "Esistono incentivi per cambiare gli infissi?",
+     [
+      "Sì, <strong>anche nel 2026 sono <a class=\"text-link\" href=\"/detrazioni-fiscali-infissi-2026/\">confermati il Bonus Ristrutturazioni e l’Ecobonus</a></strong> per la sostituzione degli infissi, secondo le aliquote previste per il 2025. Le agevolazioni consentono una <strong>detrazione fiscale del 50% per l’abitazione principale</strong>, se sono rispettati i requisiti previsti, e del <strong>36% per gli altri immobili</strong>."
+     ]
+    ],
+    [
+     "Quali bonus sono disponibili nel 2026?",
+     [
+      "Nel 2026, il <strong>Bonus Ristrutturazioni</strong> (art. 16-bis DPR 917/86) prevede una <strong>detrazione del 50%</strong> per gli interventi sull’abitazione principale, con un limite massimo di spesa di <strong>96.000 €</strong>.",
+      "L’<strong>Ecobonus Infissi</strong> (L. 296/2006) prevede una <strong>detrazione del 50% per l’abitazione principale</strong> e del <strong>36% per gli altri immobili</strong>, con un limite massimo di detrazione di <strong>60.000 €</strong>."
+     ]
+    ],
+    [
+     "Chi può accedere alle detrazioni?",
+     [
+      "Nel 2026, la <strong>detrazione del 50%</strong> spetta ai proprietari o ai titolari di un diritto reale di godimento (usufrutto, uso, abitazione o superficie) sull’immobile adibito ad abitazione principale. Per <strong>inquilini, soci di cooperative, promissari acquirenti e proprietari di immobili non adibiti ad abitazione principale</strong>, la detrazione è del <strong>36%</strong>.",
+      "Come chiarito dall’Agenzia delle Entrate nella <strong>circolare 8/E del 19 giugno 2025</strong>, il 50% è riconosciuto anche a chi acquista un immobile, lo ristruttura e lo destina ad abitazione principale al termine dei lavori."
+     ]
+    ],
+    [
+     "Quali documenti servono?",
+     [
+      "Per accedere alle detrazioni fiscali sugli infissi sono necessari <strong>la scheda tecnica dei serramenti</strong>, con i valori di trasmittanza termica, <strong>le ricevute dei pagamenti effettuati tramite bonifico parlante</strong> e la <strong>comunicazione ENEA</strong>, da trasmettere entro 90 giorni dalla conclusione dei lavori."
+     ]
+    ],
+    [
+     "Gli infissi rientrano nel Bonus Casa?",
+     [
+      "Sì, <strong>la sostituzione di infissi e serramenti rientra tra gli interventi ammessi al Bonus Ristrutturazioni</strong>, noto anche come Bonus Casa, nel rispetto dei requisiti previsti dalla normativa. Per gli interventi soggetti ai requisiti di efficienza energetica, i nuovi infissi devono rispettare i <strong>limiti di trasmittanza termica stabiliti dall’Allegato E del DM 6 agosto 2020</strong>."
+     ]
+    ],
+    [
+     "Come funziona la detrazione fiscale?",
+     [
+      "La <strong>detrazione fiscale per la sostituzione degli infissi</strong> viene recuperata in <strong>10 rate annuali di pari importo</strong> attraverso la dichiarazione dei redditi.",
+      "Per i nuovi interventi, <strong>non sono più disponibili lo sconto in fattura e la cessione del credito</strong>, salvo specifiche eccezioni previste dalla normativa. Per usufruire della detrazione, il pagamento deve essere effettuato tramite <strong>bonifico parlante</strong>."
+     ]
+    ],
+    [
+     "Chi si occupa delle pratiche?",
+     [
+      "Affidandosi a un fornitore qualificato come <strong>Infissi Group</strong>, gran parte della documentazione necessaria per accedere alle detrazioni fiscali, <strong>dalla scheda tecnica degli infissi alla comunicazione ENEA</strong>, viene gestita direttamente dall’azienda, <strong>riducendo il rischio di errori e ritardi</strong>."
+     ]
+    ],
+    [
+     "È necessario inviare documentazione all'ENEA?",
+     [
+      "Sì, <strong>la comunicazione ENEA è obbligatoria per gli interventi di sostituzione degli infissi che beneficiano dell’Ecobonus</strong> e deve essere trasmessa <strong>entro 90 giorni dalla conclusione dei lavori</strong>. È prevista anche per gli interventi di risparmio energetico agevolati con il Bonus Ristrutturazioni."
+     ]
+    ],
+    [
+     "Quanto tempo serve per ottenere la detrazione?",
+     [
+      "La <strong>detrazione fiscale non è un rimborso immediato</strong>, ma viene recuperata in <strong>10 quote annuali di pari importo</strong> attraverso la dichiarazione dei redditi (modello 730 o Redditi), a partire dall’anno successivo a quello della spesa.",
+      "Per beneficiare delle <strong>aliquote previste per il 2026</strong>, le spese devono essere sostenute entro il <strong>31 dicembre 2026</strong>. Dal 2027, la normativa attuale prevede detrazioni del <strong>36% per l’abitazione principale e del 30% per gli altri immobili</strong>."
+     ]
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Durata e manutenzione",
+   "voci": [
+    [
+     "Quanto dura un infisso in PVC?",
+     [
+      "Un <strong>infisso in PVC di buona qualità</strong>, correttamente installato e sottoposto a una manutenzione minima, può <strong>durare 30-40 anni o più</strong>. È sufficiente effettuare una pulizia regolare e controllare periodicamente lo stato delle guarnizioni."
+     ]
+    ],
+    [
+     "Quanto dura un infisso in alluminio?",
+     [
+      "Gli <strong>infissi in alluminio possono durare oltre 40-50 anni</strong>, grazie all’elevata resistenza del materiale alla corrosione, soprattutto se protetti con <strong>verniciature a polvere di qualità</strong>."
+     ]
+    ],
+    [
+     "Quanto dura un infisso in legno?",
+     [
+      "Un <strong><a class=\"text-link\" href=\"/guida-alle-finestre-in-legno-prezzi-vantaggi-e-manutenzione/\">infisso in legno</a> può durare 30 anni o più</strong>, ma la sua longevità dipende soprattutto da una <strong>manutenzione periodica e accurata</strong>. Senza trattamenti protettivi regolari, il legno tende a deteriorarsi più rapidamente rispetto al PVC e all’alluminio."
+     ]
+    ],
+    [
+     "Come si puliscono gli infissi?",
+     [
+      "Per la <strong>pulizia di telai e guarnizioni</strong> è sufficiente utilizzare acqua e detergenti neutri, evitando <strong>solventi aggressivi e prodotti abrasivi</strong> che potrebbero danneggiare le superfici verniciate e la gomma delle guarnizioni."
+     ]
+    ],
+    [
+     "Ogni quanto bisogna fare manutenzione?",
+     [
+      "Per gli <strong>infissi in PVC e alluminio</strong> è generalmente sufficiente un <strong>controllo annuale di guarnizioni, cerniere e meccanismi di chiusura</strong>. Gli <strong>infissi in legno</strong> richiedono invece trattamenti protettivi periodici, indicativamente <strong>ogni 3-5 anni</strong>, a seconda delle condizioni di esposizione agli agenti atmosferici."
+     ]
+    ],
+    [
+     "Come mantenere efficienti le guarnizioni?",
+     [
+      "Per <strong>prolungare la durata degli infissi</strong> è importante effettuare una pulizia regolare, evitare l’uso di solventi aggressivi, <strong>lubrificare periodicamente cerniere e meccanismi</strong> e sostituire tempestivamente le <strong>guarnizioni usurate o indurite</strong>."
+     ]
+    ],
+    [
+     "Quando è il momento di sostituire gli infissi?",
+     [
+      "È consigliabile valutare la <strong>sostituzione degli infissi</strong> in presenza di spifferi persistenti, condensa ricorrente, difficoltà di apertura o chiusura e deformazioni del telaio. Un altro segnale è il <strong>superamento della vita utile prevista</strong> per il materiale del serramento."
+     ]
+    ],
+    [
+     "Come capire se una finestra è arrivata a fine vita?",
+     [
+      "I principali <strong>segnali di infissi poco efficienti</strong> sono spifferi percepibili, aumento delle bollette senza cause apparenti, <strong>formazione di condensa o muffa su vetri e telai</strong>, guarnizioni indurite o staccate e difficoltà nell’apertura o nella chiusura delle ante."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Sicurezza",
+   "voci": [
+    [
+     "Gli infissi possono migliorare la sicurezza della casa?",
+     [
+      "Sì, <strong>infissi dotati di vetri antisfondamento, ferramenta antieffrazione certificata e sistemi di chiusura multipunto</strong> aumentano significativamente la <strong>resistenza ai tentativi di effrazione</strong>, migliorando la sicurezza dell’abitazione."
+     ]
+    ],
+    [
+     "Cosa significa vetro antisfondamento?",
+     [
+      "Il <strong>vetro antisfondamento è un vetro stratificato</strong>, composto da più lastre unite da pellicole plastiche. In caso di urto, <strong>i frammenti rimangono aderenti alla pellicola</strong>, riducendo il rischio di schegge e offrendo una <strong>maggiore resistenza ai tentativi di sfondamento</strong> rispetto a un vetro tradizionale."
+     ]
+    ],
+    [
+     "Quali finestre sono più sicure contro i furti?",
+     [
+      "Le <strong>finestre più sicure contro i tentativi di effrazione</strong> sono dotate di <strong>ferramenta antieffrazione certificata (classi RC/WK)</strong>, sistemi di chiusura multipunto, vetro stratificato e un telaio robusto, in alluminio o PVC rinforzato."
+     ]
+    ],
+    [
+     "Cos'è la ferramenta antieffrazione?",
+     [
+      "La <strong>ferramenta antieffrazione</strong> comprende meccanismi di chiusura rinforzati, come nottolini antitrapano e piastrini di sicurezza, progettati per <strong>aumentare la resistenza dell’infisso ai tentativi di scasso</strong>. Contribuisce al raggiungimento delle <strong>classi di resistenza antieffrazione RC/WK</strong>, definite dagli standard europei, rendendo più difficile e prolungato il tentativo di forzatura."
+     ]
+    ],
+    [
+     "Vale la pena installare vetri di sicurezza?",
+     [
+      "Sì, i <strong>vetri antisfondamento sono particolarmente consigliati per le abitazioni al piano terra, gli immobili isolati o facilmente accessibili da balconi e terrazzi</strong>. Il costo aggiuntivo rispetto a un vetro standard è generalmente contenuto, a fronte di un <strong>significativo miglioramento della sicurezza</strong>."
+     ]
+    ],
+    [
+     "Gli infissi possono essere integrati con sistemi di allarme?",
+     [
+      "Sì, molti infissi possono essere <strong>predisposti per l’installazione di sensori di apertura o rottura del vetro</strong>, collegabili a un impianto di allarme. Questa possibilità può essere <strong>valutata direttamente in fase di preventivo</strong>, in base alle esigenze di sicurezza dell’abitazione."
+     ]
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Tempi e cantiere",
+   "voci": [
+    [
+     "Quanto tempo serve per produrre gli infissi?",
+     [
+      "I <strong>tempi di consegna degli infissi</strong> variano indicativamente <strong>dalle 4 alle 8 settimane dall’ordine</strong>, in base al materiale, al livello di personalizzazione e al carico di lavoro del produttore. Per gli <strong>infissi standard in PVC</strong> sono generalmente previste <strong>4-7 settimane</strong>, mentre per forme particolari, come archi o trapezi, i tempi possono arrivare a <strong>12-14 settimane</strong>."
+     ]
+    ],
+    [
+     "Quanto tempo dura un cantiere?",
+     [
+      "Per un appartamento di medie dimensioni con <strong>6-8 finestre</strong>, la sostituzione completa degli infissi richiede generalmente <strong>da 1 a 3 giorni lavorativi</strong>."
+     ]
+    ],
+    [
+     "Quante finestre si installano in un giorno?",
+     [
+      "Una <strong>squadra di posatori esperti</strong> installa mediamente <strong>3-5 finestre al giorno</strong>, a seconda delle dimensioni dei serramenti e della complessità degli interventi di posa."
+     ]
+    ],
+    [
+     "È possibile abitare in casa durante i lavori?",
+     [
+      "Sì, <strong>nella maggior parte dei casi è possibile continuare a vivere in casa durante la sostituzione degli infissi</strong>. I serramenti vengono sostituiti <strong>stanza per stanza</strong>, riducendo al minimo i disagi durante i lavori."
+     ]
+    ],
+    [
+     "Chi si occupa dello smaltimento?",
+     [
+      "<strong>Infissi Group si occupa direttamente della rimozione dei vecchi infissi e del loro smaltimento tramite ditte autorizzate</strong>, nell’ambito del servizio <strong>chiavi in mano</strong>."
+     ]
+    ],
+    [
+     "Chi pulisce a fine installazione?",
+     [
+      "I <strong>posatori di Infissi Group</strong> provvedono alla <strong>pulizia dell’area di lavoro al termine di ogni giornata e alla conclusione del cantiere</strong>, lasciando gli ambienti puliti e pronti all’uso."
+     ]
+    ],
+    [
+     "Quanto preavviso serve per programmare il lavoro?",
+     [
+      "Considerando i tempi di produzione degli infissi, è consigliabile <strong>programmare il sopralluogo e l’ordine con almeno 2-3 mesi di anticipo</strong> rispetto alla data prevista per l’installazione."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Finstral",
+   "voci": [
+    [
+     "Perché scegliere Finstral?",
+     [
+      "<strong>Finstral produce internamente sia il PVC sia l’alluminio</strong> utilizzati nei propri sistemi, garantendo un <strong>controllo diretto della qualità lungo tutta la filiera produttiva</strong>. Inoltre, impiega <strong>vetri basso emissivi ad alte prestazioni</strong>, che superano ampiamente i requisiti di isolamento termico previsti per accedere alle detrazioni fiscali."
+     ]
+    ],
+    [
+     "Finstral è una buona marca?",
+     [
+      "Sì, <strong>Finstral è uno dei principali produttori europei di finestre in PVC e alluminio</strong>, con <strong>oltre 70 anni di esperienza</strong> e stabilimenti produttivi in Alto Adige."
+     ]
+    ],
+    [
+     "Quanto durano gli infissi Finstral?",
+     [
+      "Se correttamente installati, <strong>gli infissi Finstral possono durare diversi decenni</strong>, in linea con i migliori standard di durata del settore per PVC e alluminio, grazie anche ai <strong>rigorosi controlli di qualità effettuati durante la produzione</strong>."
+     ]
+    ],
+    [
+     "Quali sono i vantaggi degli infissi Finstral?",
+     [
+      "I principali punti di forza degli <strong>infissi Finstral</strong> sono la <strong>produzione interna di PVC e alluminio</strong>, l’ampia scelta di colori e finiture, i <strong>vetri ad alte prestazioni termiche e acustiche</strong> e le numerose possibilità di <strong>personalizzazione su misura</strong> per ogni progetto."
+     ]
+    ],
+    [
+     "Finstral o Oknoplast?",
+     [
+      "<strong>Finstral produce internamente PVC e alluminio</strong>, mantenendo un controllo diretto sull’intera filiera produttiva. <strong>Oknoplast è un altro importante produttore europeo</strong>, con un’ampia gamma di infissi in PVC distribuiti su diverse fasce di prezzo.",
+      "La scelta tra i due marchi dipende principalmente dal <strong>budget e dalle esigenze di personalizzazione</strong>."
+     ]
+    ],
+    [
+     "Finstral o Schüco?",
+     [
+      "<strong>Schüco è un punto di riferimento per i sistemi in alluminio</strong>, in particolare per grandi vetrate e facciate continue, sia in ambito residenziale sia commerciale. <strong>Finstral si distingue anche nel settore degli infissi in PVC per uso residenziale</strong>, grazie alla produzione interna e all’<strong>assistenza sul territorio</strong>, garantita da rivenditori ufficiali come Infissi Group."
+     ]
+    ],
+    [
+     "Finstral o Internorm?",
+     [
+      "<strong>Internorm è conosciuta soprattutto per le soluzioni ibride in PVC-alluminio e legno-alluminio</strong>. <strong>Finstral offre una gamma altrettanto completa</strong>, con il vantaggio, per chi si trova a Bologna, di un’<strong>assistenza diretta pre e post-vendita</strong> attraverso Infissi Group, rivenditore ufficiale del marchio."
+     ]
+    ],
+    [
+     "Finstral vale il prezzo?",
+     [
+      "Sì, <strong>Finstral è una scelta indicata per chi cerca infissi di fascia premium</strong>, con elevata qualità costruttiva, ampie possibilità di personalizzazione e <strong>prestazioni termiche e acustiche documentate nelle schede tecniche</strong>. Il posizionamento di prezzo medio-alto è giustificato dalla qualità dei materiali, dalle prestazioni e dal <strong>controllo diretto della produzione</strong>."
+     ]
+    ],
+    [
+     "Quali garanzie offre Finstral?",
+     [
+      "<strong>Finstral offre garanzie estese sui propri infissi</strong>, superiori ai minimi previsti dalla legge, con condizioni che variano in base alla linea di prodotto. Per conoscere <strong>durata, copertura e condizioni specifiche della garanzia</strong>, è consigliabile rivolgersi a <strong>Infissi Group, rivenditore ufficiale Finstral a Bologna</strong>, direttamente in fase di preventivo."
+     ]
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Acquistare gli infissi a Bologna e provincia",
+   "voci": [
+    [
+     "Quali infissi scegliere a Bologna?",
+     [
+      "Per il <strong>clima di Bologna</strong>, caratterizzato da estati calde e afose e inverni umidi, sono consigliati <strong>infissi con trasmittanza termica Uw non superiore a 1,3 W/m²K</strong>, vetri basso emissivi e un’elevata tenuta all’aria.",
+      "I serramenti in <strong>PVC e legno-alluminio</strong> offrono generalmente un ottimo equilibrio tra isolamento termico e comfort abitativo in questa zona climatica."
+     ]
+    ],
+    [
+     "Quali infissi scegliere in un appartamento del centro storico?",
+     [
+      "Nei <strong>centri storici</strong>, la sostituzione degli infissi può essere soggetta a <strong>vincoli estetici relativi a colori, profili e tipologie di apertura</strong>, stabiliti dal regolamento edilizio comunale o dalla Soprintendenza.",
+      "Gli <strong>infissi in legno o legno-alluminio con finiture tradizionali</strong> rappresentano spesso la soluzione più adatta a rispettare questi requisiti."
+     ]
+    ],
+    [
+     "Quali infissi scegliere in una villetta in provincia?",
+     [
+      "In provincia di Bologna, dove generalmente esiste una <strong>maggiore libertà progettuale</strong>, gli <strong>infissi in alluminio</strong> sono ideali per realizzare grandi vetrate e valorizzare un’estetica contemporanea. Il <strong>legno e il legno-alluminio</strong> offrono invece un aspetto più caldo e tradizionale, spesso abbinato a schermature solari per <strong>migliorare il comfort estivo</strong>."
+     ]
+    ],
+    [
+     "Ci sono vincoli per sostituire gli infissi nei centri storici?",
+     [
+      "Sì, in diverse aree del <strong>centro storico di Bologna</strong> la sostituzione degli infissi è soggetta a <strong>vincoli su materiali, colori e tipologie di apertura</strong>. Prima di procedere, è importante verificare le disposizioni del <strong>Regolamento Edilizio Comunale</strong> e gli eventuali vincoli di tutela applicabili all’immobile."
+     ]
+    ],
+    [
+     "Quali infissi funzionano meglio contro nebbia e umidità?",
+     [
+      "Gli <strong>infissi in PVC e alluminio con guarnizioni ad alte prestazioni</strong> resistono bene all’umidità e alla nebbia tipiche della pianura bolognese. A differenza del legno non adeguatamente trattato, <strong>non sono soggetti a rigonfiamenti o marcescenza</strong> dovuti all’esposizione all’umidità."
+     ]
+    ],
+    [
+     "Quali infissi scegliere per le case anni '60 e '70?",
+     [
+      "Le abitazioni di quel periodo presentano spesso <strong>infissi in ferro o alluminio privi di taglio termico</strong>, con prestazioni isolanti limitate. Sostituirli con <strong>serramenti in PVC o alluminio a taglio termico</strong> può migliorare sensibilmente il <strong>comfort abitativo e ridurre i consumi energetici</strong>. L’intervento può inoltre beneficiare dell’<strong>Ecobonus Infissi</strong>, se rispetta i requisiti previsti dalla normativa."
+     ]
+    ],
+    [
+     "Quali infissi scegliere per un condominio?",
+     [
+      "Nei condomini è generalmente necessario <strong>rispettare l’uniformità estetica della facciata</strong>, scegliendo infissi omogenei per colore e tipologia, secondo le disposizioni condominiali e le eventuali delibere assembleari. Per le abitazioni affacciate sulla strada, è inoltre consigliabile privilegiare <strong>serramenti con elevate prestazioni di isolamento acustico</strong>."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Errori da evitare",
+   "voci": [
+    [
+     "Quali errori evitare quando si cambiano gli infissi?",
+     [
+      "Gli <strong>errori più comuni nella scelta degli infissi</strong> sono basarsi esclusivamente sul prezzo più basso, trascurare la <strong>qualità della posa in opera</strong>, non verificare i valori di trasmittanza termica nella scheda tecnica e affidarsi a fornitori che subappaltano l’installazione senza un adeguato controllo. È inoltre importante <strong>richiedere garanzie scritte sul prodotto e sulla posa</strong> e valutare attentamente i tempi di consegna."
+     ]
+    ],
+    [
+     "È giusto scegliere solo in base al prezzo?",
+     [
+      "No, <strong>scegliere gli infissi esclusivamente in base al prezzo più basso non garantisce un risparmio nel tempo</strong>. Un serramento economico, con vetri di scarsa qualità o una posa inadeguata, può comportare <strong>bollette più elevate, maggiori costi di manutenzione e una sostituzione anticipata</strong>. In questi casi, vale il detto: <em>chi meno spende, più spende</em>."
+     ]
+    ],
+    [
+     "Perché confrontare preventivi molto diversi può essere difficile?",
+     [
+      "Perché <strong>i preventivi per la sostituzione degli infissi possono includere servizi e caratteristiche differenti</strong>, come il tipo di vetro, la ferramenta, le modalità di posa, lo smaltimento dei vecchi serramenti e le garanzie. È quindi importante <strong>confrontare nel dettaglio tutte le voci</strong>, poiché una semplice comparazione dei prezzi finali potrebbe risultare fuorviante."
+     ]
+    ],
+    [
+     "Come leggere un preventivo di infissi?",
+     [
+      "Per valutare correttamente un preventivo è importante verificare <strong>marca e modello dell’infisso, tipo di vetro e valore di trasmittanza termica Uw</strong> dichiarato. Occorre inoltre controllare <strong>la tipologia di posa</strong> (in luce muro o con controtelaio), l’eventuale inclusione dello smaltimento dei vecchi serramenti, i <strong>tempi di consegna e le garanzie</strong> sul prodotto e sull’installazione."
+     ]
+    ],
+    [
+     "Quali voci controllare prima di firmare?",
+     [
+      "È importante verificare <strong>il valore di trasmittanza termica dichiarato</strong>, la tipologia di posa e le relative certificazioni, le <strong>garanzie sul prodotto e sull’installazione</strong> e i tempi di consegna previsti. Il preventivo dovrebbe inoltre includere <strong>schede tecniche e indicazioni chiare sui prodotti e sui profili utilizzati</strong>, specificando l’eventuale supporto nella gestione della pratica ENEA per le detrazioni fiscali."
+     ]
+    ],
+    [
+     "Cosa chiedere durante il sopralluogo?",
+     [
+      "Una consulenza completa dovrebbe comprendere <strong>la verifica delle misure e delle condizioni dei vani finestra</strong>, indicazioni sui <strong>materiali e sui tipi di vetro più adatti</strong> in base all’esposizione, tempistiche realistiche di produzione e posa ed eventuali interventi murari necessari. Dovrebbe inoltre fornire informazioni sulle <strong>opzioni di finanziamento e sulle agevolazioni fiscali disponibili</strong>."
+     ]
+    ],
+    [
+     "Come valutare un installatore?",
+     [
+      "Per scegliere un fornitore affidabile è importante verificare che disponga di <strong>posatori interni o di un sistema di controllo sui subappalti</strong>, che adotti <strong>standard di posa riconosciuti</strong> (come IFT Rosenheim o i protocolli CasaClima) e che possa offrire <strong>recensioni verificate, uno showroom fisico visitabile e referenze concrete sul territorio</strong>.",
+      "<strong>Infissi Group risponde a tutti questi requisiti</strong>, offrendo ai clienti qualità, competenza e un riferimento diretto in ogni fase del progetto."
+     ]
+    ],
+    [
+     "Conviene acquistare gli infissi direttamente dall'impresa edile che segue la ristrutturazione?",
+     [
+      "<strong>Non necessariamente, ed è uno degli errori più comuni nelle ristrutturazioni.</strong> La formula “chiavi in mano” semplifica la gestione dei lavori, evitando al cliente di coordinare più fornitori, ma può creare un <strong>conflitto di interessi</strong> quando la stessa impresa sceglie i materiali, esegue gli interventi e ne supervisiona la qualità.",
+      "In caso di ritardi, difetti o contestazioni, infatti, l’impresa rischia di trovarsi a valutare il proprio operato.",
+      "Per questo è consigliabile <strong>affidare la direzione lavori a un professionista indipendente</strong>, esterno all’impresa edile e ai fornitori, che coordini le diverse maestranze attraverso un cronoprogramma e <strong>verifichi in modo imparziale la qualità degli interventi</strong>, comprese la fornitura e la posa degli infissi."
+     ]
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "domande",
+   "titolo": "Le domande più frequenti dei nostri clienti",
+   "voci": [
+    [
+     "Quali sono i migliori infissi per rapporto qualità-prezzo?",
+     [
+      "Gli <strong>infissi in PVC di buona qualità</strong>, come i sistemi Finstral con vetro basso emissivo, offrono generalmente il <strong>miglior equilibrio tra costo, prestazioni di isolamento termico e acustico e manutenzione minima</strong>."
+     ]
+    ],
+    [
+     "Quali sono i migliori infissi per una casa in classe energetica elevata?",
+     [
+      "Gli <strong>infissi ad alta efficienza energetica</strong> presentano una <strong>trasmittanza termica Uw molto bassa</strong> (indicativamente inferiore a 1,0-1,3 W/m²K) e vetri doppi o tripli basso emissivi di alta qualità. Altrettanto importante è una <strong>posa in opera certificata</strong>, che riduca al minimo i ponti termici e garantisca le prestazioni del serramento."
+     ]
+    ],
+    [
+     "Quali sono i migliori infissi per eliminare la condensa?",
+     [
+      "Per <strong>ridurre il rischio di condensa sugli infissi</strong>, è importante scegliere serramenti con <strong>bassa trasmittanza termica</strong> e vetrocamera dotati di <strong>distanziatore “warm edge”</strong>, che limita i ponti termici lungo i bordi del vetro. Una <strong>posa in opera corretta, priva di ponti termici</strong>, completa la soluzione, contribuendo a prevenire la formazione di condensa."
+     ]
+    ],
+    [
+     "Quali sono i migliori infissi per una strada trafficata?",
+     [
+      "Per ottenere un <strong>elevato isolamento acustico</strong>, è consigliabile scegliere <strong>infissi con vetro stratificato o acustico asimmetrico</strong>, telai ad alta tenuta e guarnizioni multiple. È inoltre importante verificare nella scheda tecnica il <strong>potere fonoisolante Rw</strong>, espresso in decibel (dB)."
+     ]
+    ],
+    [
+     "Conviene cambiare gli infissi prima di vendere casa?",
+     [
+      "Spesso sì. <strong>La sostituzione dei vecchi infissi può contribuire a migliorare la classe energetica dell’immobile (APE)</strong> e ad aumentarne la qualità percepita. Entrambi sono fattori che possono <strong>incidere positivamente sul valore di mercato dell’abitazione</strong> e sulla trattativa di vendita."
+     ]
+    ],
+    [
+     "Gli infissi aumentano il valore dell'immobile?",
+     [
+      "Sì, <strong>la sostituzione degli infissi può aumentare il valore di mercato di un’abitazione</strong>, contribuendo a migliorarne la <strong>classe energetica, il comfort abitativo, l’estetica e l’isolamento acustico</strong>. Un ulteriore vantaggio è il <strong>controllo dell’irraggiamento solare</strong>, sempre più importante in presenza di estati lunghe e calde."
+     ]
+    ],
+    [
+     "Conviene sostituire solo i vetri?",
+     [
+      "La convenienza dipende innanzitutto dalla <strong>qualità della posa in opera originale</strong> e dalle condizioni del serramento. La <strong>sostituzione del solo vetro</strong> può essere vantaggiosa se il telaio è recente, in buono stato e compatibile con il nuovo vetrocamera. Se invece è datato, deformato o poco performante, è consigliabile <strong>sostituire l’intero infisso</strong> per garantire le prestazioni di isolamento dichiarate."
+     ]
+    ],
+    [
+     "In quanto tempo si ammortizza l'investimento?",
+     [
+      "Il <strong>tempo di ritorno dell’investimento nella sostituzione degli infissi</strong> dipende dal risparmio effettivo sulle bollette, dalle condizioni dei vecchi serramenti e dalle detrazioni fiscali applicabili. Con l’<strong>Ecobonus o il Bonus Ristrutturazioni al 50%</strong>, il recupero dell’investimento può essere più rapido, nell’arco di alcuni anni, a seconda del caso specifico."
+     ]
+    ],
+    [
+     "Qual è la differenza tra serramenti e infissi?",
+     [
+      "Tecnicamente, il termine <strong>infisso</strong> indica il telaio fisso ancorato alla muratura, mentre <strong>serramento</strong> si riferisce all’insieme completo di telaio, ante, vetro e ferramenta.",
+      "Nel linguaggio comune, tuttavia, <strong>i due termini sono spesso utilizzati come sinonimi</strong>, con differenze soprattutto geografiche: <em>infisso</em> è più diffuso nel Centro Italia, mentre <em>serramento</em> è maggiormente utilizzato al Nord, in particolare in Lombardia, Piemonte e Veneto."
+     ]
+    ],
+    [
+     "Quanto conta la marca rispetto alla posa?",
+     [
+      "<strong>La qualità del prodotto e quella della posa sono entrambe fondamentali</strong>, ma un’installazione scorretta può compromettere anche le prestazioni del miglior serramento. La soluzione ideale è scegliere <strong>un marchio affidabile, come Finstral o Cosmet, abbinato a installatori qualificati e squadre di posa formate e certificate</strong>, come quelle di Infissi Group.",
+      "Se dovessimo indicare l’aspetto più importante, tuttavia, <strong>un rilievo accurato, una corretta progettazione e una posa a regola d’arte contano più del marchio stesso</strong>."
+     ]
+    ]
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "schede",
+   "titolo": "News dal nostro Blog",
+   "voci": [
+    "/premio-eubiosia-2026-fondazione-ant-riconosce-limpegno-di-infissi-group/",
+    "/infissi-group-larte-di-abitare-gli-spazi-la-home-design-gallery-si-racconta-attraverso-una-nuova-mostra/",
+    "/infissi-group-tra-i-campioni-della-crescita-2027-quarto-anno-consecutivo-e-125-posizioni-guadagnate-in-classifica/",
+    "/federazione-edilizia-ascom-bologna-infissi-group-nel-direttivo/",
+    "/nuovo-ecobonus-al-65-per-gli-infissi-facciamo-chiarezza/",
+    "/pergola-bioclimatica-o-pergotenda-guida-alla-scelta-tra-i-due-sistemi-di-copertura-per-esterni/"
+   ],
+   "estratti": [
+    "C’è una dimensione della crescita imprenditoriale che difficilmente trova spazio nei bilanci aziendali, ma che",
+    "A quasi un anno dall’inaugurazione, la Home Design Gallery di Castenaso ospita “Il Respiro della",
+    "Dalla 336ª alla 211ª posizione nella classifica di Repubblica e ITQF. Un nuovo riconoscimento per",
+    "Una nuova realtà associativa che riunisce oltre 60 imprese del territorio per rafforzare la rappresentanza",
+    "Negli ultimi giorni si è tornato a parlare di Ecobonus al 65% per gli interventi",
+    "Quando si inizia a pensare a una copertura per il terrazzo, per il giardino o"
+   ],
+   "fondo": null
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

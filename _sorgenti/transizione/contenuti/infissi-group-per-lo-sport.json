@@ -1,0 +1,154 @@
+{
+ "percorso": "/infissi-group-per-lo-sport/",
+ "briciole": [
+  [
+   "Comunicazione",
+   "/comunicazione/"
+  ],
+  [
+   "Sport",
+   null
+  ]
+ ],
+ "css": [
+  "pagina-home.css"
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> sostiene lo Sport bolognese."
+   ],
+   "marchi": [
+    [
+     "finstral",
+     "https://www.finstral.com/it/home/1-0.html"
+    ],
+    [
+     "bertolotto",
+     "https://www.bertolotto.com/"
+    ],
+    [
+     "mvline",
+     "https://mvline.it/"
+    ]
+   ],
+   "foto": {
+    "file": "/assets/img/comunicazione/bologna-fc-esultanza",
+    "alt": "Giocatori del Bologna FC che si abbracciano dopo un gol"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Premium Partner Bologna calcio",
+   "testi": [
+    "Infissi Group è Premium Partner del Bologna Calcio."
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/comunicazione/bologna-fc-partita",
+    "alt": "Giocatore del Bologna FC in azione durante una partita allo stadio Dall’Ara"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Virtus Bologna",
+   "testi": [
+    "Infissi Group è stato Sponsor Ufficiale della Virtus Segafredo Bologna nella stagione 2023/2024.",
+    "Supportiamo i successi delle Vu Nere nel campionato di Basket"
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/comunicazione/virtus-rimbalzo",
+    "alt": "Giocatori di Virtus Bologna che saltano a rimbalzo sotto canestro"
+   },
+   "fondo": "calce"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Sponsorizziamo lo Sport Bolognese",
+   "testi": [
+    "Condividiamo pienamente i valori dello sport, motivo per cui siamo a fianco di tante realtà sportive di Bologna.",
+    "Passione, Sacrificio, Condivisione, Solidarietà, Agonismo solo alcuni degli elementi presenti nello Sport come nella nostra azienda."
+   ],
+   "etichetta": "Infissi Group",
+   "foto": {
+    "file": "/assets/img/comunicazione/squadra-giovanile",
+    "alt": "Squadra di calcio giovanile in posa davanti alla porta con gli allenatori"
+   }
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi le News",
+   "voci": [
+    "/sostenere-lo-sport-significa-sostenere-il-futuro-la-nostra-visione-in-infissi-group/",
+    "/infissi-group-diventa-premium-partner-del-bologna-calcio/",
+    "/infissi-group-sostiene-la-anzolavino-calcio/",
+    "/infissi-group-main-sponsor-per-il-giro-di-oliveto/",
+    "/infissi-group-sostiene-la-castenaso-calcio/",
+    "/official-sponsor-virtus-bologna/"
+   ],
+   "estratti": [
+    "Nel nostro lavoro quotidiano siamo abituati a parlare di qualità, precisione, sicurezza e innovazione. Ma",
+    "Siamo lieti di annunciare una nuova e prestigiosa partnership tra Infissi Group e il Bologna",
+    "Infissi Group è orgogliosa di annunciare il suo sostegno alla squadra di calcio Anzolavino. Siamo",
+    "È con grande entusiasmo che annunciamo che Infissi Group sarà il main sponsor del Giro",
+    "Nel mondo dello sport, le partnership tra aziende locali e squadre sono fondamentali per sostenere",
+    "Infissi Group è Official Sponsor della Virtus Segafredo Bologna."
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "recensioni",
+   "titolo": "Dicono di Noi",
+   "voci": [
+    [
+     "Grazia Voto",
+     "Ci siamo affidati a Infissi Group per un’installazione Vepa, e Chiara è stata estremamente attenta e disponibile a partire dalla vendita fino alla posa del prodotto, spiegandoci tutto nei minimi dettagli. Inoltre i ragazzi che hanno montato la vetrata sono stati super competenti e pulitissimi. Mi ritengo soddisfatta al 100% e consiglio vivamente questa azienda."
+    ],
+    [
+     "Alice Pirazzini",
+     "Ho acquistato gli infissi e sono rimasta molto soddisfatta del prodotto, professionalità disponibilità e attenzione alle mie esigenze. Risultato finale ottimo consiglio vivamente di affidarvi a loro. Grazie a tutti quelli che hanno collaborato per avere un risultato splendido e preciso."
+    ],
+    [
+     "Gabriella Zucchi",
+     "Personale cordiale e competente"
+    ],
+    [
+     "Club Calzature",
+     "Professionisti eccezionali e assistenza post vendita impeccabile! Ci siamo trovati veramente benissimo a partire dall'acquisto presso lo show room, passando per la professionalità dei tecnici per le misurazioni e l'installazione. Materiali e articoli molto belli e di qualità. Consigliatissimo"
+    ],
+    [
+     "giovanna iaquinta",
+     "Ottima esperienza. Ho richiesto l'installazione di nuove porte e sono rimasta pienamente soddisfatta. Il team è stato estremamente professionale, puntuale e attento a ogni dettaglio. Il montaggio è stato eseguito a regola d'arte e hanno lasciato tutto pulito e in ordine. Consiglio questa azienda a chiunque cerchi serietà e competenza."
+    ],
+    [
+     "Morena Falcone",
+     "Professionali dalle prime fasi di scelta del prodotto fino al montaggio e al post-vendita. Sempre disponibili e veloci a risolvere eventuali imprevisti, cosa che fa una grande differenza. Nel complesso, l’esperienza con Infissi Group è stata super positiva. Grazie e complimenti a tutto il team!"
+    ],
+    [
+     "Silvia Cappelli",
+     "Pienamente soddisfatta dell’acquisto di porta blindata e zanzariere. Ditta seria e personale molto competente. Ringrazio in particolar modo Chiara, per la gentilezza e la professionalità con cui mi ha indirizzata verso la scelta dei prodotti che più si addicevano alle mie esigenze e la squadra degli installatori per la precisione e l’attenzione con cui hanno svolto il lavoro. Li consiglio!"
+    ],
+    [
+     "Carlotta Cocchi",
+     "Qualità dei prodotti ma soprattutto gentilezza, disponibilità e competenza. Dalla parte commerciale seguita da Iolanda a quella tecnica con Antonio fino all’installazione curata da Davide e colleghi. Molto soddisfatta!"
+    ]
+   ],
+   "media": "4.9",
+   "nota": "Valutazione complessiva Google 4.9 su 5, in base a 292 recensioni",
+   "link": "https://g.co/kgs/KHn26xr",
+   "tutte": "Tutte le recensioni",
+   "fondo": null
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

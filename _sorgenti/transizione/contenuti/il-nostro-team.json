@@ -1,0 +1,188 @@
+{
+ "percorso": "/il-nostro-team/",
+ "briciole": [
+  [
+   "Chi siamo",
+   "/chi-siamo/"
+  ],
+  [
+   "Il nostro team",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata",
+   "testi": [
+    "<strong>Infissi Group</strong> Il nostro team <strong>la nostra forza</strong>"
+   ],
+   "foto": {
+    "file": "/assets/img/chi-siamo/team-gruppo",
+    "alt": "Foto di gruppo del team Infissi Group davanti ai furgoni aziendali"
+   }
+  },
+  {
+   "tipo": "testo",
+   "titolo": "La forza di Infissi Group è il team.",
+   "testi": [
+    "Siamo un gruppo di professionisti con competenze specializzate in diversi settori, che si integrano alla perfezione per offrire soluzioni su misura. Ogni membro della nostra squadra porta un valore unico, creando un mix di esperienza e innovazione che fa la differenza.",
+    "Il nostro obiettivo? Realizzare progetti personalizzati che garantiscano efficienza, qualità e tranquillità ai nostri clienti. Lavoriamo per semplificare ogni fase, riducendo tempi e complessità, con un risultato impeccabile.",
+    "Abbiamo scelto i nostri partner tra le migliori aziende del settore per offrire materiali all’avanguardia e prodotti di altissima qualità. Per serramenti, infissi e soluzioni su misura, affidati a Infissi Group: la tua garanzia di eccellenza."
+   ]
+  },
+  {
+   "tipo": "persone",
+   "titolo": "Reparto Commerciale",
+   "voci": [
+    [
+     "Monika Mucha",
+     "Key Account &amp; Store Manager",
+     "monika-mucha"
+    ],
+    [
+     "Vera Begnis",
+     "Key Account &amp; Store Manager",
+     "vera-begnis"
+    ],
+    [
+     "Fabio Cannata",
+     "Business Development Manager",
+     "fabio-cannata"
+    ],
+    [
+     "Chiara Bonzi",
+     "Key Account",
+     "chiara-bonzi"
+    ],
+    [
+     "Iolanda Cancellara",
+     "Key Account",
+     "iolanda-cancellara"
+    ],
+    [
+     "Eleonora Guidotti",
+     "Key Account",
+     "eleonora-guidotti"
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "persone",
+   "titolo": "Reparto Amministrativo",
+   "voci": [
+    [
+     "Valentina Albanelli",
+     "Direzione Amministrativa",
+     "valentina-albanelli"
+    ],
+    [
+     "Claudia Bauso",
+     "Responsabile Amministrativa",
+     "claudia-bauso"
+    ],
+    [
+     "Ilaria D'Angelis",
+     "",
+     "ilaria-d-angelis"
+    ]
+   ]
+  },
+  {
+   "tipo": "persone",
+   "titolo": "Reparto Tecnico",
+   "voci": [
+    [
+     "Alessandro Bonzi",
+     "Tecnico Rilevatore",
+     "alessandro-bonzi"
+    ],
+    [
+     "Antonio Loparco",
+     "Tecnico Rilevatore – Responsabile di posa",
+     "antonio-loparco"
+    ],
+    [
+     "Viorel Munteanu",
+     "Tecnico Rilevatore – Responsabile di posa – Responsabile di magazzino",
+     "viorel-munteanu"
+    ],
+    [
+     "Alexandru Pisaroglu",
+     "Posatore Senior",
+     "alexandru-pisaroglu"
+    ],
+    [
+     "Alexei Roman",
+     "Posatore Senior",
+     "alexei-roman"
+    ],
+    [
+     "Davide Siliberti",
+     "Posatore Senior",
+     "davide-siliberti"
+    ],
+    [
+     "Sonomou Mohamed",
+     "Posatore Senior",
+     "sonomou-mohamed"
+    ],
+    [
+     "Petru Starciuc",
+     "Posatore Senior",
+     "petru-starciuc"
+    ],
+    [
+     "Zaman Zahir",
+     "Posatore Junior",
+     "zaman-zahir"
+    ],
+    [
+     "Khan Salman",
+     "Posatore Senior",
+     "khan-salman"
+    ],
+    [
+     "Ion Comerzan",
+     "Posatore Senior",
+     "ion-comerzan"
+    ],
+    [
+     "Mihail Postolachi",
+     "Posatore",
+     "mihail-postolachi"
+    ],
+    [
+     "Ion Olaru",
+     "Posatore",
+     "ion-olaru"
+    ],
+    [
+     "Sarr Abib",
+     "Posatore Junior",
+     "sarr-abib"
+    ],
+    [
+     "Mohamed Coulibaly",
+     "Posatore Junior",
+     "mohamed-coulibaly"
+    ],
+    [
+     "Alexandru Starciuc",
+     "Posatore Senior",
+     "alexandru-starciuc"
+    ]
+   ],
+   "fondo": "calce"
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

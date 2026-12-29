@@ -3,6 +3,7 @@ Testata, menu, footer, preventivatore e cookie stanno in parti/inizio.html e par
 """
 import json
 import re
+import unicodedata
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -98,7 +99,7 @@ def testo(b, d, i):
     sinistra = [f'<p>{" ".join(f"<span class=" + chr(34) + "tag" + chr(34) + f">{e}</span>" for e in etichette)}</p>' if etichette else "", f'<h2{"" if b.get("foto") or b.get("etichetta") else " class=" + chr(34) + "attach" + chr(34)} id="s{i}">{b["titolo"]}</h2>',
                 f'<div class="model__media">{foto(b["foto"], "colonna")}</div>' if b.get("foto") else ""]
     punti = f'<ul class="feats">{"".join(f"<li>{p}</li>" for p in b["punti"])}</ul>' if b.get("punti") else ""
-    destra = "\n        ".join(x for x in (f'<h3>{b["sottotitolo"]}</h3>' if b.get("sottotitolo") else "", testi(b), punti, azioni(b)) if x)
+    destra = "\n        ".join(x for x in (f'<h3>{b["sottotitolo"]}</h3>' if b.get("sottotitolo") else "", video(b) if b.get("video") else "", testi(b), punti, azioni(b)) if x)
     return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
     <div class="container grid split">
       <div class="split__a stack">
@@ -217,25 +218,27 @@ def riga_articolo(s, sopra=""):
     return f'<p class="news__meta">{voci} <time datetime="{g}">{int(giorno)} {MESI[int(m) - 1]} {a}</time></p>'
 
 
-def scheda_articolo(d, livello, estratto):
+def scheda_articolo(d, livello, estratto, riga=True):
+    """Il titolo è quello della pagina, o "nome" quando negli elenchi del WordPress era diverso. estratto: True per le prime righe dell'articolo, oppure il testo da scrivere."""
     s = d["scheda"]
     c = s["copertina"]
     if list((RADICE / c["file"].lstrip("/")).parent.glob(Path(c["file"]).name + "-scheda-*.webp")): c = {**c, "file": c["file"] + "-scheda"}   # ritaglio per le schede
     return f'''<article class="news__item" data-cat="{" ".join(s["categorie"])}">
           <div class="news__media">{foto(c, "news")}</div>
-          {riga_articolo(s, ' style="position:relative;z-index:1"')}
-          <{livello} class="news__title"><a class="news__link" href="{quote(d["percorso"])}">{d["briciole"][-1][0]}</a></{livello}>
-          {f"<p>{s['estratto']}</p>" if estratto else ""}
+          {riga_articolo(s, ' style="position:relative;z-index:1"') if riga else ""}
+          <{livello} class="news__title"><a class="news__link" href="{quote(d["percorso"])}">{s.get("nome", d["briciole"][-1][0])}</a></{livello}>
+          {f"<p>{s['estratto'] if estratto is True else estratto}</p>" if estratto else ""}
         </article>'''
 
 
 def schede(b, d, i):
-    """Schede di articoli. "voci": lista di percorsi, oppure "tutte". "filtro": bottoni per categoria. "estratti": con le prime righe."""
+    """Schede di articoli. "voci": lista di percorsi, oppure "tutte". "filtro": bottoni per categoria. "estratti": con le prime righe,
+    oppure la lista dei testi da usare, e allora niente data e categorie."""
     elenco = articoli()
     scelti = list(elenco.values()) if b["voci"] == "tutte" else [elenco[p] for p in b["voci"]]
-    livello = "h2" if not b.get("titolo") else "h3"
+    livello, propri = "h2" if not b.get("titolo") else "h3", b.get("estratti")
     griglia = f'''<div class="news">
-        {(chr(10) + " " * 8).join(scheda_articolo(x, livello, b.get("estratti")) for x in scelti)}
+        {(chr(10) + " " * 8).join(scheda_articolo(x, livello, e, riga=not isinstance(propri, list)) for x, e in zip(scelti, propri if isinstance(propri, list) else [propri] * len(scelti)))}
       </div>'''
     voci = {"tutte": "Tutte", **{k: v for k, v in CATEGORIE.items() if k != "senza-categoria"}}
     filtro = '<fieldset class="news-filter"><legend>Filtra per categoria</legend>' + "".join(
@@ -250,6 +253,17 @@ def schede(b, d, i):
       {testa}
       {filtro}
       {griglia}
+    </div>
+  </section>'''
+
+
+def recenti(b, d, i):
+    """Gli articoli più recenti in elenco, sotto le categorie e i tag. "voci": quanti."""
+    voci = "".join(f'<li><h3><a class="text-link" href="{quote(a["percorso"])}">{a["scheda"].get("nome", a["briciole"][-1][0])}</a></h3><p>{a["scheda"]["estratto"]}</p></li>' for a in list(articoli().values())[:b["voci"]])
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container grid bonus">
+      <div class="bonus__head stack"><h2 id="s{i}">{b["titolo"]}</h2></div>
+      <ul class="rows bonus__list">{voci}</ul>
     </div>
   </section>'''
 
@@ -290,8 +304,217 @@ def articolo(b, d, i):
   </article>'''
 
 
+def leggi_parte(nome): return (QUI / "parti" / nome).read_text(encoding="utf8").strip()
+
+
+def video(b):
+    """Video YouTube: finché non si preme il bottone si vede solo la foto. {"id", "nome", "foto"}"""
+    v = b["video"]
+    return f'''<div class="video" data-video="{v["id"]}" data-video-title="Video: {attr(v["nome"])}">
+          {foto(v["foto"], "colonna")}
+          <a class="video__play" href="https://www.youtube.com/watch?v={v["id"]}" aria-label="Guarda il video {attr(v["nome"])}"><span class="video__btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg></span></a>
+        </div>'''
+
+
+def testa_sezione(b, i, attacco=True):
+    return f'''<div class="section-head">
+        <h2{' class="attach"' if attacco else ""} id="s{i}">{b["titolo"]}</h2>
+        {testi(b)}
+      </div>'''
+
+
+def numeri(b, d, i):
+    """"voci": [[numero, etichetta]]"""
+    voci = "".join(f'<li class="fact"><span class="fact__num">{n}</span> <span class="fact__label">{t}</span></li>' for n, t in b["voci"])
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container">
+      {testa_sezione(b, i)}
+      <ul class="facts">{voci}</ul>
+    </div>
+  </section>'''
+
+
+ATTESTATI = {   # immagine piccola, ingrandimento, testo alternativo, scala
+    "iso": ("/assets/img/partner/iso-9001-2015-240.webp", "/assets/img/certificazioni/iso-9001-2015-zoom-v2.webp", "Certificazione ISO 9001:2015", 1),
+    "crescita": ("/assets/img/certificazioni/campione-crescita-2027-240.webp", "/assets/img/certificazioni/campione-crescita-2027-zoom.webp", "Campione della Crescita, La Repubblica Affari&Finanza e Istituto Tedesco Qualità ITQF", 1.24),
+    "cribis": ("/assets/img/certificazioni/cribis-prime-company-80.webp", "/assets/img/certificazioni/cribis-prime-company-attestato-694.webp", "Attestato CRIBIS Prime Company di Infissi Group Bologna", 0.56),
+    "soa": ("/assets/img/certificazioni/soa-ic-240.webp", "/assets/img/certificazioni/soa-ic-zoom-v2.webp", "Attestazione SOA", 1.14),
+}
+
+
+def attestati(b, d, i):
+    """"voci": [[titolo, testo, chiave in ATTESTATI o None]]. Vuole pagina-azienda.css."""
+    def voce(t, x, k):
+        if not k: return f"<li><h3>{t}</h3><p>{x}</p></li>"
+        img, grande, alt, scala = ATTESTATI[k]
+        w, h = Image.open(RADICE / img.lstrip("/")).size
+        return (f'<li><h3>{t}</h3><p>{x}</p><a class="zoomable" href="{grande}" data-lightbox data-caption="{attr(alt)}">'
+                f'<img style="--k: {scala}" class="cert-badge" src="{img}" width="{w}" height="{h}" alt="{attr(alt)}" loading="lazy" decoding="async"></a></li>')
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container grid bonus">
+      <div class="bonus__head stack">
+        <h2 id="s{i}">{b["titolo"]}</h2>
+        {testi(b, primo_grande=False)}
+      </div>
+      <ul class="rows bonus__list">
+        {(chr(10) + " " * 8).join(voce(*v) for v in b["voci"])}
+      </ul>
+    </div>
+  </section>
+  {leggi_parte("ingrandimento.html")}'''
+
+
+def righe(b, d, i):
+    """Elenco a righe: "voci": [[titolo, testo]]. "livello": h3 oppure p quando i titoli non erano titoletti."""
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container grid bonus">
+      <div class="bonus__head stack">
+        <h2{"" if b.get("foto") else ' class="attach"'} id="s{i}">{b["titolo"]}</h2>
+        {testi(b, primo_grande=False)}
+        {f'<div class="model__media">{foto(b["foto"], "colonna")}</div>' if b.get("foto") else ""}
+        {azioni(b)}
+      </div>
+      <ul class="rows bonus__list">
+        {(chr(10) + " " * 8).join(f"<li><h3>{t}</h3><p>{x}</p></li>" for t, x in b["voci"])}
+      </ul>
+    </div>
+  </section>'''
+
+
+def persone(b, d, i):
+    """"voci": [[nome, ruolo, file in assets/img/team senza .webp]]"""
+    def voce(nome, ruolo, f):
+        w, h = Image.open(RADICE / "assets/img/team" / f"{f}.webp").size
+        return (f'<li class="person"><img class="media" src="/assets/img/team/{f}.webp" width="{w}" height="{h}" alt="Ritratto di {attr(nome)}" loading="lazy" decoding="async">'
+                f'<h3 class="person__name">{nome}</h3>{f"<p class=" + chr(34) + "person__role" + chr(34) + f">{ruolo}</p>" if ruolo else ""}</li>')
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container">
+      {testa_sezione(b, i, attacco=False)}
+      <ul class="people">
+        {(chr(10) + " " * 8).join(voce(*v) for v in b["voci"])}
+      </ul>
+    </div>
+  </section>'''
+
+
+def muro(b, d, i):
+    """Tante foto a colonne, ciascuna con le sue proporzioni. "griglia": tutte uguali (vuole pagina-castenaso.css o pagina-casalecchio.css). "fila": loghi affiancati."""
+    voci = (chr(10) + " " * 8).join(f"<li>{foto(f, 'galleria')}</li>" for f in b["foto"])
+    forma = "loghi" if b.get("fila") else "masonry masonry--griglia" if b.get("griglia") else "masonry"
+    testa = testa_sezione(b, i) if b.get("titolo") else ""
+    etichetta = f'aria-labelledby="s{i}"' if b.get("titolo") else f'aria-label="{attr(b["nome"])}"'
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" {etichetta}>
+    <div class="container">
+      {testa}
+      <ul class="{forma}">
+        {voci}
+      </ul>
+      {azioni(b, stile=SOTTO)}
+    </div>
+  </section>'''
+
+
+def partner(b, d, i):
+    """Tutti i marchi trattati, dal file parti/marchi.json."""
+    voci = "".join(f'<li class="partner"><img src="{m["file"]}" width="{m["larghezza"]}" height="{m["altezza"]}" alt="{attr(m["nome"])}" loading="lazy" decoding="async"></li>'
+                   for k, m in MARCHI.items() if not k.startswith(("iso", "ift")))
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container">
+      {testa_sezione(b, i)}
+      <ul class="partners">{voci}</ul>
+    </div>
+  </section>'''
+
+
+def dati(voci): return '<dl class="sede__info">' + "".join(f"<div><dt>{t}</dt><dd>{x}</dd></div>" for t, x in voci) + "</dl>"
+
+
+def recapiti(b, d, i):
+    """Titolo e bottoni a sinistra, dati a destra: "voci": [[etichetta, testo]]. "visita": sede per il modulo di appuntamento."""
+    visita = f'<a class="btn btn--primary" href="{CONTATTI}" data-visit="{b["visita"]}">Fissa un appuntamento</a>' if b.get("visita") else ""
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container grid split">
+      <div class="split__a stack">
+        <h2 class="attach" id="s{i}">{b["titolo"]}</h2>
+        {testi(b)}
+        <div class="actions">{visita}{bottone(b, "btn--secondary" if visita else "btn--primary")}{"".join(f'<a class="link" href="{attr(h)}">{t}</a>' for t, h in b.get("collegamenti", []))}</div>
+      </div>
+      <div class="split__b">
+        {dati(b["voci"])}
+      </div>
+    </div>
+  </section>'''
+
+
+def sedi(b, d, i):
+    """Le sedi con foto: "voci": [{"nome", "link", "foto", "dati": [[etichetta, testo]], "visita"}]"""
+    def sede(v):
+        nome = f'<a class="text-link" href="{v["link"]}">{v["nome"]}</a>' if v.get("link") else v["nome"]
+        return f'''<article class="sede">
+        <div class="sede__media">{foto(v["foto"], "colonna")}</div>
+        <h3 class="sede__name">{nome}</h3>
+        {dati(v["dati"])}
+        <div class="actions"><a class="btn btn--secondary" href="{v.get("link", CONTATTI)}" data-visit="{v["visita"]}">Fissa un appuntamento</a></div>
+      </article>'''
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" aria-labelledby="s{i}">
+    <div class="container grid sedi">
+      <div class="sedi__head stack">
+        <h2 class="attach" id="s{i}">{b["titolo"]}</h2>
+        {testi(b, primo_grande=False)}
+        {dati(b["dati"]) if b.get("dati") else ""}
+      </div>
+      {(chr(10) + " " * 6).join(sede(v) for v in b["voci"])}
+    </div>
+  </section>'''
+
+
+def modulo(b, d, i):
+    """Modulo di parti/modulo-NOME.html: "modulo" è il nome, contatti o candidature."""
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" id="modulo" aria-labelledby="s{i}">
+    <div class="container grid split">
+      <div class="split__a stack">
+        <h2 id="s{i}">{b["titolo"]}</h2>
+        {testi(b)}
+        {dati(b["dati"]) if b.get("dati") else ""}
+      </div>
+      <div class="split__b">
+        {leggi_parte(f'modulo-{b["modulo"]}.html')}
+      </div>
+    </div>
+  </section>'''
+
+
+def ancora(t): return re.sub(r"[^a-z]+", "-", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()).strip("-")
+
+
+def indice(b, d, i):
+    """Collegamenti rapidi alle sezioni di domande della pagina."""
+    voci = "".join(f'<li><a href="#{ancora(x["titolo"])}">{x["titolo"]}</a></li>' for x in d["blocchi"] if x["tipo"] == "domande")
+    return f'''  <nav class="section section--flush" aria-label="Argomenti">
+    <div class="container"><ul class="faq-index">{voci}</ul></div>
+  </nav>'''
+
+
+def domande(b, d, i):
+    """"voci": [[domanda, [paragrafi]]]: le risposte sono sempre nell'HTML. Vuole pagina-faq.css."""
+    freccia = '<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>'
+    voci = (chr(10) + " " * 8).join(f'<li><details><summary>{q}{freccia}</summary><div class="faq__a">{"".join(f"<p>{p}</p>" for p in r)}</div></details></li>' for q, r in b["voci"])
+    return f'''  <section class="{SFONDI[b.get("fondo")]}" id="{ancora(b["titolo"])}" aria-labelledby="s{i}">
+    <div class="container grid bonus">
+      <div class="bonus__head stack">
+        <h2 id="s{i}">{b["titolo"]}</h2>
+      </div>
+      <ul class="faq">
+        {voci}
+      </ul>
+    </div>
+  </section>'''
+
+
 NOMI_TAG = json.loads((QUI / "dati" / "tag.json").read_text(encoding="utf8"))
-BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito, "schede": schede, "articolo": articolo}
+BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito, "schede": schede, "articolo": articolo,
+           "recenti": recenti, "numeri": numeri, "attestati": attestati, "righe": righe, "persone": persone, "muro": muro, "partner": partner, "recapiti": recapiti, "sedi": sedi, "modulo": modulo,
+           "indice": indice, "domande": domande}
 
 
 def dati_strutturati(d):
@@ -307,6 +530,10 @@ def dati_strutturati(d):
         grafo[1] = {"@type": "BlogPosting", "@id": url + "#articolo", "url": url, "headline": d["h1"], "description": d["descrizione"], "datePublished": s["pubblicato"], "dateModified": s["modificato"],
                     "inLanguage": "it", "image": SITO + anteprima(d), "articleSection": [CATEGORIE[c] for c in s["categorie"]],
                     "author": {"@id": SITO + "/#organizzazione"}, "publisher": {"@id": SITO + "/#organizzazione"}, "isPartOf": {"@id": SITO + "/#sito"}}
+    if faq := [v for b in d["blocchi"] if b["tipo"] == "domande" for v in b["voci"]]:
+        nudo = lambda t: re.sub("<[^>]*>", "", t)
+        grafo.append({"@type": "FAQPage", "@id": url + "#domande", "mainEntity": [
+            {"@type": "Question", "name": nudo(q), "acceptedAnswer": {"@type": "Answer", "text": " ".join(map(nudo, r))}} for q, r in faq]})
     return json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
