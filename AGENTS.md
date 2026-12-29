@@ -69,6 +69,7 @@ Analisi del 29 dicembre 2026 sulle 134 pagine nella sitemap del WordPress: 54 pa
 
 - `/finestre-in-alluminio/`: titolo e descrizione parlano di finestre in legno.
 - `/porte-linvisibile/`: titolo e descrizione di Bertolotto, uguali a `/porte/`.
+- `/porte/` e `/porte-lualdi/`: contenuti invertiti. La prima ha titolo Bertolotto e presenta Lualdi, la seconda il contrario.
 - `/tende-darredo/`: titolo e descrizione uguali a `/tende-tecniche-bologna/`.
 - 64 pagine senza descrizione (archivi compresi), 21 con più di 160 caratteri.
 - 75 pagine con più di un H1.
@@ -86,16 +87,18 @@ La gradualità non è richiesta da Google: serve a capire quale modifica ha caus
 
 ### Transizione 1: cosa fare
 
+Il piano operativo, con compiti, controlli e correzioni ammesse, è in [`_sorgenti/transizione/PIANO.md`](_sorgenti/transizione/PIANO.md). In breve:
+
 - [x] Commit del lavoro e creazione di `transizione-1`
-- [ ] Riportare ogni pagina all'indirizzo che ha sul WordPress (tabella al punto 7), con link interni, canonical e sitemap aggiornati
-- [ ] Riprendere dal WordPress titolo, descrizione, H1 e testi
-- [ ] Creare con la nuova grafica le pagine che nella v1 mancano, articoli compresi
-- [ ] Correggere solo gli errori del punto 5: titoli sbagliati o doppi, descrizioni mancanti, H1 multipli
-- [ ] Togliere da `.htaccess` i rinvii che coprono indirizzi vivi sul WordPress: `/prodotti/`, `/sicurezza/`, `/chi-siamo/`, `/cabine-armadio/`
-- [ ] Tenere fuori da menu, sitemap e indice `/en/` e le pagine non ancora previste
-- [ ] Decidere cosa fare di tag, categorie e autori in base al traffico
-- [ ] Controllare gli indirizzi delle foto in `/wp-content/uploads/` che ricevono visite da Google Immagini
-- [ ] Provare tutto sul dominio temporaneo, poi pubblicare su infissigroup.com
+- [ ] 1. Fotografare il sito attuale
+- [ ] 2. Scrivere il controllo automatico che confronta nuovo e vecchio
+- [ ] 3. Generatore e pagina campione, da approvare
+- [ ] 4. Pagine prodotto (30)
+- [ ] 5. Azienda, servizi, showroom, eventi (22)
+- [ ] 6. Home
+- [ ] 7. News, categorie e tag (77)
+- [ ] 8. Indirizzi, rinvii e pulizia
+- [ ] 9. Prova generale e pacchetto
 
 ### Transizione 2: titoli proposti
 
@@ -124,8 +127,8 @@ Serve per sapere da quale pagina della v1 prendere la grafica. Se un giorno si a
 | `/finestre-in-legno/` | `/finestre/legno/` |
 | `/finestre-in-legno-alluminio/` | `/finestre/legno-alluminio/` |
 | `/finestre-effetto-legno/` | **manca** |
-| `/porte/` | `/porte/`, con parte dei testi in `/porte/bertolotto/` |
-| `/porte-lualdi/` | `/porte/lualdi/` |
+| `/porte/` (titolo Bertolotto, contenuto Lualdi) | `/porte/bertolotto/` |
+| `/porte-lualdi/` (titolo Lualdi, contenuto Bertolotto) | `/porte/lualdi/` |
 | `/porte-linvisibile/` | `/porte/linvisibile/` |
 | `/blindati/` | `/porte/` * |
 | `/blindati-dierre/` | `/porte/blindati-dierre/` |
@@ -185,9 +188,10 @@ Serve per sapere da quale pagina della v1 prendere la grafica. Se un giorno si a
 - Prima un dominio temporaneo su Hostinger, poi il trasferimento di infissigroup.com.
 - La prenotazione degli incontri per i professionisti resta com'è, per ora.
 - Tutti i moduli inviano a `info@wonder-web.it`.
+- La transizione 1 mantiene indirizzi, titoli, descrizioni, H1, testi e link del WordPress; cambia la grafica. Le sole eccezioni sono elencate nel piano.
 
 **Aperte**
-- Tenere per sempre gli indirizzi del WordPress? È la proposta: evita la modifica più rischiosa.
+- Tenere gli indirizzi del WordPress anche nel definitivo? È la proposta: evita la modifica più rischiosa.
 - Zanzariere, inferriate, tapparelle, veneziane e finestre effetto legno sono ancora in vendita? Se sì, le pagine restano anche nel definitivo.
 - H1 della home nella versione definitiva.
 - Serve una transizione 2 separata, o bastano aggiornamenti a gruppi sullo stesso branch?
@@ -217,6 +221,7 @@ Serve per sapere da quale pagina della v1 prendere la grafica. Se un giorno si a
 | `api/` | PHP dei moduli, newsletter e area riservata (`api/area/`) |
 | `_sorgenti/` | Generatori, dati e documenti: mai online |
 | `_sorgenti/realizzazioni/progetti.json` | Dati delle realizzazioni |
+| `_sorgenti/transizione/PIANO.md` | Piano operativo della transizione 1 |
 | `_sorgenti/hostinger/GUIDA.md` | Pubblicazione passo per passo |
 | `_sorgenti/IMMAGINI.md` | Regole per le foto |
 
