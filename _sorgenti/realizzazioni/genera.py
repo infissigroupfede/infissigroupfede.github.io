@@ -18,6 +18,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import tipografia  # noqa: E402  (_sorgenti/tipografia.py)
 ROOT = HERE.parents[1]
+if not (ROOT / "en/projects/index.html").exists():
+    sys.exit("In questo branch /realizzazioni/ la scrive _sorgenti/transizione/genera.py: questo script vale per la bozza finale.")
 SITE = "https://infissigroup.com"
 IMG_DIR = ROOT / "assets/img/realizzazioni"
 

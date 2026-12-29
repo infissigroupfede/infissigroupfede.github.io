@@ -152,7 +152,7 @@ Pagine senza equivalente nella bozza, da comporre con i componenti esistenti e l
 - [x] Generare `/finestre-in-pvc/`. `confronta.py /finestre-in-pvc/` deve dare 0 errori.
 - [x] Controllo visivo a 375, 768, 1280 e 1600 px, e senza JavaScript.
 - [x] Commit.
-- [ ] **Fermarsi: mostrare la pagina e aspettare l'ok sulla grafica prima di produrre le altre.**
+- [x] **Fermarsi: mostrare la pagina e aspettare l'ok sulla grafica prima di produrre le altre.** Il 29 dicembre 2026 è stato chiesto di procedere con tutte le pagine e di rivedere la grafica alla fine.
 
 ## Compito 4: le 30 pagine prodotto
 
@@ -165,10 +165,10 @@ Esterni: `/infissi-per-esterno/`, `/pergole-vetrate-bologna/`, `/tende-da-sole/`
 Arredo: `/cabine-armadio/`, `/scale-darredo/`, `/superfici-e-applicazioni/`, `/tende-darredo/`
 Riepilogo: `/prodotti/`
 
-- [ ] Scaricare in WebP (qualità 82, larghezze 768 e 1536) le foto delle pagine senza equivalente e quelle degli articoli mancanti, in `assets/img/transizione/`. Copiare il PDF del regolamento Celebration Days in `assets/documenti/`.
-- [ ] Prova `test_scambio`: il testo di `/porte/` contiene "Bertolotto" e non la presentazione di Lualdi, `/porte-lualdi/` il contrario.
-- [ ] Scrivere i contenuti un gruppo alla volta. Dopo ogni gruppo: `confronta.py` con 0 errori sulle sue pagine, poi commit.
-- [ ] Aggiungere un link in evidenza alle pagine che oggi non sono nel menu: `/zanzariere/`, `/inferriate/`, `/tapparelle-veneziane-bologna/`, `/finestre-effetto-legno/`, `/blindati/`, `/sicurezza/`, `/infissi-per-esterno/`, `/sistemi-oscuranti-per-finestre-bologna/`. Vanno nel footer, colonna "Prodotti".
+- [x] Scaricare in WebP (qualità 82, larghezze 768 e 1536) le foto delle pagine senza equivalente e quelle degli articoli mancanti, in `assets/img/transizione/`. Copiare il PDF del regolamento Celebration Days in `assets/documenti/`.
+- [x] Prova `test_scambio`: il testo di `/porte/` contiene "Bertolotto" e non la presentazione di Lualdi, `/porte-lualdi/` il contrario.
+- [x] Scrivere i contenuti un gruppo alla volta. Dopo ogni gruppo: `confronta.py` con 0 errori sulle sue pagine, poi commit.
+- [x] Aggiungere un link in evidenza alle pagine che oggi non sono nel menu: `/zanzariere/`, `/inferriate/`, `/tapparelle-veneziane-bologna/`, `/finestre-effetto-legno/`, `/blindati/`, `/sicurezza/`, `/infissi-per-esterno/`, `/sistemi-oscuranti-per-finestre-bologna/`. Vanno nel footer, colonna "Prodotti".
 
 ## Compito 5: azienda, servizi, showroom, eventi
 
@@ -176,36 +176,36 @@ Riepilogo: `/prodotti/`
 
 `/chi-siamo/`, `/i-nostri-plus/`, `/il-nostro-team/`, `/servizi-bonus/`, `/detrazioni-fiscali/`, `/finanziamenti/`, `/posa-certificata/`, `/comunicazione/`, `/infissi-group-per-lo-sport/`, `/infissi-group-per-il-sociale/`, `/infissi-group-adv/`, `/realizzazioni/`, `/infissi-group-inliving/`, `/infissi-group-outdoor/`, `/faq/`, `/lavora-con-noi/`, `/contatti/`, `/infissi-castenaso-bologna/`, `/infissi-casalecchio-bologna/`, `/infissi-group-a-casalecchio/`, `/celebration-days/`, `/fragilita-solidarieta-comunita/`
 
-- [ ] FAQ: tutte le domande in `<details>`, risposte nell'HTML.
-- [ ] Realizzazioni, InLiving e Outdoor: gallerie di foto senza link alle schede dei progetti e senza testimonianze.
-- [ ] Moduli: contatti e showroom su `/api/`, candidature su `/api/candidature.php`. Eventi senza modulo.
-- [ ] `confronta.py` con 0 errori su tutte e 22. Commit.
+- [x] FAQ: tutte le domande in `<details>`, risposte nell'HTML.
+- [x] Realizzazioni, InLiving e Outdoor: gallerie di foto senza link alle schede dei progetti e senza testimonianze.
+- [x] Moduli: contatti e showroom su `/api/`, candidature su `/api/candidature.php`. Eventi senza modulo.
+- [x] `confronta.py` con 0 errori su tutte e 22. Commit.
 
 ## Compito 6: home
 
 **File:** `contenuti/home.json`; usa `assets/pagina-home.css`.
 
-- [ ] H1 "Infissi Bologna", come oggi. "Il design incontra la tua casa" resta come frase grande sopra, non come titolo HTML.
-- [ ] Mantenere testi e ordine degli argomenti: finestre, porte, outdoor, zanzariere, sicurezza, linea prodotti, perché sceglierci, recensioni. I testi ripetuti dai caroselli compaiono una volta.
-- [ ] Recensioni: solo quelle già pubblicate oggi, con le stesse parole.
-- [ ] `confronta.py /` con 0 errori e controllo visivo alle 4 larghezze. Commit.
+- [x] H1 "Infissi Bologna", come oggi. "Il design incontra la tua casa" resta come frase grande sopra, non come titolo HTML.
+- [x] Mantenere testi e ordine degli argomenti: finestre, porte, outdoor, zanzariere, sicurezza, linea prodotti, perché sceglierci, recensioni. I testi ripetuti dai caroselli compaiono una volta.
+- [x] Recensioni: solo quelle già pubblicate oggi, con le stesse parole.
+- [x] `confronta.py /` con 0 errori e controllo visivo alle 4 larghezze. Commit.
 
 ## Compito 7: news, categorie e tag
 
 **File:** `contenuti/articoli/*.json` generati da `scarica.py`, poi rivisti.
 
-- [ ] Prova `test_descrizione`: la descrizione automatica non supera 155 caratteri e non taglia una parola a metà.
-- [ ] 50 articoli all'indirizzo di oggi, senza `/news/`, con date originali. Correlati come H3.
-- [ ] `/news-social/` con tutti gli articoli in una sola pagina. 7 categorie e 19 tag generati dai dati, con gli stessi titoli di oggi.
-- [ ] Rileggere una per una le 27 descrizioni automatiche.
-- [ ] `confronta.py` con 0 errori su 77 pagine (per categorie e tag la soglia sul testo vale sui titoli degli articoli elencati). Commit.
+- [x] Prova `test_descrizione`: la descrizione automatica non supera 155 caratteri e non taglia una parola a metà.
+- [x] 50 articoli all'indirizzo di oggi, senza `/news/`, con date originali. Correlati come H3.
+- [x] `/news-social/` con tutti gli articoli in una sola pagina. 7 categorie e 19 tag generati dai dati, con gli stessi titoli di oggi.
+- [x] Rileggere una per una le 27 descrizioni automatiche.
+- [x] `confronta.py` con 0 errori su 77 pagine (per categorie e tag la soglia sul testo vale sui titoli degli articoli elencati). Commit.
 
 ## Compito 8: indirizzi, rinvii e pulizia
 
 **File:** modificare `.htaccess`, `_sorgenti/sitemap.py`, `sitemap.xml`, `404.html`; togliere le pagine della bozza che non servono qui.
 
-- [ ] Togliere dal branch `en/`, `finestre/`, `outdoor/`, `oscuramento/`, `arredo-design/`, `bonus-servizi/`, `news/`, `preventivo/`, `persiane/`, `tende/` e le sottopagine di `porte/`, `chi-siamo/`, `contatti/`, `comunicazione/`, `realizzazioni/`, `sicurezza/`.
-- [ ] Togliere da `.htaccess` i 32 rinvii della bozza e mettere questi:
+- [x] Togliere dal branch `en/`, `finestre/`, `outdoor/`, `oscuramento/`, `arredo-design/`, `bonus-servizi/`, `news/`, `preventivo/`, `persiane/`, `tende/` e le sottopagine di `porte/`, `chi-siamo/`, `contatti/`, `comunicazione/`, `realizzazioni/`, `sicurezza/`.
+- [x] Togliere da `.htaccess` i 32 rinvii della bozza e mettere questi:
 
 | Da | A |
 |---|---|
@@ -218,18 +218,18 @@ Riepilogo: `/prodotti/`
 | `/preventivo/` | `/contatti/` |
 | `/sitemap_index.xml` | `/sitemap.xml` |
 
-- [ ] Foto in `/wp-content/uploads/`: 301 verso la stessa foto nel sito nuovo, dove esiste. Le altre rispondono 404.
-- [ ] Sitemap con le 130 pagine più le legali. Area riservata esclusa e in `noindex`.
-- [ ] `git grep -nE '"/(en|finestre|news|preventivo)/' -- '*.html' '*.js' '*.php'` non trova link a pagine tolte.
-- [ ] Commit.
+- [x] Foto in `/wp-content/uploads/`: 301 verso la stessa foto nel sito nuovo, dove esiste. Le altre rispondono 404.
+- [x] Sitemap con le 130 pagine più le legali. Area riservata esclusa e in `noindex`.
+- [x] `git grep -nE '"/(en|finestre|news|preventivo)/' -- '*.html' '*.js' '*.php'` non trova link a pagine tolte.
+- [x] Commit.
 
 ## Compito 9: prova generale
 
-- [ ] `python3 _sorgenti/transizione/test_transizione.py` e `confronta.py`: tutto verde.
-- [ ] Replica locale con Apache, PHP e MySQL: i 134 indirizzi di oggi danno 200, o un solo 301 verso una pagina 200 (solo i 4 autori). Nessuna catena di rinvii.
-- [ ] Nessun link, foto o ancora rotti. Moduli e area riservata provati con invio.
-- [ ] Rigenerare lo zip e aggiornare AGENTS.md e [GUIDA.md](../hostinger/GUIDA.md).
-- [ ] Commit.
+- [x] `python3 _sorgenti/transizione/test_transizione.py` e `confronta.py`: tutto verde.
+- [x] Replica locale con Apache, PHP e MySQL: i 134 indirizzi di oggi danno 200, o un solo 301 verso una pagina 200 (solo i 4 autori). Nessuna catena di rinvii.
+- [x] Nessun link, foto o ancora rotti. Moduli e area riservata provati con invio. Fatto a 390, 768 e 1280 px, con un finto server email.
+- [x] Rigenerare lo zip e aggiornare AGENTS.md e [GUIDA.md](../hostinger/GUIDA.md).
+- [x] Commit.
 
 ---
 

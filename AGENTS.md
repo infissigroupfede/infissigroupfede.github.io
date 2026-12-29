@@ -18,7 +18,7 @@ Il passaggio è graduale, in circa 3 mesi: si parte da un sito di transizione vi
 | Sito attuale | infissigroup.com (WordPress) | Quello che Google conosce oggi | Online, da conservare con un backup |
 | `main` | GitHub, pubblicato con GitHub Pages | Testi e immagini **definitivi** | **Non si tocca** |
 | `sito-bozza-finale` | branch locale (prima si chiamava `sito-v1`) | `main` reso pronto per Hostinger, stessi testi e immagini | Pronto, da sistemare dopo le transizioni |
-| `transizione-1` | branch locale, nato da `sito-bozza-finale` | Nuova grafica con indirizzi, titoli, H1 e testi del WordPress | In corso |
+| `transizione-1` | branch locale, nato da `sito-bozza-finale` | Nuova grafica con indirizzi, titoli, H1 e testi del WordPress | Completo in locale, da rivedere e provare su Hostinger |
 | `transizione-2` | branch da creare, se serve | Titoli e testi aggiornati a gruppi | Da fare |
 
 Non serve un secondo repo.
@@ -92,13 +92,19 @@ Il piano operativo, con compiti, controlli e correzioni ammesse, è in [`_sorgen
 - [x] Commit del lavoro e creazione di `transizione-1`
 - [x] 1. Fotografare il sito attuale
 - [x] 2. Scrivere il controllo automatico che confronta nuovo e vecchio
-- [ ] 3. Generatore e pagina campione `/finestre-in-pvc/`: fatti, grafica da approvare
-- [ ] 4. Pagine prodotto (30)
-- [ ] 5. Azienda, servizi, showroom, eventi (22)
-- [ ] 6. Home
-- [ ] 7. News, categorie e tag (77)
-- [ ] 8. Indirizzi, rinvii e pulizia
-- [ ] 9. Prova generale e pacchetto
+- [x] 3. Generatore e pagina campione `/finestre-in-pvc/`
+- [x] 4. Pagine prodotto (30)
+- [x] 5. Azienda, servizi, showroom, eventi (22)
+- [x] 6. Home
+- [x] 7. News, categorie e tag (77)
+- [x] 8. Indirizzi, rinvii e pulizia
+- [x] 9. Prova generale e pacchetto
+- [ ] Revisione della grafica e dei contenuti
+- [ ] Prova su Hostinger con dominio temporaneo, database e casella email veri
+
+**Esito della prova locale (29 dicembre 2026)**: 130 pagine su 130 superano `confronta.py`. Dei 134 indirizzi di oggi 130 rispondono 200 e i 4 autori fanno un solo 301. 173 foto di `/wp-content/uploads/` rimandano alla copia nuova, le altre danno 404. Moduli, newsletter e area riservata funzionano con un finto server email.
+
+**Cosa resta fuori da questo branch**, ma c'è in `sito-bozza-finale`: versione inglese, 13 pagine sotto `/realizzazioni/` (11 schede di progetto con testimonianze e le due linee), `/contatti/professionisti/`, gli articoli "Edilizia libera 2026" e "Finstral Studio Architect Talk", i testi riscritti delle pagine e le loro sezioni nuove.
 
 ### Transizione 2: titoli proposti
 
@@ -207,7 +213,7 @@ Serve per sapere da quale pagina della v1 prendere la grafica. Se un giorno si a
 
 ## 10. Problemi noti
 
-- `/contatti/professionisti/` (anche in inglese) è una simulazione: `DEMO_MODE` in `assets/prenota.js`. Chi prenota vede la conferma ma non parte nessuna email.
+- `/contatti/professionisti/` (solo in `sito-bozza-finale`, anche in inglese) è una simulazione: `DEMO_MODE` in `assets/prenota.js`. Chi prenota vede la conferma ma non parte nessuna email.
 - La newsletter raccoglie le iscrizioni, ma l'invio va fatto con un servizio a parte.
 - Le anteprime social puntano a infissigroup.com: sul dominio temporaneo l'immagine non si vede.
 - Al trasferimento del dominio vanno mantenuti i record MX e SPF di Google, altrimenti si ferma la posta aziendale.
@@ -222,6 +228,9 @@ Serve per sapere da quale pagina della v1 prendere la grafica. Se un giorno si a
 | `_sorgenti/` | Generatori, dati e documenti: mai online |
 | `_sorgenti/realizzazioni/progetti.json` | Dati delle realizzazioni |
 | `_sorgenti/transizione/PIANO.md` | Piano operativo della transizione 1 |
+| `_sorgenti/transizione/contenuti/` | Testi e struttura delle pagine di transizione: si modificano qui, non nell'HTML |
+| `_sorgenti/transizione/correzioni.json` | Differenze volute rispetto al WordPress, con il motivo |
+| `_sorgenti/transizione/dati/` | Fotografia del WordPress e abbinamento delle foto |
 | `_sorgenti/hostinger/GUIDA.md` | Pubblicazione passo per passo |
 | `_sorgenti/IMMAGINI.md` | Regole per le foto |
 
@@ -231,7 +240,9 @@ Dalla cartella del sito:
 python3 _sorgenti/transizione/genera.py        # scrive le pagine di transizione da contenuti/*.json
 python3 _sorgenti/transizione/confronta.py     # confronta le pagine con il sito attuale (0 errori = si può pubblicare)
 python3 _sorgenti/transizione/test_transizione.py
-python3 _sorgenti/realizzazioni/genera.py      # rigenera le realizzazioni (non modificarne l'HTML a mano)
+python3 _sorgenti/transizione/servizio.py      # menu e footer su 404, pagine legali e area riservata
+python3 _sorgenti/transizione/rinvii.py        # scrive i 301 del WordPress in .htaccess
+python3 _sorgenti/realizzazioni/genera.py      # solo su sito-bozza-finale: rigenera le realizzazioni
 python3 _sorgenti/area-riservata/genera.py     # rigenera le pagine dell'area riservata
 python3 _sorgenti/sitemap.py                   # aggiorna sitemap.xml
 python3 _sorgenti/versione.py                  # aggiorna ?v= dopo modifiche a CSS o JS

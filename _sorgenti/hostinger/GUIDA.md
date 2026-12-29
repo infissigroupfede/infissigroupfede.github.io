@@ -71,12 +71,13 @@ Se una richiesta non parte, il motivo è nel registro errori PHP (hPanel > Avanz
 
 1. In `api/config.php` cambiare `sito` in `https://infissigroup.com` e, se serve, i destinatari.
 2. Non serve toccare robots.txt: `.htaccess` sblocca i motori di ricerca solo su infissigroup.com. Controllare `https://infissigroup.com/robots.txt`.
-3. Preparare i rinvii 301 dagli indirizzi del vecchio sito WordPress **prima** di spostare il dominio: 124 dei 134 indirizzi nella sua sitemap oggi non esistono nel sito nuovo.
-4. Inviare `https://infissigroup.com/sitemap.xml` a Google Search Console.
+3. Con il pacchetto di `transizione-1` gli indirizzi sono quelli del WordPress e i pochi 301 sono già in `.htaccess`. Con quello di `sito-bozza-finale` **no**: 124 dei 134 indirizzi di oggi non esistono, quindi prima di pubblicarlo su infissigroup.com vanno preparati i rinvii.
+4. Prima di spostare il dominio: backup completo del WordPress (file e database) ed esportazione dei dati di Search Console.
+5. Inviare `https://infissigroup.com/sitemap.xml` a Google Search Console.
 
 ## Ancora da fare
 
-- **Incontri per i professionisti** (`/contatti/professionisti/`): è ancora una simulazione (`DEMO_MODE` in `assets/prenota.js`). Chi prenota vede la conferma ma non arriva nessuna email.
+- **Incontri per i professionisti** (`/contatti/professionisti/`, solo in `sito-bozza-finale`): è ancora una simulazione (`DEMO_MODE` in `assets/prenota.js`). Chi prenota vede la conferma ma non arriva nessuna email.
 - **Informativa privacy**: aggiungere area riservata e newsletter (finalità, base giuridica, conservazione). Testo da far verificare al consulente privacy.
 - **Newsletter**: il sito raccoglie le iscrizioni confermate (tabella `newsletter_iscritti`), l'invio va fatto con un servizio a parte. In ogni invio mettere il link di cancellazione `SITO/api/newsletter-conferma.php?a=annulla&t=TOKEN`.
 
