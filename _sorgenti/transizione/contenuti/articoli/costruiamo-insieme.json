@@ -1,0 +1,63 @@
+{
+ "percorso": "/𝗖𝗼𝘀𝘁𝗿𝘂𝗶𝗮𝗺𝗼-𝗶𝗻𝘀𝗶𝗲𝗺/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "𝗖𝗼𝘀𝘁𝗿𝘂𝗶𝗮𝗺𝗼 𝗶𝗻𝘀𝗶𝗲𝗺𝗲 “𝗜𝗹 𝗣𝗮𝗿𝗰𝗼 𝗱𝗲𝗹𝗹𝗮 𝗟𝘂𝗻𝗮”",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-02-20T07:59:08+00:00",
+  "modificato": "2024-10-17T13:23:33+00:00",
+  "categorie": [
+   "news",
+   "sociale"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/render-parco-della-luna",
+   "alt": "Rendering del padiglione Il Parco della Luna davanti alla pediatria del Sant’Orsola"
+  },
+  "estratto": "Infissi Group sostiene il progetto della Fondazione Policlinico Sant’Orsola, volto a realizzare un piccolo padiglione, davanti alla pediatria, immerso nel verde e con ampie vetrate, dove i piccoli…"
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Infissi Group sostiene il progetto della Fondazione Policlinico Sant’Orsola, volto a realizzare un piccolo padiglione, davanti alla pediatria, immerso nel verde e con ampie vetrate, dove i piccoli pazienti ricoverati potranno giocare, suonare e far correre la propria creatività.</p>",
+    "<p>Si chiamerà Parco della Luna, rubando il nome ad una canzone di Lucio Dalla. Sorgerà a fianco del giardino terapeutico L’Isola che non c’è e occuperà 40 metri quadrati, suddivisi in due locali e sarà realizzato con soluzioni sostenibili.</p>",
+    "<p>Scopri e sostieni anche tu “Il Parco della luna”: <a class=\"text-link\" href=\"https://bit.ly/3R6pCfk?fbclid=IwAR1us-gPcWXW0mUJC9P-81K3gHhSaqkaTdOCJzpIE4Mig_opvYCKx3SBFTU\">https://bit.ly/3R6pCfk</a></p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/musica-per-le-mie-finestre/",
+    "/4-mesi-infermiera-di-ricerca/",
+    "/infissi-group-collabora-con-il-santorsola-per-portare-la-musicoterapia-nei-reparti/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ],
+ "cartella": "costruiamo-insieme"
+}

@@ -1,0 +1,59 @@
+{
+ "percorso": "/rigenerando-sorrisi-il-progetto-vacanze-natura/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Rigenerando sorrisi: Il progetto vacanze natura",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-03-28T13:16:27+00:00",
+  "modificato": "2025-03-04T13:38:58+00:00",
+  "categorie": [
+   "sociale"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/vacanze-natura",
+   "alt": "Bambini che accarezzano gli asinelli durante una vacanza nella natura"
+  },
+  "estratto": "Infissi Group, in collaborazione con AGEOP, ha reso possibile il sogno di molti bambini e ragazzi attraverso il finanziamento del progetto “Vacanze Natura”."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Infissi Group, in collaborazione con AGEOP, ha reso possibile il sogno di molti bambini e ragazzi attraverso il finanziamento del progetto “Vacanze Natura”. Quest’iniziativa offre loro l’opportunità di vivere un’esperienza unica, sia con le proprie famiglie che in compagnia di coetanei, in un contesto spensierato e sereno. Dopo lunghi periodi trascorsi in ospedale, separati dalle normali attività quotidiane, queste vacanze rappresentano un momento prezioso di riunione e gioia. Grazie a questa generosa iniziativa, i giovani possono finalmente godere di un tempo dedicato al relax, all’esplorazione della natura e alla condivisione di momenti indimenticabili con le persone a loro care. Infissi Group e AGEOP dimostrano così un impegno tangibile nel migliorare la qualità della vita di chi ha affrontato momenti difficili, donando loro la possibilità di ricaricarsi di energia e vitalità in un ambiente rigenerante e accogliente.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/infissi-group-con-ageop-ha-finanziato-il-progetto-casa-vizzani/",
+    "/infissi-group-si-impegna-per-la-salute-degli-anziani-con-alzheimer-attraverso-la-musicoterapia-al-santorsola/",
+    "/infissi-group-collabora-con-il-santorsola-per-portare-la-musicoterapia-nei-reparti/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

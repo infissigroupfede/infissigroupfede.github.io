@@ -1,0 +1,59 @@
+{
+ "percorso": "/infissi-group-sostiene-la-anzolavino-calcio/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Infissi Group sostiene la Anzolavino Calcio",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-03-27T08:34:13+00:00",
+  "modificato": "2024-10-17T13:22:56+00:00",
+  "categorie": [
+   "sport"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/anzolavino-calcio",
+   "alt": "Striscione Forza Anzolavino steso sul campo"
+  },
+  "estratto": "Infissi Group è orgogliosa di annunciare il suo sostegno alla squadra di calcio Anzolavino. Siamo entusiasti di collaborare con un club che promuove valori di eccellenza sportiva e comunità."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Infissi Group è orgogliosa di annunciare il suo sostegno alla squadra di calcio Anzolavino. Siamo entusiasti di collaborare con un club che promuove valori di eccellenza sportiva e comunità. Siamo fiduciosi che questa partnership porterà a risultati straordinari per entrambe le parti. Forza Anzolavino</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/infissi-group-main-sponsor-per-il-giro-di-oliveto/",
+    "/infissi-group-sostiene-la-castenaso-calcio/",
+    "/official-sponsor-virtus-bologna/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

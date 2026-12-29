@@ -1,0 +1,59 @@
+{
+ "percorso": "/infissi-group-diventa-premium-partner-del-bologna-calcio/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Infissi Group diventa premium partner del Bologna Calcio",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-07-31T10:48:57+00:00",
+  "modificato": "2025-03-04T13:38:23+00:00",
+  "categorie": [
+   "sport"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/bologna-fc-v-us-salernitana-serie-a-tim",
+   "alt": "Giocatori del Bologna FC che si abbracciano dopo un gol"
+  },
+  "estratto": "Siamo lieti di annunciare una nuova e prestigiosa partnership tra Infissi Group e il Bologna Calcio."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Siamo lieti di annunciare una nuova e prestigiosa partnership tra Infissi Group e il Bologna Calcio. A partire da questa stagione, Infissi Group sarà un premium partner del club rossoblù, unendo le forze per sostenere una delle squadre più amate d’Italia.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/infissi-group-sostiene-la-anzolavino-calcio/",
+    "/infissi-group-main-sponsor-per-il-giro-di-oliveto/",
+    "/infissi-group-sostiene-la-castenaso-calcio/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

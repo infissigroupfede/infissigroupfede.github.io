@@ -6,8 +6,8 @@ import json
 import subprocess
 import sys
 
-from confronta import CORREZIONI, QUI, RADICE, attese
-from modelli import pagina
+from confronta import CORREZIONI, QUI, attese, pagina_su_disco, RADICE
+from modelli import NOMI_TAG, CATEGORIE, articoli, pagina
 from scarica import DATI
 
 
@@ -18,13 +18,22 @@ def completa(contenuto, foto):
     return {**contenuto, "titolo": c.get("titolo", f["titolo"]), "descrizione": c.get("descrizione", f["descrizione"]), "h1": c.get("h1") or f["h1"][0]}
 
 
+def elenchi():
+    """Pagine di categorie e tag: nascono dalle categorie scritte in contenuti/articoli."""
+    for campo, base, nomi in (("categorie", "category", CATEGORIE), ("tag", "tag", NOMI_TAG)):
+        for chiave, nome in nomi.items():
+            voci = [p for p, a in articoli().items() if chiave in a["scheda"][campo]]
+            yield {"percorso": f"/{base}/{chiave}/", "briciole": [["News", "/news-social/"], [nome, None]], "blocchi": [
+                {"tipo": "testata", "collegamenti": [["Tutte le news", "/news-social/"]]}, {"tipo": "schede", "voci": voci, "estratti": True, "fondo": "unita"}]}
+
+
 def main():
     foto = attese(json.loads(DATI.read_text(encoding="utf8")))
     n = 0
-    for file in sorted((QUI / "contenuti").rglob("*.json")):
-        d = json.loads(file.read_text(encoding="utf8"))
+    scritti = [json.loads(f.read_text(encoding="utf8")) for f in sorted((QUI / "contenuti").rglob("*.json"))]
+    for d in [*scritti, *elenchi()]:
         if sys.argv[1:] and d["percorso"] not in sys.argv[1:]: continue
-        dove = RADICE / d["percorso"].strip("/") / "index.html"
+        dove = pagina_su_disco(d["percorso"])
         dove.parent.mkdir(parents=True, exist_ok=True)
         dove.write_text(pagina(completa(d, foto)), encoding="utf8"); n += 1
     print("pagine scritte:", n)

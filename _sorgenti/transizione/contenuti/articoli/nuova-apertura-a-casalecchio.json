@@ -1,0 +1,63 @@
+{
+ "percorso": "/nuova-apertura-a-casalecchio/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Prossima Apertura: Casalecchio",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-10-04T10:11:28+00:00",
+  "modificato": "2024-10-17T13:21:23+00:00",
+  "categorie": [
+   "news"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/sito-nuova-apertura",
+   "alt": "Locandina della nuova apertura dello showroom di Casalecchio, in via del Lavoro 53/4"
+  },
+  "estratto": "Infissi Group è lieta di annunciare l’imminente apertura di una nuovo showroom a Casalecchio."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Infissi Group è lieta di annunciare l’imminente apertura di una nuovo <strong>showroom a Casalecchio.</strong></p>",
+    "<p>Infissi Group già presente con un punto vendita a Villanova Castenaso, rafforza la presenza nel territorio bolognese con <strong>l’apertura di un nuovo punto vendita a Casalecchio di Reno.</strong></p>",
+    "<p>Nel nuovo showroom sarà possibile scoprire la qualità e il design delle nostre soluzioni su misura.</p>",
+    "<p>Nelle prossime settimane annunceremo la data ufficiale dell’inaugurazione.</p>",
+    "<p><strong>Seguiteci sui nostri canali.</strong></p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/campioni-della-crescita-per-il-2-anno/",
+    "/scopri-come-lavoriamo-la-nostra-azienda/",
+    "/cribis-prime-company/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

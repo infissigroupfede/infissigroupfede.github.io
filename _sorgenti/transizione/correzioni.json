@@ -1,5 +1,5 @@
 {
-  "_istruzioni": "Uniche differenze ammesse rispetto al sito attuale. Ogni voce in 'pagine' vale per un indirizzo. 'scambi': coppie di pagine che si scambiano testi, titoletti e link, non titolo, descrizione e indirizzo. 'rinvii': indirizzi che nel sito nuovo rispondono con un 301.",
+  "_istruzioni": "Uniche differenze ammesse rispetto al sito attuale. Ogni voce in 'pagine' vale per un indirizzo. 'scambi': coppie di pagine che si scambiano testi, titoletti e link, non titolo, descrizione e indirizzo. 'rinvii': indirizzi che nel sito nuovo rispondono con un 301. 'cartelle': indirizzi serviti da una cartella con un altro nome, tramite .htaccess. 'testi_tolti' e 'link_tolti': righe e link del vecchio footer finiti dentro alcune pagine, ora nel footer nuovo.",
   "scambi": [
     [
       "/porte/",
@@ -70,9 +70,248 @@
         "http://Efficienza%20energetica",
         "http://Resistenza%20e%20durata%20nel%20tempo"
       ]
+    },
+    "/premio-eubiosia-2026-fondazione-ant-riconosce-limpegno-di-infissi-group/": {
+      "descrizione": "A Infissi Group il Premio Eubiosia – Franco Pannuti 2026 nella categoria «Valorizzazione al patrimonio immobiliare ANT», ritirato da Paolo Colella.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-larte-di-abitare-gli-spazi-la-home-design-gallery-si-racconta-attraverso-una-nuova-mostra/": {
+      "descrizione": "A quasi un anno dall’inaugurazione, la Home Design Gallery di Castenaso ospita “Il Respiro della Materia” di Simona Ragazzi.",
+      "motivo": "Descrizione mancante"
+    },
+    "/conto-termico-3-0-unopportunita-concreta-per-il-terziario-una-scelta-da-affrontare-con-competenza/": {
+      "descrizione": "Negli ultimi anni parlare di riqualificazione energetica non è più una questione riservata agli addetti ai lavori.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-incontra-eterna-bellezza-un-progetto-artistico-inaugura-il-rinnovato-showroom-di-castenaso/": {
+      "descrizione": "Il 23 gennaio Infissi Group riapre lo showroom di Villanova di Castenaso con “Eterna Bellezza”, mostra dedicata a Dimitris Bakopanos.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-tra-i-campioni-della-crescita-per-il-terzo-anno-consecutivo/": {
+      "descrizione": "Per il terzo anno consecutivo, Infissi Group è stata inserita tra i Campioni della Crescita, la classifica promossa da La Repubblica – Affari & Finanza.",
+      "motivo": "Descrizione mancante"
+    },
+    "/posa-certificata-ift/": {
+      "descrizione": "La posa certificata IFT di Infissi Group: i requisiti, il rilascio della certificazione a lavoro ultimato e l’Istituto IFT Rosenheim.",
+      "motivo": "Descrizione mancante"
+    },
+    "/bonus-pergole-2025/": {
+      "descrizione": "La Legge di Bilancio 2025 conferma importanti agevolazioni per chi desidera installare una pergola: incentivi, novità normative ed edilizia libera.",
+      "motivo": "Descrizione mancante"
+    },
+    "/scopri-come-lavoriamo-la-nostra-azienda/": {
+      "descrizione": "Siamo lieti di condividere con voi l’esperienza che vive ogni cliente quando decide di scegliere la nostra azienda!",
+      "motivo": "Descrizione mancante"
+    },
+    "/campioni-della-crescita-per-il-2-anno/": {
+      "descrizione": "Infissi Group è al 46° posto come “Campione della Crescita 2025”, uno studio dell’Istituto Tedesco Qualità e Finanza.",
+      "motivo": "Descrizione mancante"
+    },
+    "/nuova-apertura-a-casalecchio/": {
+      "descrizione": "Infissi Group è lieta di annunciare l’imminente apertura di un nuovo showroom a Casalecchio.",
+      "motivo": "Descrizione mancante"
+    },
+    "/detrazioni-fiscali-50-2024/": {
+      "descrizione": "Nel 2024, i contribuenti possono usufruire di due principali bonus per la sostituzione degli infissi, entrambi con una detrazione fiscale del 50%.",
+      "motivo": "Descrizione mancante"
+    },
+    "/una-vista-da-champions/": {
+      "descrizione": "Siamo orgogliosi di annunciare il lancio della nostra nuova campagna pubblicitaria, “Una vista da Champions”, creata per sostenere il Bologna calcio.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-diventa-premium-partner-del-bologna-calcio/": {
+      "descrizione": "Siamo lieti di annunciare una nuova e prestigiosa partnership tra Infissi Group e il Bologna Calcio.",
+      "motivo": "Descrizione mancante"
+    },
+    "/cribis-prime-company/": {
+      "descrizione": "Abbiamo avuto l’onore di ricevere da Cribis il Certificato di Massima affidabilità commerciale: il Cribis Prime Company.",
+      "motivo": "Descrizione mancante"
+    },
+    "/finestre-a-regola-darte/": {
+      "descrizione": "Finestre a regola d’arte è la nostra campagna pubblicitaria con la quale vogliamo esprimere il concetto di un infisso di elevato valore.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-con-ageop-ha-finanziato-il-progetto-casa-vizzani/": {
+      "descrizione": "Casa Vizzani è stata acquisita e ristrutturata durante il 2020 per rispondere alle esigenze pandemiche prima e all’incremento di bambini da accogliere.",
+      "motivo": "Descrizione mancante"
+    },
+    "/rigenerando-sorrisi-il-progetto-vacanze-natura/": {
+      "descrizione": "Infissi Group, in collaborazione con AGEOP, ha reso possibile il sogno di molti bambini e ragazzi attraverso il progetto “Vacanze Natura”.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-si-impegna-per-la-salute-degli-anziani-con-alzheimer-attraverso-la-musicoterapia-al-santorsola/": {
+      "descrizione": "Infissi Group è lieta di annunciare il suo sostegno al progetto di musicoterapia dedicato agli anziani affetti da Alzheimer.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-collabora-con-il-santorsola-per-portare-la-musicoterapia-nei-reparti/": {
+      "descrizione": "Infissi Group si è unita al prestigioso Sant’Orsola per sostenere un progetto di musicoterapia nei reparti.",
+      "motivo": "Descrizione mancante"
+    },
+    "/4-mesi-infermiera-di-ricerca/": {
+      "descrizione": "Con AIL abbiamo finanziato 4 MESI INFERMIERA DI RICERCA. È il professionista che assicura qualità, vicinanza e mediazione nel processo di cura.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-sostiene-la-anzolavino-calcio/": {
+      "descrizione": "Infissi Group è orgogliosa di annunciare il suo sostegno alla squadra di calcio Anzolavino.",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-main-sponsor-per-il-giro-di-oliveto/": {
+      "descrizione": "È con grande entusiasmo che annunciamo che Infissi Group sarà il main sponsor del Giro di Oliveto nel mese di giugno 2024!",
+      "motivo": "Descrizione mancante"
+    },
+    "/infissi-group-sostiene-la-castenaso-calcio/": {
+      "descrizione": "Nel mondo dello sport, le partnership tra aziende locali e squadre sono fondamentali: Infissi Group sostiene la Castenaso Calcio.",
+      "motivo": "Descrizione mancante"
+    },
+    "/official-sponsor-virtus-bologna/": {
+      "descrizione": "Infissi Group è Official Sponsor della Virtus Segafredo Bologna.",
+      "motivo": "Descrizione mancante"
+    },
+    "/musica-per-le-mie-finestre/": {
+      "descrizione": "In occasione del Festival abbiamo curato la comunicazione offline e online: da Bologna, abbiamo illuminato le strade con i Mupi digitali.",
+      "motivo": "Descrizione mancante"
+    },
+    "/𝗖𝗼𝘀𝘁𝗿𝘂𝗶𝗮𝗺𝗼-𝗶𝗻𝘀𝗶𝗲𝗺/": {
+      "descrizione": "Infissi Group sostiene il progetto della Fondazione Policlinico Sant’Orsola, volto a realizzare un piccolo padiglione davanti alla pediatria.",
+      "motivo": "Descrizione mancante"
+    },
+    "/detrazione-fiscale-50/": {
+      "descrizione": "Per te che hai deciso ora di cambiare le tue finestre: incentivi casa, ristrutturazione ed ecobonus con la detrazione fiscale del 50%.",
+      "motivo": "Descrizione mancante"
+    },
+    "/category/news/": {
+      "h1": "News",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/category/blog/": {
+      "h1": "Blog",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/category/bonus/": {
+      "h1": "Bonus",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/category/sport/": {
+      "h1": "Sport",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/category/sociale/": {
+      "h1": "Sociale",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/category/adv/": {
+      "h1": "ADV",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/category/senza-categoria/": {
+      "h1": "Senza categoria",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/finestre-bologna/": {
+      "h1": "finestre Bologna",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/infissi-a-bologna/": {
+      "h1": "infissi a Bologna",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porta-a-scomparsa/": {
+      "h1": "porta a scomparsa",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porta-rei/": {
+      "h1": "porta REI",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porta-scorrevole/": {
+      "h1": "porta scorrevole",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porta-scrigno/": {
+      "h1": "porta scrigno",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porta-tagliafuoco/": {
+      "h1": "porta tagliafuoco",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porte-a-scomparsa/": {
+      "h1": "porte a scomparsa",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porte-bologna/": {
+      "h1": "porte Bologna",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porte-e-finestre-a-bologna/": {
+      "h1": "porte e finestre a Bologna",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porte-scorrevoli/": {
+      "h1": "porte scorrevoli",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porte-scrigno/": {
+      "h1": "porte scrigno",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/porte-tagliafuoco/": {
+      "h1": "porte tagliafuoco",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/rei/": {
+      "h1": "REI",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/tapaprelle-infissi-group/": {
+      "h1": "tapaprelle Infissi Group",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/tapparelle/": {
+      "h1": "tapparelle",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/tapparelle-antieffrazione/": {
+      "h1": "tapparelle antieffrazione",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/tapparelle-blindate/": {
+      "h1": "tapparelle blindate",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/tag/tapparelle-bologna/": {
+      "h1": "tapparelle Bologna",
+      "motivo": "H1: solo il nome, i titoli degli articoli diventano H2"
+    },
+    "/guida-alle-finestre-in-legno-prezzi-vantaggi-e-manutenzione/": {
+      "link_tolti": [
+        "https://www.linkedin.com/company/infissigroup/"
+      ],
+      "motivo": "Link messo per errore sopra una foto"
     }
   },
   "refusi": {
-    "/scale-darredo/": "«Scopri le collezioni DIERRE» diventa «MOBIROLO»: il link porta già a mobirolo.com"
-  }
+    "/scale-darredo/": "«Scopri le collezioni DIERRE» diventa «MOBIROLO»: il link porta già a mobirolo.com",
+    "/detrazione-fiscale-50/": "Le parole scritte con lettere matematiche (𝙄𝙉𝘾𝙀𝙉𝙏𝙄𝙑𝙄) diventano lettere normali, leggibili anche dai lettori di schermo"
+  },
+  "cartelle": {
+    "/𝗖𝗼𝘀𝘁𝗿𝘂𝗶𝗮𝗺𝗼-𝗶𝗻𝘀𝗶𝗲𝗺/": "costruiamo-insieme"
+  },
+  "testi_tolti": [
+    "Condividi questo articolo",
+    "Sponsor & Partner",
+    "Aziende Partner",
+    "Copyrights © 2026 Infissi Group - P.IVA - 03577311206 - Tutti i diritti riservati.",
+    "Copyrights © 2026 Infissi Group - Tutti i diritti riservati.",
+    "PRIVACY POLICY COOKIE POLICY",
+    "Concept and WebDesign by Rosso Digitale",
+    "P.Iva",
+    "03577311206",
+    "Facebook-square Instagram Linkedin"
+  ],
+  "link_tolti": [
+    "https://www.iubenda.com/privacy-policy/78068970",
+    "https://www.iubenda.com/privacy-policy/78068970/cookie-policy",
+    "https://www.rossodigitale.net/"
+  ]
 }

@@ -1,0 +1,78 @@
+{
+ "percorso": "/bonus-pergole-2025/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Bonus Pergole 2025",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2025-02-17T08:44:54+00:00",
+  "modificato": "2025-03-04T13:32:28+00:00",
+  "categorie": [
+   "bonus"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/pergole-autoportanti-arco-porticogaviota-infissi-group",
+   "alt": "Pergole autoportanti Gaviota a bordo piscina"
+  },
+  "estratto": "La Legge di Bilancio 2025 conferma importanti agevolazioni per chi desidera installare una pergola, rendendo questo il momento ideale per trasformare il proprio spazio esterno."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>La Legge di Bilancio 2025 conferma importanti agevolazioni per chi desidera installare una pergola, rendendo questo il momento ideale per trasformare il proprio spazio esterno. Ecco una guida completa sui principali incentivi, le novità normative e l’edilizia libera.</p>",
+    "<h2>Le agevolazioni fiscali per l’installazione di pergole nel 2025</h2>",
+    "<h3>1. Ecobonus</h3>",
+    "<p>L’Ecobonus, disciplinato dall’art. 14 del D.L. 63/2013, permette di ottenere una detrazione fiscale fino al 50% sulle spese sostenute per l’installazione di schermature solari. Questo incentivo è accessibile per immobili di diversa destinazione d’uso, tra cui residenziali, commerciali, terziari e industriali, garantendo un’ampia applicabilità.</p>",
+    "<p>Per usufruire dell’Ecobonus, è necessario soddisfare determinati requisiti:</p>",
+    "<ul><li>L’installazione deve riguardare una <strong>pergola addossata all’edificio.</strong></li><li>La pergola deve proteggere una superficie vetrata esposta direttamente alle radiazioni solari.</li><li>Sono ammessi solo gli orientamenti da EST a OVEST passando per SUD, escludendo NORD, NORD-EST e NORD-OVEST.</li><li>La scadenza per le spese detraibili è fissata al <strong>31 dicembre 2025.</strong></li></ul>",
+    "<h4>Nuovo limite per le detrazioni fiscali</h4>",
+    "<p>La Legge di Bilancio 2025 introduce un tetto massimo per le detrazioni, determinato in base al reddito del contribuente e alla composizione del nucleo familiare.</p>",
+    "<ul><li>Per redditi fino a 30.000€, l’importo massimo detraibile è di 5.000€.</li><li>Per redditi superiori, il limite può raggiungere 10.000€, ma non oltre.</li></ul>",
+    "<p>Il bonus consente uno sconto massimo del 50% per l’abitazione principale e del <strong>36% per altre unità immobiliari,</strong> percentuale che scenderà al <strong>30% nel biennio 2026-2027.</strong></p>",
+    "<h3>2. Bonus Ristrutturazione</h3>",
+    "<p>Il Bonus Ristrutturazione è dedicato esclusivamente agli immobili residenziali e permette di recuperare fino al 50% delle spese, suddivise in dieci rate annuali. A differenza dell’Ecobonus, richiede che l’installazione della pergola avvenga contestualmente ad altri interventi di ristrutturazione dell’immobile.</p>",
+    "<p>Il bonus prevede uno sconto massimo del 50% per l’abitazione principale e del <strong>36% per altre unità immobiliari,</strong> percentuale che scenderà al <strong>30% nel 2026-2027.</strong></p>",
+    "<h4>Pergole in edilizia libera: novità semplificate grazie al Decreto Salva-casa 2024</h4>",
+    "<p>Grazie alle modifiche introdotte dal Decreto Salva-casa 2024, l’installazione di pergole bioclimatiche e pergole con telo retrattile impermeabile è ora considerata Edilizia Libera. Questo significa che:</p>",
+    "<ul><li>Non è più necessario richiedere permessi specifici come CIL, CILA o SCIA.</li><li>Il processo di installazione è molto più semplice e rapido.</li></ul>",
+    "<p>Ricorda, però, di verificare eventuali normative locali o prescrizioni comunali per rispettare i diritti di terzi e l’armonia architettonica.</p>",
+    "<h5>Non solo pergole: VePA in edilizia libera</h5>",
+    "<p>Un’ulteriore semplificazione riguarda le <strong>VePA</strong> (vetrate panoramiche amovibili e totalmente trasparenti), che ora possono essere installate in edilizia libera grazie al <strong>Decreto Aiuti-bis.</strong> Queste soluzioni, ideali per proteggere dagli agenti atmosferici e migliorare l’efficienza energetica, non richiedono permessi specifici, purché non configurino spazi chiusi o nuove volumetrie.</p>",
+    "<p><a class=\"btn btn--secondary\" href=\"/contatti/\" data-quote data-category=\"outdoor\">Richiedi un preventivo</a></p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/detrazioni-fiscali-infissi-2026/",
+    "/conto-termico-3-0-unopportunita-concreta-per-il-terziario-una-scelta-da-affrontare-con-competenza/",
+    "/nuovo-ecobonus-al-65-per-gli-infissi-facciamo-chiarezza/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

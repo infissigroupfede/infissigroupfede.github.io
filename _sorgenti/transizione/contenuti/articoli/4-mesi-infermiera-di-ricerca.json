@@ -1,0 +1,59 @@
+{
+ "percorso": "/4-mesi-infermiera-di-ricerca/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "4 Mesi infermiera di ricerca",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-03-28T12:58:03+00:00",
+  "modificato": "2024-10-17T13:22:47+00:00",
+  "categorie": [
+   "sociale"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/ail-bologna",
+   "alt": "Logo AIL Bologna"
+  },
+  "estratto": "Con AIL abbiamo finanziato 4 MESI INFERMIERA DI RICERCA. È il professionista che assicura qualità, vicinanza e mediazione nel processo di cura."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Con AIL abbiamo finanziato 4 MESI INFERMIERA DI RICERCA. È il professionista che assicura qualità, vicinanza e mediazione nel processo di cura. Soprattutto, è il GARANTE, nei confronti del paziente, del rispetto del protocollo della cura sperimentale. È l’infermiere che si prende cura del Paziente e che con competenze specifiche, si occupa del suo studio clinico. Sa gestire e condurre tutte le fasi, mantenendo aderenza e monitoraggio al percorso di cura, evitando il “drop out”, ovvero l’uscita dei Pazienti dallo studio, attraverso una tempestiva gestione degli eventuali eventi avversi. Infine è il link tra i Pazienti e lo staff medico del Seràgnoli, un “mediatore” che consente di mantenere alta e costante la qualità dei dati raccolti in continua relazione con lo staff medico.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/infissi-group-collabora-con-il-santorsola-per-portare-la-musicoterapia-nei-reparti/",
+    "/infissi-group-si-impegna-per-la-salute-degli-anziani-con-alzheimer-attraverso-la-musicoterapia-al-santorsola/",
+    "/rigenerando-sorrisi-il-progetto-vacanze-natura/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

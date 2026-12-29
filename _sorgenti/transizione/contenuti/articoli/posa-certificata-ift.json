@@ -1,0 +1,69 @@
+{
+ "percorso": "/posa-certificata-ift/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Posa certificata IFT",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2025-02-17T14:38:27+00:00",
+  "modificato": "2025-03-04T13:25:50+00:00",
+  "categorie": [
+   "senza-categoria"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/home/hero",
+   "alt": "Sala da pranzo con una parete di finestre affacciate sul giardino, realizzazione Infissi Group"
+  },
+  "estratto": "Il raggiungimento della certificazione non ha rappresentato solo un importante traguardo per Infissi Group, bensì l’assunzione di un impegno a lungo termine, in quanto essa prevede: La Certificazione…"
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<h2>I REQUISITI CERTIFICATI</h2>",
+    "<p>Il raggiungimento della certificazione non ha rappresentato solo un importante traguardo per Infissi Group, bensì l’assunzione di un impegno a lungo termine, in quanto essa prevede:</p>",
+    "<ul><li>l’adozione e il continuo adeguamento dei criteri aziendali rispetto a quelli previsti dalla posa certificata IFT, che sono andati ad accrescere l’esperienza decennale del gruppo</li><li>un’accurata formazione dei responsabili tecnici per permette loro di continuare a progettare gli applicativi più idonei a soddisfare le esigenze dei clienti</li><li>la partecipazione di tutti i posatori a corsi formativi specifici di posa certificata alla presenza degli ispettori di Finstral e IFT a garanzia del prestigioso certificato di idoneità</li><li>la frequenza ai corsi di aggiornamento annuali previsti sia per i responsabili tecnici che per i posatori, al fine di perfezionare la formazione e mantenersi al passo con l’evoluzione tecnologica che il mercato richiede</li><li>il superamento delle verifiche periodiche che vengono organizzate dagli ispettori dell’Istituto IFT Rosenheim, i quali eseguono dei sopralluoghi per verificare e controllare il valore del lavoro svolto</li></ul>",
+    "<h3>IL RILASCIO DELLA CERTIFICAZIONE</h3>",
+    "<p>La Certificazione di idoneità alla posa IFT, con allegate le schede dei materiali utilizzati e le indicazioni sul metodo di posa, viene rilasciata solo ed esclusivamente a lavoro ultimato per documentare la qualità dell’opera svolta.</p>",
+    "<p>Il raggiungimento di questo ambìto traguardo è stato possibile grazie all’impegno e alla dedizione con cui Infissi Group ha partecipato al programma di certificazione IFT.</p>",
+    "<p>La costanza e la cura dei particolari garantita in ogni fase del ciclo aziendale, dalla progettazione alla realizzazione dell’opera, costituiscono la chiave autentica del successo di Infissi Group, un’azienda certificata e qualificata a livello internazionale.</p>",
+    "<h4>L’ISTITUTO IFT ROSENHEIM</h4>",
+    "<p>L’Istituto IFT Rosenheim è l’istituto internazionale di riferimento nel campo della ricerca, dei test e della normativa in materia di facciate, finestre, porte e vetri.</p>",
+    "<p>Ha sede a Rosenheim in Germania e da oltre mezzo secolo (dal 1966) rappresenta la guida di settore più autorevole, sicura e affidabile.<br>La mission di IFT Rosenheim, nonché quella di Infissi Group, è quella di garantire la massima qualità di prodotto, a partire dalla posa in opera, che rappresenta il momento in cui il cliente finale può effettivamente iniziare ad apprezzare il valore del serramento scelto.</p>",
+    "<p>La qualità della posa in opera determina, infatti, la funzionalità del serramento nel tempo. Un’installazione eseguita a regola d’arte garantisce una sigillatura ottimale, valori di isolamento termico eccellenti e un utilizzo confortevole per molti anni.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/portamazione-bertolotto/",
+    "/detrazioni-fiscali-50-2024/",
+    "/detrazione-fiscale-50/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

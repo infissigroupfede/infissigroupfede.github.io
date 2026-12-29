@@ -5,6 +5,7 @@ import json
 import re
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 
 from PIL import Image
 
@@ -18,6 +19,7 @@ OG = "/assets/img/og/anteprima-home-quadrata.jpg"
 MISURE = {
     "larga": "(min-width: 1440px) 91vw, 92vw", "colonna": "(min-width: 1440px) 34vw, (min-width: 1024px) 36vw, 92vw",
     "galleria": "(min-width: 1024px) 30vw, 46vw", "scheda": "(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 30vw",
+    "news": "(min-width: 1440px) 29vw, (min-width: 768px) 30vw, 92vw", "articolo": "(min-width: 768px) 720px, 92vw",
 }
 
 
@@ -195,18 +197,127 @@ def invito(b, d, i):
   </section>'''
 
 
-BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito}
+MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+CATEGORIE = {"news": "News", "blog": "Blog", "bonus": "Bonus", "sport": "Sport", "sociale": "Sociale", "adv": "ADV", "senza-categoria": "Senza categoria"}
+
+
+def articoli():
+    """Tutti gli articoli di contenuti/articoli, dal più recente: {percorso: contenuto}."""
+    if not hasattr(articoli, "dati"):
+        letti = [json.loads(f.read_text(encoding="utf8")) for f in (QUI / "contenuti" / "articoli").glob("*.json")]
+        articoli.dati = {d["percorso"]: d for d in sorted(letti, key=lambda d: d["scheda"]["pubblicato"], reverse=True)}
+    return articoli.dati
+
+
+def riga_articolo(s, sopra=""):
+    """Categorie (con link alla loro pagina) e data."""
+    g = s["pubblicato"][:10]
+    a, m, giorno = g.split("-")
+    voci = " ".join(f'<a class="tag" href="/category/{c}/"{sopra}>{CATEGORIE[c]}</a>' for c in s["categorie"])
+    return f'<p class="news__meta">{voci} <time datetime="{g}">{int(giorno)} {MESI[int(m) - 1]} {a}</time></p>'
+
+
+def scheda_articolo(d, livello, estratto):
+    s = d["scheda"]
+    c = s["copertina"]
+    if list((RADICE / c["file"].lstrip("/")).parent.glob(Path(c["file"]).name + "-scheda-*.webp")): c = {**c, "file": c["file"] + "-scheda"}   # ritaglio per le schede
+    return f'''<article class="news__item" data-cat="{" ".join(s["categorie"])}">
+          <div class="news__media">{foto(c, "news")}</div>
+          {riga_articolo(s, ' style="position:relative;z-index:1"')}
+          <{livello} class="news__title"><a class="news__link" href="{quote(d["percorso"])}">{d["briciole"][-1][0]}</a></{livello}>
+          {f"<p>{s['estratto']}</p>" if estratto else ""}
+        </article>'''
+
+
+def schede(b, d, i):
+    """Schede di articoli. "voci": lista di percorsi, oppure "tutte". "filtro": bottoni per categoria. "estratti": con le prime righe."""
+    elenco = articoli()
+    scelti = list(elenco.values()) if b["voci"] == "tutte" else [elenco[p] for p in b["voci"]]
+    livello = "h2" if not b.get("titolo") else "h3"
+    griglia = f'''<div class="news">
+        {(chr(10) + " " * 8).join(scheda_articolo(x, livello, b.get("estratti")) for x in scelti)}
+      </div>'''
+    voci = {"tutte": "Tutte", **{k: v for k, v in CATEGORIE.items() if k != "senza-categoria"}}
+    filtro = '<fieldset class="news-filter"><legend>Filtra per categoria</legend>' + "".join(
+        f'<input type="radio" name="categoria" id="f-{k}"{" checked" if k == "tutte" else ""}><label for="f-{k}">{v}</label>' for k, v in voci.items()) + "</fieldset>" if b.get("filtro") else ""
+    testa = f'''<div class="section-head">
+        <h2 id="s{i}">{b["titolo"]}</h2>
+        {"".join(f'<a class="link" href="{h}">{t}</a>' for t, h in b.get("collegamenti", []))}
+      </div>''' if b.get("titolo") else ""
+    etichetta = f'aria-labelledby="s{i}"' if b.get("titolo") else 'aria-label="Articoli"'
+    return f'''  <section class="{SFONDI[b.get("fondo")]}{" news-list" if not b.get("titolo") else ""}" {etichetta}{" data-correlati" if d.get("scheda") else ""}>
+    <div class="container">
+      {testa}
+      {filtro}
+      {griglia}
+    </div>
+  </section>'''
+
+
+def pezzo(x):
+    """Un pezzo del testo di un articolo: HTML già pronto, oppure {"foto"}, {"galleria"} o {"tabella": righe, la prima di intestazione}."""
+    if isinstance(x, str): return x
+    if "foto" in x:
+        f = x["foto"]
+        return f'<figure>{foto(f, "articolo")}{"<figcaption>" + f["didascalia"] + "</figcaption>" if f.get("didascalia") else ""}</figure>'
+    if "galleria" in x:
+        def voce(f):
+            img = foto(f, "galleria")
+            return f'<li><figure style="margin:0">{img}<figcaption>{f["didascalia"]}</figcaption></figure></li>' if f.get("didascalia") else f"<li>{img}</li>"
+        return f'<ul class="masonry article__gallery">{"".join(voce(f) for f in x["galleria"])}</ul>'
+    testa, *righe = x["tabella"]
+    nomi = [attr(re.sub("<[^>]*>", "", t)) for t in testa]
+    corpo = "".join("<tr>" + "".join(f'<td data-label="{n}">{c}</td>' for n, c in zip(nomi, r)) + "</tr>" for r in righe)
+    return f'<div class="table-wrap table-wrap--stack"><table><thead><tr>{"".join(f"<th scope=" + chr(34) + "col" + chr(34) + f">{t}</th>" for t in testa)}</tr></thead><tbody>{corpo}</tbody></table></div>'
+
+
+def articolo(b, d, i):
+    """Pagina di un articolo: "corpo" è la lista dei pezzi. Data, categorie e copertina stanno in d["scheda"]."""
+    s = d["scheda"]
+    tag = "".join(f'<a class="link" href="/tag/{t}/">{NOMI_TAG[t]}</a>' for t in s["tag"])
+    return f'''  <article aria-labelledby="page-title">
+    <div class="container article__head">
+      {riga_articolo(s)}
+      <h1 id="page-title"{' style="font-size:var(--fs-h2);max-width:32ch"' if len(d["h1"]) > 80 else ""}>{escape(d["h1"], quote=False)}</h1>
+    </div>
+    <div class="container article__cover">{foto(s["copertina"], "larga", subito=True)}</div>
+    <div class="container">
+      <div class="article__body">
+        {(chr(10) + " " * 8).join(pezzo(x) for x in b["corpo"])}
+      </div>
+      <p class="article__foot"><a class="link" href="/news-social/">Tutte le news</a>{tag}</p>
+    </div>
+  </article>'''
+
+
+NOMI_TAG = json.loads((QUI / "dati" / "tag.json").read_text(encoding="utf8"))
+BLOCCHI = {"testata": testata, "testo": testo, "galleria": galleria, "aree": aree, "recensioni": recensioni, "invito": invito, "schede": schede, "articolo": articolo}
 
 
 def dati_strutturati(d):
-    url = SITO + d["percorso"]
+    url = SITO + quote(d["percorso"])
     tappe = [["Home", "/"]] + d["briciole"]
     grafo = [
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": n, "name": nome, "item": SITO + (dove or d["percorso"])} for n, (nome, dove) in enumerate(tappe, 1)]},
+            {"@type": "ListItem", "position": n, "name": nome, "item": SITO + quote(dove or d["percorso"])} for n, (nome, dove) in enumerate(tappe, 1)]},
         {"@type": "WebPage", "@id": url + "#pagina", "url": url, "name": d["titolo"], "description": d["descrizione"], "inLanguage": "it", "isPartOf": {"@id": SITO + "/#sito"}},
     ]
+    if not d["descrizione"]: del grafo[1]["description"]
+    if s := d.get("scheda"):
+        grafo[1] = {"@type": "BlogPosting", "@id": url + "#articolo", "url": url, "headline": d["h1"], "description": d["descrizione"], "datePublished": s["pubblicato"], "dateModified": s["modificato"],
+                    "inLanguage": "it", "image": SITO + anteprima(d), "articleSection": [CATEGORIE[c] for c in s["categorie"]],
+                    "author": {"@id": SITO + "/#organizzazione"}, "publisher": {"@id": SITO + "/#organizzazione"}, "isPartOf": {"@id": SITO + "/#sito"}}
     return json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False, indent=2).replace("</", "<\\/")
+
+
+def anteprima(d):
+    """Foto per le condivisioni: quella indicata, la copertina dell'articolo o quella del sito."""
+    if d.get("og"): return d["og"]
+    if not d.get("scheda"): return OG
+    base = d["scheda"]["copertina"]["file"].lstrip("/")
+    jpg = sorted((RADICE / base).parent.glob(Path(base).name + "-*.jpg"))
+    webp = sorted((RADICE / base).parent.glob(Path(base).name + "-*.webp"), key=lambda p: int(p.stem.rsplit("-", 1)[1]))
+    return "/" + str((jpg or webp)[-1].relative_to(RADICE))
 
 
 def corrente(html, percorso): return html.replace(f'<a href="{percorso}">', f'<a href="{percorso}" aria-current="page">')
@@ -214,25 +325,25 @@ def corrente(html, percorso): return html.replace(f'<a href="{percorso}">', f'<a
 
 def pagina(d):
     """d: percorso, titolo, descrizione, h1, briciole [[nome, indirizzo o None]], blocchi, og?, css? [nomi in assets/]"""
-    url, titolo, descrizione = SITO + d["percorso"], attr(d["titolo"]), attr(d["descrizione"])
+    url, titolo, descrizione = SITO + quote(d["percorso"]), attr(d["titolo"]), attr(d["descrizione"])
     briciole = "".join(f'<li><a href="{dove}">{nome}</a></li>' if dove else f'<li><span aria-current="page">{nome}</span></li>' for nome, dove in [["Home", "/"]] + d["briciole"])
     stili = "\n".join(f'<link rel="stylesheet" href="/assets/{c}">' for c in ["sito.css", *d.get("css", []), "accessibilita.css"])
     corpo = "\n\n".join(re.sub(r"\n\s*\n", "\n", BLOCCHI[b["tipo"]](b, d, i)) for i, b in enumerate(d["blocchi"], 1))
-    return f'''<!doctype html>
+    return re.sub(r"\n{2,}(?=<(?:meta|link))", "\n", f'''<!doctype html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{escape(d["titolo"], quote=False)}</title>
-<meta name="description" content="{descrizione}">
+{f'<meta name="description" content="{descrizione}">' if descrizione else ""}
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{"article" if d.get("scheda") else "website"}">
 <meta property="og:site_name" content="Infissi Group">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="{titolo}">
-<meta property="og:description" content="{descrizione}">
+{f'<meta property="og:description" content="{descrizione}">' if descrizione else ""}
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITO}{d.get("og", OG)}">
+<meta property="og:image" content="{SITO}{anteprima(d)}">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -255,4 +366,4 @@ def pagina(d):
 {corpo}
 </main>
 
-{corrente(FINE, d["percorso"])}'''
+{corrente(FINE, d["percorso"])}''')

@@ -1,0 +1,72 @@
+{
+ "percorso": "/detrazioni-fiscali-50-2024/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Detrazione fiscale 50 %",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-09-05T13:43:07+00:00",
+  "modificato": "2025-03-04T13:37:15+00:00",
+  "categorie": [
+   "senza-categoria"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/immagine-bonus-infissi-group",
+   "alt": "Grafica di Infissi Group sulle detrazioni fiscali per gli infissi nel 2024"
+  },
+  "estratto": "Nel 2024, i contribuenti possono usufruire di due principali bonus per la sostituzione degli infissi, entrambi con una detrazione fiscale del 50%."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    {
+     "foto": {
+      "file": "/assets/img/news/testo-bonus-50-infissi-group",
+      "alt": "Grafica Bonus 50% in scadenza al 31 dicembre"
+     }
+    },
+    "<p>Nel 2024, i contribuenti possono usufruire di due principali bonus per la sostituzione degli infissi, entrambi con una detrazione fiscale del 50%. Questi sono l’Ecobonus e il Bonus Ristrutturazione, entrambi validi fino al 31 dicembre 2024.</p>",
+    "<h3>Ecobonus</h3>",
+    "<ul><li><strong>Detrazione:</strong> 36% (nei casi specifici elevato a 50%).</li><li><strong>Limite di spesa:</strong> fino a 60.000 euro per unità immobiliare.</li><li><strong>Condizioni:</strong> La sostituzione deve migliorare l’efficienza energetica dell’immobile. Sono inclusi infissi come finestre, porte finestre, e persiane.</li><li><strong>Scadenza:</strong> 31 dicembre 2024. Dopo questa data, le detrazioni per la sostituzione degli infissi saranno ridotte a un’aliquota del 36% con un limite di spesa di 48.000 euro.</li></ul>",
+    "<h3>Bonus Ristrutturazione</h3>",
+    "<ul><li><strong>Limite di spesa:</strong> fino a 98.000 euro.</li><li><strong>Applicabilità:</strong> Può essere utilizzato anche per la semplice sostituzione degli infissi senza necessità di un intervento di ristrutturazione complessiva.</li><li><strong>Scadenza:</strong> 31 dicembre 2024. Anche in questo caso, dal 2025, l’aliquota scenderà al 36%</li></ul>",
+    "<h3>Come usufruire dell’incentivo?</h3>",
+    "<p>Gli interventi di ristrutturazione edilizia realizzati <strong>entro il 31 dicembre 2024</strong> possono beneficiare di una <strong>detrazione fiscale del 50%</strong> delle spese sostenute, grazie al <strong>Bonus Ristrutturazione</strong>, con un limite massimo di 96.000 euro per unità immobiliare. Tra i lavori ammessi rientra anche la sostituzione dei serramenti, a condizione che vengano ridotti i valori di trasmittanza termica. Il Bonus Serramenti 2024 prevede detrazioni fiscali distribuite in 10 anni.</p>",
+    "<p>Per maggiori informazioni e un preventivo gratuito, contattaci a: Telefono: 051 781570 Email: INFO@INFISSIGROUP.COM Siamo a tua disposizione</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/portamazione-bertolotto/",
+    "/posa-certificata-ift/",
+    "/detrazione-fiscale-50/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

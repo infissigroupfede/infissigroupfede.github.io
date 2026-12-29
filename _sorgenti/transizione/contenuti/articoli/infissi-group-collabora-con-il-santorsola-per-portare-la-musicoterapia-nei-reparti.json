@@ -1,0 +1,64 @@
+{
+ "percorso": "/infissi-group-collabora-con-il-santorsola-per-portare-la-musicoterapia-nei-reparti/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Infissi Group collabora con il Sant’Orsola per portare la musicoterapia nei reparti",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-03-28T13:05:13+00:00",
+  "modificato": "2025-03-04T13:39:13+00:00",
+  "categorie": [
+   "sociale"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/terapia-e-musica",
+   "alt": "Paziente che suona l’ukulele con le musicoterapeute in reparto"
+  },
+  "estratto": "Nel suo impegno costante a promuovere il benessere e il sostegno comunitario, Infissi Group si è unita al prestigioso Sant’Orsola per sostenere un innovativo progetto di Musicoterapia nei suoi…"
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Nel suo impegno costante a promuovere il benessere e il sostegno comunitario, Infissi Group si è unita al prestigioso Sant’Orsola per sostenere un innovativo progetto di Musicoterapia nei suoi reparti.</p>",
+    "<p>La Musicoterapia è una pratica terapeutica che utilizza la musica come strumento per favorire il recupero e il benessere psico-fisico dei pazienti. Grazie alla generosa collaborazione di Infissi Group, questa preziosa forma di terapia sarà ora accessibile a un numero maggiore di pazienti presso il Sant’Orsola.</p>",
+    "<p>“La musica ha un potere straordinario nel sollevare l’animo e nell’incoraggiare la guarigione,” ha dichiarato il portavoce di Infissi Group. “Siamo entusiasti di poter contribuire a portare questo strumento di cura innovativo nei reparti del Sant’Orsola, dove potrà avere un impatto positivo sulla vita di molti pazienti.”</p>",
+    "<p>La Musicoterapia sarà offerta in diversi contesti all’interno dell’ospedale, includendo sessioni individuali e di gruppo, nonché performance musicali dal vivo. Grazie alla professionalità e all’esperienza dei musicoterapisti del Sant’Orsola, i pazienti potranno beneficiare di un trattamento personalizzato che tiene conto delle loro esigenze specifiche.</p>",
+    "<p>Questo nuovo progetto rappresenta un ulteriore passo avanti nell’impegno di Infissi Group nel migliorare la qualità della vita nelle comunità in cui opera. Collaborazioni come questa dimostrano il potenziale positivo che si può ottenere quando aziende e istituzioni si uniscono per promuovere il benessere e la cura.</p>",
+    "<p>Il team di Infissi Group è impaziente di vedere gli effetti positivi che la Musicoterapia avrà sui pazienti del Sant’Orsola e si impegna a continuare a sostenere iniziative che favoriscano la salute e il benessere della comunità.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/infissi-group-si-impegna-per-la-salute-degli-anziani-con-alzheimer-attraverso-la-musicoterapia-al-santorsola/",
+    "/4-mesi-infermiera-di-ricerca/",
+    "/rigenerando-sorrisi-il-progetto-vacanze-natura/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

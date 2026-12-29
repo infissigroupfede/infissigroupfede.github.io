@@ -5,6 +5,7 @@ Uso, dalla cartella del sito:  python3 _sorgenti/transizione/confronta.py [/perc
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote
@@ -19,7 +20,14 @@ SCAMBIATI = ("testo", "titoletti", "link", "immagini", "blocchi")   # H1, titolo
 TESTO_MINIMO, AGGIUNTE_MASSIME, PAROLE_LIBERE = 0.98, 0.15, 60
 
 
+def normale(t): return unicodedata.normalize("NFKC", t)   # il WordPress scrive alcune parole con lettere matematiche
+
+
+def pagina_su_disco(p): return RADICE / CORREZIONI["cartelle"].get(p, p.strip("/")) / "index.html"
+
+
 def parole(t):
+    t = normale(t)
     return Counter(re.findall(r"\w+", t.lower().replace("’", "'").replace("‘", "'")))
 
 
@@ -34,7 +42,17 @@ def attese(foto):
 def rinvio(href): return href in RINVII or href.startswith(("/author/", "/feed/")) or bool(re.match(r"/20\d\d/", href))
 
 
-def confronta(vecchia, nuova, correzioni):
+def testo_utile(vecchia):
+    """Senza le righe che erano della cornice e non della pagina: copyright, firma dell'agenzia, inviti a condividere."""
+    return "\n".join(r for r in vecchia["testo"].split("\n") if r not in CORREZIONI["testi_tolti"])
+
+
+def titoli_elencati(vecchia):
+    """In news, categorie e tag contano i titoli degli articoli: il resto sono righe tagliate e ripetute."""
+    return "\n".join(vecchia["h1"][1:])
+
+
+def confronta(vecchia, nuova, correzioni, elenco=False):
     e = []
     for campo in ("titolo", "descrizione"):
         atteso = correzioni.get(campo, vecchia[campo])
@@ -45,21 +63,21 @@ def confronta(vecchia, nuova, correzioni):
     if nuova["h1"] != [atteso]: e.append(f"h1: {nuova['h1']} invece di uno solo, «{atteso}»")
 
     # L'H1 si controlla a parte: quelli in più del WordPress diventano titoletti o spariscono.
-    prima, dopo = parole(vecchia["testo"]), parole(nuova["testo"])
+    prima, dopo = parole(titoli_elencati(vecchia) if elenco else testo_utile(vecchia)), parole(nuova["testo"])
     totale = sum(prima.values())
     perse, nuove = prima - dopo, dopo - prima
     if sum(perse.values()) > totale * (1 - TESTO_MINIMO):
         e.append(f"testo: mancano {sum(perse.values())} parole su {totale}: {', '.join(p for p, _ in perse.most_common(12))}")
-    if sum(nuove.values()) > max(PAROLE_LIBERE, totale * AGGIUNTE_MASSIME):
+    if not elenco and sum(nuove.values()) > max(PAROLE_LIBERE, totale * AGGIUNTE_MASSIME):
         e.append(f"aggiunte: {sum(nuove.values())} parole in più su {totale}: {', '.join(p for p, _ in nuove.most_common(12))}")
 
-    presenti = {t for _, t in nuova["titoletti"]} | set(nuova["h1"])
+    presenti = {normale(t) for t in [t for _, t in nuova["titoletti"]] + nuova["h1"]}
     for t in dict.fromkeys(vecchia["h1"][1:] + [t for _, t in vecchia["titoletti"]]):
-        if t not in presenti: e.append(f"titoletto perso: «{t}»")
+        if normale(t) not in presenti: e.append(f"titoletto perso: «{t}»")
 
     arrivi = {h for _, h in nuova["link"]}
     for h in dict.fromkeys(RINVII.get(h, h) for _, h in vecchia["link"]):
-        if h not in arrivi and "/wp-content/" not in h and not rinvio(h) and h not in correzioni.get("link_tolti", []): e.append(f"link perso: {h}")
+        if h not in arrivi and "/wp-content/" not in h and not rinvio(h) and h not in correzioni.get("link_tolti", []) + CORREZIONI["link_tolti"]: e.append(f"link perso: {h}")
     e += [f"link a un rinvio: {h}" for h in sorted(arrivi) if rinvio(h)]
     e += [f"foto senza testo alternativo: {s}" for s, alt in nuova["immagini"] if alt is None]
     return e
@@ -70,8 +88,8 @@ def main():
     scelte = sys.argv[1:] or [k for k in foto if k not in RINVII]
     giuste = 0
     for p in scelte:
-        f = RADICE / p.strip("/") / "index.html"
-        errori = ["pagina assente"] if not f.exists() else confronta(foto[p], estrai(f.read_text(encoding="utf8")), CORREZIONI["pagine"].get(p, {}))
+        f = pagina_su_disco(p)
+        errori = ["pagina assente"] if not f.exists() else confronta(foto[p], estrai(f.read_text(encoding="utf8")), CORREZIONI["pagine"].get(p, {}), p == "/news-social/" or p.startswith(("/category/", "/tag/")))
         giuste += not errori
         if errori: print(p, *errori, sep="\n   ")
     print(f"{giuste} pagine giuste su {len(scelte)}")

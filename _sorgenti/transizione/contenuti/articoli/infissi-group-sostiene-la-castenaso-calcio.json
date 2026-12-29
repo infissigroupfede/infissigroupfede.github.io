@@ -1,0 +1,62 @@
+{
+ "percorso": "/infissi-group-sostiene-la-castenaso-calcio/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Infissi Group sostiene la Castenaso Calcio",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-03-27T08:17:53+00:00",
+  "modificato": "2024-10-17T13:23:11+00:00",
+  "categorie": [
+   "sport"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/castenaso-calcio",
+   "alt": "Giocatori in maglia granata che festeggiano in campo"
+  },
+  "estratto": "Nel mondo dello sport, le partnership tra aziende locali e squadre sono fondamentali per sostenere e promuovere l’entusiasmo sportivo a livello comunitario."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>Nel mondo dello sport, le partnership tra aziende locali e squadre sono fondamentali per sostenere e promuovere l’entusiasmo sportivo a livello comunitario. Un esempio tangibile di questa sinergia è la collaborazione tra Infissi Group e la Castenaso Calcio, un legame che va oltre il campo da gioco per abbracciare i valori di impegno, determinazione e vicinanza alla comunità.</p>",
+    "<p>Infissi Group, un’azienda leader nel settore degli infissi e serramenti, ha deciso di sostenere la Castenaso Calcio, una squadra con radici profonde nella città di Castenaso e dintorni. Questa partnership non si limita semplicemente alla presenza del logo dell’azienda, ma rappresenta un impegno tangibile verso la crescita e lo sviluppo dello sport locale.</p>",
+    "<p><strong>Sostenere lo Sport Locale</strong></p>",
+    "<p>La decisione di Infissi Group di associarsi alla Castenaso Calcio riflette il suo impegno verso la comunità locale. Investire nello sport locale non solo promuove uno stile di vita sano e attivo, ma crea anche un legame più stretto tra l’azienda e i residenti del territorio. Questa partnership dimostra che Infissi Group non è solo un’azienda che fornisce prodotti di qualità, ma è anche un membro attivo e solidale della comunità.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/infissi-group-main-sponsor-per-il-giro-di-oliveto/",
+    "/official-sponsor-virtus-bologna/",
+    "/infissi-group-sostiene-la-anzolavino-calcio/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

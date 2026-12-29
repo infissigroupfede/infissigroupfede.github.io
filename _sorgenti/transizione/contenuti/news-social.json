@@ -1,0 +1,39 @@
+{
+ "percorso": "/news-social/",
+ "briciole": [
+  [
+   "News",
+   null
+  ]
+ ],
+ "blocchi": [
+  {
+   "tipo": "testata"
+  },
+  {
+   "tipo": "schede",
+   "voci": "tutte",
+   "filtro": true,
+   "estratti": true,
+   "fondo": "unita"
+  },
+  {
+   "tipo": "testo",
+   "titolo": "Social",
+   "testi": [
+    "Seguici sui nostri canali."
+   ],
+   "collegamenti": [
+    [
+     "Instagram",
+     "https://www.instagram.com/infissi_group/"
+    ],
+    [
+     "LinkedIn",
+     "https://www.linkedin.com/company/infissigroup/"
+    ]
+   ],
+   "fondo": "calce"
+  }
+ ]
+}

@@ -122,5 +122,25 @@ class Scambio(unittest.TestCase):
         self.assertNotIn("rivenditore ufficiale Bertolotto", testo("porte-lualdi"))
 
 
+class Articoli(unittest.TestCase):
+    def test_descrizione(self):
+        from confronta import CORREZIONI
+        from modelli import articoli
+        mancanti = [CORREZIONI["pagine"][p]["descrizione"] for p in articoli() if "descrizione" in CORREZIONI["pagine"].get(p, {})]
+        self.assertEqual(len(mancanti), 27)
+        for d in mancanti:
+            self.assertLessEqual(len(d), 155)
+            self.assertRegex(d, r"[.!?]$")
+            self.assertNotIn("…", d)
+
+    def test_numeri(self):
+        from modelli import articoli
+        a = articoli()
+        self.assertEqual(len(a), 50)
+        for p, d in a.items():
+            voci = d["blocchi"][1]["voci"]
+            self.assertEqual(len(set(voci) - {p}), 3, p)
+
+
 if __name__ == "__main__":
     unittest.main()

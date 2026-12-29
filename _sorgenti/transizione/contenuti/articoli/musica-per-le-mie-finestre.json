@@ -1,0 +1,61 @@
+{
+ "percorso": "/musica-per-le-mie-finestre/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Musica per le mie… Finestre",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-02-20T08:04:05+00:00",
+  "modificato": "2024-10-17T13:23:26+00:00",
+  "categorie": [
+   "adv",
+   "news"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/musica-per-le-mie-finestre",
+   "alt": "Mupi con la campagna Musica per le mie finestre"
+  },
+  "estratto": "In occasione del Festival abbiamo curato la comunicazione offline e online."
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    "<p>In occasione del Festival abbiamo curato la comunicazione offline e online.</p>",
+    "<p>Da Bologna, abbiamo illuminato le strade sfruttando la potenza dell’arredo urbano pubblicitario tramite i Mupi digitali, mentre sul web abbiamo dato vita al piano editoriale social.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/𝗖𝗼𝘀𝘁𝗿𝘂𝗶𝗮𝗺𝗼-𝗶𝗻𝘀𝗶𝗲𝗺/",
+    "/finestre-a-regola-darte/",
+    "/cribis-prime-company/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}

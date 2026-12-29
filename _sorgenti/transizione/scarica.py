@@ -102,7 +102,7 @@ def estrai(html):
         for f in n.figli:
             if isinstance(f, str):
                 corrente["testo"] += f; corrente["html"] += escape(f, quote=False); continue
-            if f.tag in FUORI: continue
+            if f.tag in FUORI or "data-correlati" in f.attr: continue   # gli articoli correlati sono esclusi anche nel WordPress
             if f.tag == "br": corrente["testo"] += " "; corrente["html"] += " "; continue
             if f.tag == "img":
                 src = f.attr.get("data-src") or f.attr.get("src") or ""

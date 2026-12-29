@@ -1,0 +1,66 @@
+{
+ "percorso": "/una-vista-da-champions/",
+ "briciole": [
+  [
+   "News",
+   "/news-social/"
+  ],
+  [
+   "Una vista da Champions",
+   null
+  ]
+ ],
+ "scheda": {
+  "pubblicato": "2024-08-22T09:25:52+00:00",
+  "modificato": "2025-03-04T13:37:57+00:00",
+  "categorie": [
+   "adv"
+  ],
+  "tag": [],
+  "copertina": {
+   "file": "/assets/img/news/infissi-group-bologna-fc-quadrato",
+   "alt": "Grafica Una vista da Champions con i loghi Infissi Group e Bologna FC"
+  },
+  "estratto": "Siamo orgogliosi di annunciare il lancio della nostra nuova campagna pubblicitaria, “Una vista da Champions”, creata per sostenere il Bologna calcio, una squadra che abbiamo l’onore di affiancare…"
+ },
+ "blocchi": [
+  {
+   "tipo": "articolo",
+   "corpo": [
+    {
+     "foto": {
+      "file": "/assets/img/news/una-vista-da-champions",
+      "alt": "Banner orizzontale della campagna Una vista da Champions"
+     }
+    },
+    "<p>Siamo orgogliosi di annunciare il lancio della nostra nuova campagna pubblicitaria, “Una vista da Champions”, creata per sostenere il Bologna calcio, una squadra che abbiamo l’onore di affiancare come Premium Partner.</p>",
+    "<p>Il nostro legame con il Bologna FC non è solo una partnership commerciale, ma una vera e propria passione condivisa per i valori dello sport e del calcio. Con “Una vista da Champions”, vogliamo trasmettere il nostro impegno nel sostenere i rossoblù, una squadra con una grande tradizione e un futuro ambizioso.</p>"
+   ]
+  },
+  {
+   "tipo": "schede",
+   "titolo": "Leggi anche",
+   "voci": [
+    "/finestre-a-regola-darte/",
+    "/musica-per-le-mie-finestre/",
+    "/detrazioni-fiscali-50-2024/"
+   ],
+   "fondo": "calce",
+   "collegamenti": [
+    [
+     "Tutte le news",
+     "/news-social/"
+    ]
+   ]
+  },
+  {
+   "tipo": "invito",
+   "titolo": "Raccontaci il tuo progetto, ti diciamo cosa serve",
+   "testi": [
+    "La consulenza è senza impegno. Ti rispondiamo entro un giorno lavorativo."
+   ],
+   "bottone": "Richiedi un preventivo",
+   "categoria": "consiglio"
+  }
+ ]
+}
